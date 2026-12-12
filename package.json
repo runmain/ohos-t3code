@@ -1,0 +1,11 @@
+{
+  "name": "@t3tools/ohos",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node runtime-bundle/scripts/sync-i18n.ts && node runtime-bundle/build.ts",
+    "sync-i18n": "node runtime-bundle/scripts/sync-i18n.ts",
+    "test": "node --test runtime-bundle/test/*.test.mjs",
+    "typecheck": "../../node_modules/.bin/effect-tsgo tsrs --noEmit -p runtime-bundle/tsconfig.json"
+  }
+}

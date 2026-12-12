@@ -1,0 +1,2592 @@
+{
+  "string": [
+    {
+      "name": "entry_label",
+      "value": "Agent Harbor"
+    },
+    {
+      "name": "microphone_reason",
+      "value": "仅在听写期间录制音频。"
+    },
+    {
+      "name": "mobile_016a8894ec3445da",
+      "value": "取消分组"
+    },
+    {
+      "name": "mobile_020d18c320e5dd3f",
+      "value": "下移"
+    },
+    {
+      "name": "mobile_0252bf89fc49c890",
+      "value": "关闭"
+    },
+    {
+      "name": "mobile_0311ab4e64a48fbf",
+      "value": "上下文"
+    },
+    {
+      "name": "mobile_0487e070e5500e83",
+      "value": "旧版"
+    },
+    {
+      "name": "mobile_053874d81eaeaa89",
+      "value": "用量限制"
+    },
+    {
+      "name": "mobile_06a6837ef2355d03",
+      "value": "正在检查此设备上已保存的环境。"
+    },
+    {
+      "name": "mobile_07f0df035a3cea89",
+      "value": "已请求输入"
+    },
+    {
+      "name": "mobile_0b5fd614f5e2d41c",
+      "value": "开放"
+    },
+    {
+      "name": "mobile_0bd010593ad7eac7",
+      "value": "选择模型"
+    },
+    {
+      "name": "mobile_0bfeccb3889fefd7",
+      "value": "评论"
+    },
+    {
+      "name": "mobile_0c883e0c85fa0dc2",
+      "value": "配对码"
+    },
+    {
+      "name": "mobile_0d1ccc6c6b96a0d4",
+      "value": "全部"
+    },
+    {
+      "name": "mobile_0dba4d3b48f689c8",
+      "value": "加入队列"
+    },
+    {
+      "name": "mobile_0fd616f271df36e3",
+      "value": "开放"
+    },
+    {
+      "name": "mobile_1055bdbfa8f7525f",
+      "value": "同一分组的会话会列在一起，也可跨项目和机器。"
+    },
+    {
+      "name": "mobile_10cef7320fb0d0e9",
+      "value": "取消归档"
+    },
+    {
+      "name": "mobile_10da7d087cc8511f",
+      "value": "关闭"
+    },
+    {
+      "name": "mobile_11635de46626cc0f",
+      "value": "拒绝"
+    },
+    {
+      "name": "mobile_1409add0e5c69e07",
+      "value": "使用环境"
+    },
+    {
+      "name": "mobile_146f0153eea600a0",
+      "value": "项目名称"
+    },
+    {
+      "name": "mobile_14a6a3829120a098",
+      "value": "检查"
+    },
+    {
+      "name": "mobile_151bdbc3fd1566aa",
+      "value": "添加环境"
+    },
+    {
+      "name": "mobile_18a4c64a0e82dd64",
+      "value": "浅色"
+    },
+    {
+      "name": "mobile_1b88033bee5a9d4e",
+      "value": "正在提交…"
+    },
+    {
+      "name": "mobile_1baf224aab602ee7",
+      "value": "关闭图片"
+    },
+    {
+      "name": "mobile_1bd9dfcadea4c554",
+      "value": "正在运行 %1$s"
+    },
+    {
+      "name": "mobile_1beaf4a85c14844b",
+      "value": "配对码"
+    },
+    {
+      "name": "mobile_1d712cbfb1c36bc6",
+      "value": "分组名称"
+    },
+    {
+      "name": "mobile_201d23b39a70d0df",
+      "value": "继续"
+    },
+    {
+      "name": "mobile_23690dc2752c51ab",
+      "value": "完成"
+    },
+    {
+      "name": "mobile_2451a27fb2dd15e8",
+      "value": "暂无会话"
+    },
+    {
+      "name": "mobile_24b2406e0c651daa",
+      "value": "已合并"
+    },
+    {
+      "name": "mobile_24cb27df6ff1c9fc",
+      "value": "批准"
+    },
+    {
+      "name": "mobile_276c164b589875ce",
+      "value": "环境"
+    },
+    {
+      "name": "mobile_27a6b1d0f7d6626c",
+      "value": "新建会话"
+    },
+    {
+      "name": "mobile_280c97ea2a4db41e",
+      "value": "正在加载图片…"
+    },
+    {
+      "name": "mobile_295506a7f56f39ef",
+      "value": "已暂停"
+    },
+    {
+      "name": "mobile_2972f2817ea47c52",
+      "value": "正在连接…"
+    },
+    {
+      "name": "mobile_2d953f6a28ba58e5",
+      "value": "选择文件"
+    },
+    {
+      "name": "mobile_2f50aa20dc2b1bf0",
+      "value": "会话分组"
+    },
+    {
+      "name": "mobile_3230b4dad06dff84",
+      "value": "用量"
+    },
+    {
+      "name": "mobile_3411f7cf694a00c3",
+      "value": "评论"
+    },
+    {
+      "name": "mobile_3731506899160dae",
+      "value": "工具调用"
+    },
+    {
+      "name": "mobile_3c1b66a2c683daa3",
+      "value": "发送"
+    },
+    {
+      "name": "mobile_3d7a303d3e2151e2",
+      "value": "正在启动…"
+    },
+    {
+      "name": "mobile_3e6dabf84db3ba18",
+      "value": "提交答案"
+    },
+    {
+      "name": "mobile_3e8600bbd366d3b6",
+      "value": "复制链接"
+    },
+    {
+      "name": "mobile_3f7a4f552eb9ee75",
+      "value": "已连接"
+    },
+    {
+      "name": "mobile_40676cb9dd979252",
+      "value": "更多"
+    },
+    {
+      "name": "mobile_4232ec1946495fe2",
+      "value": "正在加载会话"
+    },
+    {
+      "name": "mobile_4289aa2fe13992f5",
+      "value": "语言"
+    },
+    {
+      "name": "mobile_434e56cd74e98446",
+      "value": "暂停"
+    },
+    {
+      "name": "mobile_45309e4e87cd56db",
+      "value": "正在连接到环境"
+    },
+    {
+      "name": "mobile_476fd625ccf17b09",
+      "value": "未连接任何环境"
+    },
+    {
+      "name": "mobile_47d6ff1f1ce9259b",
+      "value": "创建项目"
+    },
+    {
+      "name": "mobile_4afa63da40a79c24",
+      "value": "跟随系统"
+    },
+    {
+      "name": "mobile_4d2f2a8680252882",
+      "value": "输出"
+    },
+    {
+      "name": "mobile_505a2a9deaa8fa0e",
+      "value": "退出登录"
+    },
+    {
+      "name": "mobile_53bd5713144c647c",
+      "value": "基础分支"
+    },
+    {
+      "name": "mobile_54c7a415088f5c81",
+      "value": "线程标题"
+    },
+    {
+      "name": "mobile_552e6bb504844616",
+      "value": "正在从已保存的环境加载项目和会话。"
+    },
+    {
+      "name": "mobile_56b266bf0bdd0a1c",
+      "value": "添加到分组"
+    },
+    {
+      "name": "mobile_56d3f4a265db57b9",
+      "value": "正在刷新…"
+    },
+    {
+      "name": "mobile_5bd53cc3c8ecec50",
+      "value": "正在加载环境"
+    },
+    {
+      "name": "mobile_5c9546c1890c92e4",
+      "value": "设置"
+    },
+    {
+      "name": "mobile_5dc6cba26d903a84",
+      "value": "待定"
+    },
+    {
+      "name": "mobile_5fc39e81d8249875",
+      "value": "环境"
+    },
+    {
+      "name": "mobile_5fff69737b24d87d",
+      "value": "草稿"
+    },
+    {
+      "name": "mobile_60ba55c0bc79472b",
+      "value": "等待中"
+    },
+    {
+      "name": "mobile_64f1aeaf473ec492",
+      "value": "没有匹配的模型"
+    },
+    {
+      "name": "mobile_65be55ab7a5695a0",
+      "value": "实验功能"
+    },
+    {
+      "name": "mobile_6622ca7bd0bfb109",
+      "value": "拒绝"
+    },
+    {
+      "name": "mobile_6709f3d2bb833134",
+      "value": "正在重新连接"
+    },
+    {
+      "name": "mobile_688481c7d3782a33",
+      "value": "新工作树"
+    },
+    {
+      "name": "mobile_6958c12e7c5bf16f",
+      "value": "重试"
+    },
+    {
+      "name": "mobile_6984eaf8ef935d1e",
+      "value": "移动对话"
+    },
+    {
+      "name": "mobile_6a34c0d17c259cc9",
+      "value": "无项目"
+    },
+    {
+      "name": "mobile_6a46665bf291e113",
+      "value": "分享"
+    },
+    {
+      "name": "mobile_6e5333e2ae0c75fd",
+      "value": "外观"
+    },
+    {
+      "name": "mobile_702991d004304b1c",
+      "value": "等待中"
+    },
+    {
+      "name": "mobile_70ea96f13745580c",
+      "value": "复制"
+    },
+    {
+      "name": "mobile_7160327ea6c0726c",
+      "value": "在浏览器中打开"
+    },
+    {
+      "name": "mobile_72161971be7a78f6",
+      "value": "正在运行命令"
+    },
+    {
+      "name": "mobile_73e8b461a9d43596",
+      "value": "展开"
+    },
+    {
+      "name": "mobile_742ebcf8df19d4d8",
+      "value": "评论"
+    },
+    {
+      "name": "mobile_744985ab3a0d1e4e",
+      "value": "取消"
+    },
+    {
+      "name": "mobile_765df8cc0e8f9ddd",
+      "value": "文件修改"
+    },
+    {
+      "name": "mobile_7680872380257a67",
+      "value": "自动换行"
+    },
+    {
+      "name": "mobile_768276567a03861e",
+      "value": "搞定"
+    },
+    {
+      "name": "mobile_78ae0b1006dcefe8",
+      "value": "未找到项目"
+    },
+    {
+      "name": "mobile_78b96e6088c4cb45",
+      "value": "从分组中移除"
+    },
+    {
+      "name": "mobile_795f6b613f378165",
+      "value": "移除"
+    },
+    {
+      "name": "mobile_7972b771c0723991",
+      "value": "不是 Git 仓库"
+    },
+    {
+      "name": "mobile_7c2012f984145017",
+      "value": "创建任务，在某个已连接的项目中启动新的编码运行环境。"
+    },
+    {
+      "name": "mobile_7c3adb711cde1998",
+      "value": "将创建 %1$s"
+    },
+    {
+      "name": "mobile_7c8d8879807f87f4",
+      "value": "收起"
+    },
+    {
+      "name": "mobile_7ca97056e5a14fad",
+      "value": "离线"
+    },
+    {
+      "name": "mobile_7faad0b047fe4aa9",
+      "value": "扫描二维码"
+    },
+    {
+      "name": "mobile_83a00a8b00f571db",
+      "value": "当前工作副本"
+    },
+    {
+      "name": "mobile_88e62b27bfc8fb32",
+      "value": "草稿"
+    },
+    {
+      "name": "mobile_8b28515eed532490",
+      "value": "已归档"
+    },
+    {
+      "name": "mobile_8b479a8cc85ec5d8",
+      "value": "搜索会话"
+    },
+    {
+      "name": "mobile_91c3bfc16eff1f65",
+      "value": "文件搜索"
+    },
+    {
+      "name": "mobile_91d4bb5c268624f3",
+      "value": "刷新"
+    },
+    {
+      "name": "mobile_946012c2d263ccd3",
+      "value": "正在思考"
+    },
+    {
+      "name": "mobile_9842880493c5d4b3",
+      "value": "等待中"
+    },
+    {
+      "name": "mobile_99509346327b9ec1",
+      "value": "返回"
+    },
+    {
+      "name": "mobile_9a8b3449e0fcf103",
+      "value": "深色"
+    },
+    {
+      "name": "mobile_9cf0f8efc3906636",
+      "value": "失败"
+    },
+    {
+      "name": "mobile_9e804a6f336ca577",
+      "value": "已请求批准"
+    },
+    {
+      "name": "mobile_9f6b439458af058c",
+      "value": "正在连接"
+    },
+    {
+      "name": "mobile_a08dc15d5a75f0af",
+      "value": "标题"
+    },
+    {
+      "name": "mobile_a1b1ad7638c27b05",
+      "value": "已保存的环境处于离线状态。请检查 URL 或启动该环境，然后重试。"
+    },
+    {
+      "name": "mobile_a2abf7c762846f68",
+      "value": "图片"
+    },
+    {
+      "name": "mobile_a39354fa42762173",
+      "value": "已合并"
+    },
+    {
+      "name": "mobile_a3f19ba5f71bb931",
+      "value": "恢复会话"
+    },
+    {
+      "name": "mobile_a7ddc2e3231f2462",
+      "value": "刷新环境"
+    },
+    {
+      "name": "mobile_a931b140eb11a189",
+      "value": "已退出"
+    },
+    {
+      "name": "mobile_a98430e73239726f",
+      "value": "添加项目"
+    },
+    {
+      "name": "mobile_aaefb2f83f151149",
+      "value": "默认"
+    },
+    {
+      "name": "mobile_aafd11c2573b140b",
+      "value": "已关闭"
+    },
+    {
+      "name": "mobile_aafff7419638bdb2",
+      "value": "你"
+    },
+    {
+      "name": "mobile_acd51e3666266cfb",
+      "value": "选择模型"
+    },
+    {
+      "name": "mobile_aff931ed5de6d89b",
+      "value": "位于 %1$s"
+    },
+    {
+      "name": "mobile_b0a2aea74890dbd9",
+      "value": "环境不可用"
+    },
+    {
+      "name": "mobile_b2f422561edac144",
+      "value": "运行中"
+    },
+    {
+      "name": "mobile_b35682794f0edef1",
+      "value": "连接"
+    },
+    {
+      "name": "mobile_b41988d3bac56d0c",
+      "value": "未检测到语音。"
+    },
+    {
+      "name": "mobile_b6bcd5a674924f68",
+      "value": "PR"
+    },
+    {
+      "name": "mobile_b80b9f86f2172c46",
+      "value": "所有项目"
+    },
+    {
+      "name": "mobile_bad8d825cfbc6c4c",
+      "value": "自动"
+    },
+    {
+      "name": "mobile_bb65b41e1b95fb8b",
+      "value": "直连"
+    },
+    {
+      "name": "mobile_c09ec4b564598a2f",
+      "value": "重新开始"
+    },
+    {
+      "name": "mobile_c0ba1ec68e4e3faf",
+      "value": "命令"
+    },
+    {
+      "name": "mobile_c2cb29128044e0d2",
+      "value": "新建分组"
+    },
+    {
+      "name": "mobile_c2cd1abeed1da46d",
+      "value": "上下文压缩"
+    },
+    {
+      "name": "mobile_c58b93a7d1fc5b54",
+      "value": "issue"
+    },
+    {
+      "name": "mobile_c64ab020a8d1c210",
+      "value": "模型"
+    },
+    {
+      "name": "mobile_c799e4f42463451c",
+      "value": "移除环境"
+    },
+    {
+      "name": "mobile_ca2186d929e928bc",
+      "value": "移除 %1$s"
+    },
+    {
+      "name": "mobile_ca49803f0ea85df9",
+      "value": "连接诊断"
+    },
+    {
+      "name": "mobile_caba0d2991f8a230",
+      "value": "高级"
+    },
+    {
+      "name": "mobile_cb1660ea32c16e1b",
+      "value": "处理中…"
+    },
+    {
+      "name": "mobile_cc499174112e9433",
+      "value": "失败"
+    },
+    {
+      "name": "mobile_cdb305d7c5065a39",
+      "value": "会话"
+    },
+    {
+      "name": "mobile_cebc83d08a9ca1ac",
+      "value": "输出已不可用。"
+    },
+    {
+      "name": "mobile_cf7962a96a14d4ef",
+      "value": "没有可用的分支"
+    },
+    {
+      "name": "mobile_cf8ae88059c0f90f",
+      "value": "拉取请求"
+    },
+    {
+      "name": "mobile_cfa7bb72203c70a8",
+      "value": "添加附件"
+    },
+    {
+      "name": "mobile_d01cbbcbbb3545c6",
+      "value": "上移"
+    },
+    {
+      "name": "mobile_d35e15e79ab8b8eb",
+      "value": "未命名会话"
+    },
+    {
+      "name": "mobile_d373676784a91203",
+      "value": "已关闭"
+    },
+    {
+      "name": "mobile_d39f4427827563b3",
+      "value": "加载更多"
+    },
+    {
+      "name": "mobile_d49a2e7210b8429e",
+      "value": "归档"
+    },
+    {
+      "name": "mobile_d82c798dc86b7efd",
+      "value": "通过"
+    },
+    {
+      "name": "mobile_da538f16f19de0d3",
+      "value": "加载中…"
+    },
+    {
+      "name": "mobile_dbdf2bf688ab29ef",
+      "value": "停止"
+    },
+    {
+      "name": "mobile_dea49c81fa97b424",
+      "value": "Labs 功能尚不稳定"
+    },
+    {
+      "name": "mobile_e2735f656cbb57ce",
+      "value": "正在加载分支…"
+    },
+    {
+      "name": "mobile_e383e5fef833243b",
+      "value": "重命名分组"
+    },
+    {
+      "name": "mobile_e5680bbaf9f83c44",
+      "value": "项目"
+    },
+    {
+      "name": "mobile_e5739bec88e46560",
+      "value": "添加一个环境以加载项目并开始编码会话。"
+    },
+    {
+      "name": "mobile_e656320ba55dca04",
+      "value": "终端"
+    },
+    {
+      "name": "mobile_e80ac53c256085a3",
+      "value": "文件"
+    },
+    {
+      "name": "mobile_e94e473de6830d10",
+      "value": "分组"
+    },
+    {
+      "name": "mobile_e97a2d246812a23c",
+      "value": "图片不可用"
+    },
+    {
+      "name": "mobile_ea787f86d6102a07",
+      "value": "活跃"
+    },
+    {
+      "name": "mobile_eb3d2650a8b6632a",
+      "value": "网络搜索"
+    },
+    {
+      "name": "mobile_eeae993d86e0ba3b",
+      "value": "加载差异"
+    },
+    {
+      "name": "mobile_ef47854ab3206640",
+      "value": "正在配对…"
+    },
+    {
+      "name": "mobile_f5deed8066f7edd5",
+      "value": "移到分组"
+    },
+    {
+      "name": "mobile_f5fc4bc69775b43d",
+      "value": "已连接的环境未报告任何项目。"
+    },
+    {
+      "name": "mobile_fa6d4078ba835d1f",
+      "value": "issue"
+    },
+    {
+      "name": "mobile_fce66601871797c5",
+      "value": "预览"
+    },
+    {
+      "name": "mobile_fcec2af28d2309e2",
+      "value": "%1$s 个运行中"
+    },
+    {
+      "name": "mobile_feb51d2aa0bc4416",
+      "value": "新建项目"
+    },
+    {
+      "name": "ohos_811c9dc5",
+      "value": ""
+    },
+    {
+      "name": "ohos_dfd0df1e",
+      "value": " · %1$s 秒"
+    },
+    {
+      "name": "ohos_79153583",
+      "value": " · 退出码 %1$s"
+    },
+    {
+      "name": "ohos_1d05b001",
+      "value": " · 已选"
+    },
+    {
+      "name": "ohos_c4be76a9",
+      "value": " · 正在同步…"
+    },
+    {
+      "name": "ohos_4a736b7c",
+      "value": "执行了 %1$s 条命令"
+    },
+    {
+      "name": "ohos_9c9ad5cd",
+      "value": "往返延迟 %1$s 毫秒"
+    },
+    {
+      "name": "ohos_5974ed34",
+      "value": "已连接 %1$s / %2$s 个环境"
+    },
+    {
+      "name": "ohos_757bcb88",
+      "value": "%1$s 项操作"
+    },
+    {
+      "name": "ohos_5b0eeb5",
+      "value": "%1$s 个运行中"
+    },
+    {
+      "name": "ohos_7328bdf6",
+      "value": "%1$s 个子任务"
+    },
+    {
+      "name": "ohos_b92ff283",
+      "value": "某个用量来源刷新失败。"
+    },
+    {
+      "name": "ohos_9e927ca8",
+      "value": "关于与许可证"
+    },
+    {
+      "name": "ohos_5e53b4c5",
+      "value": "访问被拒绝，请检查环境权限。"
+    },
+    {
+      "name": "ohos_1f89134f",
+      "value": "活跃"
+    },
+    {
+      "name": "ohos_cd6a4e6b",
+      "value": "添加一个环境以加载项目并开始编码会话。"
+    },
+    {
+      "name": "ohos_62c32959",
+      "value": "添加附件"
+    },
+    {
+      "name": "ohos_501997dd",
+      "value": "添加环境"
+    },
+    {
+      "name": "ohos_c08029d1",
+      "value": "添加项目"
+    },
+    {
+      "name": "ohos_309c2c8c",
+      "value": "添加此文件夹"
+    },
+    {
+      "name": "ohos_a90d8676",
+      "value": "添加到分组"
+    },
+    {
+      "name": "ohos_60f3de7b",
+      "value": "高级"
+    },
+    {
+      "name": "ohos_75afe364",
+      "value": "全部"
+    },
+    {
+      "name": "ohos_9ec1d6f6",
+      "value": "所有项目"
+    },
+    {
+      "name": "ohos_b01d0a21",
+      "value": "请在主机上允许访问用量，以查看限额。"
+    },
+    {
+      "name": "ohos_586f52e3",
+      "value": "已允许"
+    },
+    {
+      "name": "ohos_31018b9f",
+      "value": "外观"
+    },
+    {
+      "name": "ohos_3062f5d6",
+      "value": "应用模型"
+    },
+    {
+      "name": "ohos_9c7aa7be",
+      "value": "已请求批准"
+    },
+    {
+      "name": "ohos_e6edf55a",
+      "value": "批准"
+    },
+    {
+      "name": "ohos_73690b65",
+      "value": "归档"
+    },
+    {
+      "name": "ohos_3ede352f",
+      "value": "归档会话"
+    },
+    {
+      "name": "ohos_af5c5293",
+      "value": "已归档"
+    },
+    {
+      "name": "ohos_16c5f33d",
+      "value": "已连接环境无法使用已归档会话。"
+    },
+    {
+      "name": "ohos_991d18e0",
+      "value": "助手 · 正在输入…"
+    },
+    {
+      "name": "ohos_88a92e64",
+      "value": "附件"
+    },
+    {
+      "name": "ohos_c80c10fa",
+      "value": "仅含附件的消息"
+    },
+    {
+      "name": "ohos_126befb6",
+      "value": "自动"
+    },
+    {
+      "name": "ohos_c2954bc2",
+      "value": "返回"
+    },
+    {
+      "name": "ohos_a84c70ad",
+      "value": "Back to discussion"
+    },
+    {
+      "name": "ohos_c201c81b",
+      "value": "返回主会话"
+    },
+    {
+      "name": "ohos_cf93558",
+      "value": "基础分支"
+    },
+    {
+      "name": "ohos_35afca3b",
+      "value": "取消"
+    },
+    {
+      "name": "ohos_812800bd",
+      "value": "Cancel queued run"
+    },
+    {
+      "name": "ohos_daf72acc",
+      "value": "取消登录"
+    },
+    {
+      "name": "ohos_d8d6e2fa",
+      "value": "请检查租户公开配置。"
+    },
+    {
+      "name": "ohos_f7528ef7",
+      "value": "正在检查此设备上已保存的环境。"
+    },
+    {
+      "name": "ohos_f522dffc",
+      "value": "检查"
+    },
+    {
+      "name": "ohos_fb27c31e",
+      "value": "选择模型"
+    },
+    {
+      "name": "ohos_7c0683c0",
+      "value": "选择目标"
+    },
+    {
+      "name": "ohos_7ccb86d6",
+      "value": "选择文件"
+    },
+    {
+      "name": "ohos_6cfc55ad",
+      "value": "选择模型"
+    },
+    {
+      "name": "ohos_522fa5e4",
+      "value": "选择照片"
+    },
+    {
+      "name": "ohos_1014b236",
+      "value": "Clerk 可发布密钥"
+    },
+    {
+      "name": "ohos_8a614b1f",
+      "value": "Clerk 令牌模板"
+    },
+    {
+      "name": "ohos_cd86acc3",
+      "value": "关闭"
+    },
+    {
+      "name": "ohos_b732f03e",
+      "value": "关闭图片"
+    },
+    {
+      "name": "ohos_79338f6",
+      "value": "关闭终端？"
+    },
+    {
+      "name": "ohos_3201cae5",
+      "value": "已关闭"
+    },
+    {
+      "name": "ohos_409a7d4c",
+      "value": "关闭将停止当前 Shell。若要保持运行，请直接返回上一页。"
+    },
+    {
+      "name": "ohos_34ecc11f",
+      "value": "云端配置"
+    },
+    {
+      "name": "ohos_c761c0a4",
+      "value": "云端配置已保存，请重新登录。"
+    },
+    {
+      "name": "ohos_795db914",
+      "value": "配对码"
+    },
+    {
+      "name": "ohos_5c7fae8",
+      "value": "代码已复制"
+    },
+    {
+      "name": "ohos_c67c8f52",
+      "value": "命令"
+    },
+    {
+      "name": "ohos_984f9ffe",
+      "value": "评论"
+    },
+    {
+      "name": "ohos_52582af7",
+      "value": "评论"
+    },
+    {
+      "name": "ohos_7bf69370",
+      "value": "已连接"
+    },
+    {
+      "name": "ohos_30e84ec7",
+      "value": "正在连接"
+    },
+    {
+      "name": "ohos_d8a0f8ed",
+      "value": "正在连接到环境"
+    },
+    {
+      "name": "ohos_dee68c33",
+      "value": "正在连接…"
+    },
+    {
+      "name": "ohos_16661271",
+      "value": "连接诊断"
+    },
+    {
+      "name": "ohos_a69c6ec",
+      "value": "连接失败，请重新连接后重试。"
+    },
+    {
+      "name": "ohos_25db363e",
+      "value": "连接"
+    },
+    {
+      "name": "ohos_bd317f1c",
+      "value": "上下文"
+    },
+    {
+      "name": "ohos_b204569",
+      "value": "上下文压缩"
+    },
+    {
+      "name": "ohos_c61118a3",
+      "value": "使用 GitHub 继续"
+    },
+    {
+      "name": "ohos_1ef2c91b",
+      "value": "使用 Google 继续"
+    },
+    {
+      "name": "ohos_658f3664",
+      "value": "复制"
+    },
+    {
+      "name": "ohos_23f990dc",
+      "value": "复制链接"
+    },
+    {
+      "name": "ohos_ee27f151",
+      "value": "无法添加项目"
+    },
+    {
+      "name": "ohos_3c7e598f",
+      "value": "无法添加附件，请检查格式和大小。"
+    },
+    {
+      "name": "ohos_a97d36ba",
+      "value": "Could not close the terminal."
+    },
+    {
+      "name": "ohos_3fe78d89",
+      "value": "操作失败，请检查连接和访问权限。"
+    },
+    {
+      "name": "ohos_b6b71ba2",
+      "value": "操作失败，请重试。"
+    },
+    {
+      "name": "ohos_bc32305c",
+      "value": "无法完成拉取请求操作。"
+    },
+    {
+      "name": "ohos_b147e9",
+      "value": "无法复制代码"
+    },
+    {
+      "name": "ohos_9beb1cdf",
+      "value": "无法加载已归档会话，请检查权限后重试。"
+    },
+    {
+      "name": "ohos_a7114a93",
+      "value": "无法加载分支"
+    },
+    {
+      "name": "ohos_7be0451b",
+      "value": "无法加载更早的消息。"
+    },
+    {
+      "name": "ohos_86db2b9f",
+      "value": "无法加载文件建议，请检查权限后重试。"
+    },
+    {
+      "name": "ohos_1d78101",
+      "value": "无法加载议题，请检查连接和访问权限。"
+    },
+    {
+      "name": "ohos_100e611f",
+      "value": "无法加载拉取请求建议，请检查权限后重试。"
+    },
+    {
+      "name": "ohos_78e85118",
+      "value": "无法加载拉取请求，请检查连接和访问权限。"
+    },
+    {
+      "name": "ohos_732fd7ed",
+      "value": "无法加载差异，请检查连接或稍后重试。"
+    },
+    {
+      "name": "ohos_a3d951a1",
+      "value": "无法加载许可证。"
+    },
+    {
+      "name": "ohos_bbac1c06",
+      "value": "无法加载拉取请求的差异。"
+    },
+    {
+      "name": "ohos_f9c83e56",
+      "value": "Could not load the workspace files."
+    },
+    {
+      "name": "ohos_9ee24baf",
+      "value": "无法打开文件夹"
+    },
+    {
+      "name": "ohos_9ce58783",
+      "value": "无法打开已保存的连接。"
+    },
+    {
+      "name": "ohos_20215a15",
+      "value": "无法打开议题。"
+    },
+    {
+      "name": "ohos_a4e4e182",
+      "value": "无法打开此链接。"
+    },
+    {
+      "name": "ohos_bbcc2fa6",
+      "value": "无法打开拉取请求。"
+    },
+    {
+      "name": "ohos_ddebff04",
+      "value": "Could not open the terminal."
+    },
+    {
+      "name": "ohos_8e37d23d",
+      "value": "无法打开会话时间线。"
+    },
+    {
+      "name": "ohos_1f2d987",
+      "value": "Could not read the selected file."
+    },
+    {
+      "name": "ohos_b2d3b93",
+      "value": "无法刷新拉取请求。"
+    },
+    {
+      "name": "ohos_a4dbe20f",
+      "value": "无法刷新环境。"
+    },
+    {
+      "name": "ohos_49fae9c",
+      "value": "Could not resize the terminal."
+    },
+    {
+      "name": "ohos_b8032808",
+      "value": "无法保存当前环境。"
+    },
+    {
+      "name": "ohos_e08ef3f9",
+      "value": "无法保存分组折叠状态。"
+    },
+    {
+      "name": "ohos_ee7ef96e",
+      "value": "无法保存语言偏好。"
+    },
+    {
+      "name": "ohos_6ca98dcf",
+      "value": "无法保存主题偏好。"
+    },
+    {
+      "name": "ohos_293a6e52",
+      "value": "无法扫描二维码，请在下方粘贴配对链接。"
+    },
+    {
+      "name": "ohos_a0ee5d5",
+      "value": "无法发送评论。"
+    },
+    {
+      "name": "ohos_b17a2e92",
+      "value": "无法启动连接运行时。"
+    },
+    {
+      "name": "ohos_b29895b7",
+      "value": "无法启动麦克风，请重试。"
+    },
+    {
+      "name": "ohos_a279fca1",
+      "value": "无法开始会话，请检查连接和访问权限。"
+    },
+    {
+      "name": "ohos_416eb011",
+      "value": "无法提交审批。"
+    },
+    {
+      "name": "ohos_5e19fb7b",
+      "value": "分组更新失败，会话可能已被移动。请重新打开分组菜单后重试。"
+    },
+    {
+      "name": "ohos_5e21769e",
+      "value": "无法更新议题，已恢复原状态。"
+    },
+    {
+      "name": "ohos_1d433078",
+      "value": "Could not write to the terminal."
+    },
+    {
+      "name": "ohos_6b219a67",
+      "value": "创建任务，在某个已连接的项目中启动新的编码运行环境。"
+    },
+    {
+      "name": "ohos_2c36aaf4",
+      "value": "创建项目"
+    },
+    {
+      "name": "ohos_6d87435d",
+      "value": "将创建 %1$s"
+    },
+    {
+      "name": "ohos_833761fe",
+      "value": "当前分支"
+    },
+    {
+      "name": "ohos_9a9fe6e2",
+      "value": "当前工作副本"
+    },
+    {
+      "name": "ohos_9525b78e",
+      "value": "自定义"
+    },
+    {
+      "name": "ohos_c6a7fab2",
+      "value": "DPoP 签名密钥"
+    },
+    {
+      "name": "ohos_45570065",
+      "value": "深色"
+    },
+    {
+      "name": "ohos_58eaef39",
+      "value": "拒绝"
+    },
+    {
+      "name": "ohos_19dc307e",
+      "value": "默认"
+    },
+    {
+      "name": "ohos_7bfbbbbc",
+      "value": "直连"
+    },
+    {
+      "name": "ohos_265915f3",
+      "value": "拒绝"
+    },
+    {
+      "name": "ohos_8dd31791",
+      "value": "完成"
+    },
+    {
+      "name": "ohos_89eb712c",
+      "value": "草稿"
+    },
+    {
+      "name": "ohos_e7b92138",
+      "value": "用时 %1$s"
+    },
+    {
+      "name": "ohos_bfeb2eea",
+      "value": "编辑消息"
+    },
+    {
+      "name": "ohos_4e0a2915",
+      "value": "编辑排队消息"
+    },
+    {
+      "name": "ohos_70bc66ea",
+      "value": "请输入分组名称。"
+    },
+    {
+      "name": "ohos_fb1c60e3",
+      "value": "请输入有效的 T3 Code 配对链接，或服务器地址与配对码。"
+    },
+    {
+      "name": "ohos_3dd93cbf",
+      "value": "改用地址与配对码"
+    },
+    {
+      "name": "ohos_7245a9a",
+      "value": "环境"
+    },
+    {
+      "name": "ohos_2c1c6780",
+      "value": "环境已断开，仍可查看缓存消息。"
+    },
+    {
+      "name": "ohos_1eb78c03",
+      "value": "环境请求"
+    },
+    {
+      "name": "ohos_90c83070",
+      "value": "环境不可用"
+    },
+    {
+      "name": "ohos_273b1ccb",
+      "value": "环境"
+    },
+    {
+      "name": "ohos_cc925e40",
+      "value": "已有文件夹"
+    },
+    {
+      "name": "ohos_e2dd86ac",
+      "value": "已退出"
+    },
+    {
+      "name": "ohos_e7d05501",
+      "value": "展开"
+    },
+    {
+      "name": "ohos_28fd4507",
+      "value": "极高"
+    },
+    {
+      "name": "ohos_6cb4bdd3",
+      "value": "失败"
+    },
+    {
+      "name": "ohos_702aca4a",
+      "value": "请求反馈"
+    },
+    {
+      "name": "ohos_13ca5219",
+      "value": "文件改动"
+    },
+    {
+      "name": "ohos_b3666c53",
+      "value": "文件预览"
+    },
+    {
+      "name": "ohos_5dd7b685",
+      "value": "文件搜索"
+    },
+    {
+      "name": "ohos_5a539ae3",
+      "value": "文件建议需要已连接的项目。"
+    },
+    {
+      "name": "ohos_e71d1b30",
+      "value": "文件"
+    },
+    {
+      "name": "ohos_b580dfdd",
+      "value": "正在查找环境…"
+    },
+    {
+      "name": "ohos_35814c20",
+      "value": "请在浏览器中完成登录。"
+    },
+    {
+      "name": "ohos_3b2277da",
+      "value": "首条消息"
+    },
+    {
+      "name": "ohos_4dce3c48",
+      "value": "分支会话"
+    },
+    {
+      "name": "ohos_8b73e05",
+      "value": "位于 %1$s"
+    },
+    {
+      "name": "ohos_574902c",
+      "value": "分组"
+    },
+    {
+      "name": "ohos_1f8de81f",
+      "value": "分组名称"
+    },
+    {
+      "name": "ohos_7a7019d9",
+      "value": "HUKS 签名已验证"
+    },
+    {
+      "name": "ohos_c5a096f2",
+      "value": "隐藏工作日志（%1$s）"
+    },
+    {
+      "name": "ohos_be0a061d",
+      "value": "高"
+    },
+    {
+      "name": "ohos_590ca79a",
+      "value": "图片"
+    },
+    {
+      "name": "ohos_e7b25ecc",
+      "value": "图片 %1$s / %2$s"
+    },
+    {
+      "name": "ohos_fbeeed70",
+      "value": "图片不可用"
+    },
+    {
+      "name": "ohos_349c415f",
+      "value": "图片加载失败 · 重试"
+    },
+    {
+      "name": "ohos_609a8d17",
+      "value": "已请求输入"
+    },
+    {
+      "name": "ohos_8c58e834",
+      "value": "请在主机上安装或配置代码托管平台的命令行工具，然后重试。"
+    },
+    {
+      "name": "ohos_600895e0",
+      "value": "议题"
+    },
+    {
+      "name": "ohos_c0837669",
+      "value": "议题"
+    },
+    {
+      "name": "ohos_e53489a5",
+      "value": "实验功能"
+    },
+    {
+      "name": "ohos_27883792",
+      "value": "Labs 功能尚不稳定"
+    },
+    {
+      "name": "ohos_9a73db9b",
+      "value": "语言"
+    },
+    {
+      "name": "ohos_55b887e",
+      "value": "旧版"
+    },
+    {
+      "name": "ohos_8ad2f8cf",
+      "value": "浅色"
+    },
+    {
+      "name": "ohos_a57b227a",
+      "value": "Link an environment?"
+    },
+    {
+      "name": "ohos_3887d7d3",
+      "value": "链接已复制"
+    },
+    {
+      "name": "ohos_98196d74",
+      "value": "关联环境"
+    },
+    {
+      "name": "ohos_feecdfdd",
+      "value": "正在聆听 %1$s"
+    },
+    {
+      "name": "ohos_f8ce23d8",
+      "value": "加载差异"
+    },
+    {
+      "name": "ohos_1d3e3ff7",
+      "value": "加载更早的消息"
+    },
+    {
+      "name": "ohos_2b7b053e",
+      "value": "加载更多"
+    },
+    {
+      "name": "ohos_9661e814",
+      "value": "正在加载已归档会话…"
+    },
+    {
+      "name": "ohos_b614528d",
+      "value": "正在加载分支…"
+    },
+    {
+      "name": "ohos_dbdadfb",
+      "value": "正在加载环境"
+    },
+    {
+      "name": "ohos_59176c64",
+      "value": "正在加载图片…"
+    },
+    {
+      "name": "ohos_fb443c2d",
+      "value": "正在加载议题…"
+    },
+    {
+      "name": "ohos_f3b91822",
+      "value": "正在从已保存的环境加载项目和会话。"
+    },
+    {
+      "name": "ohos_24cc7874",
+      "value": "正在加载提供方命令…"
+    },
+    {
+      "name": "ohos_55261ace",
+      "value": "正在加载拉取请求…"
+    },
+    {
+      "name": "ohos_7ca92376",
+      "value": "正在加载会话"
+    },
+    {
+      "name": "ohos_2e7e4ae3",
+      "value": "加载中…"
+    },
+    {
+      "name": "ohos_c550d20f",
+      "value": "长按会话即可分组。子任务保持独立。"
+    },
+    {
+      "name": "ohos_b1dd9521",
+      "value": "低"
+    },
+    {
+      "name": "ohos_3eed16bf",
+      "value": "源代码采用 MIT 许可证。T3 商标与品牌归其权利人所有。"
+    },
+    {
+      "name": "ohos_1b06a1f8",
+      "value": "主会话"
+    },
+    {
+      "name": "ohos_e2955e21",
+      "value": "最高"
+    },
+    {
+      "name": "ohos_350d62a1",
+      "value": "测量延迟"
+    },
+    {
+      "name": "ohos_d54a9337",
+      "value": "正在测量往返延迟…"
+    },
+    {
+      "name": "ohos_9be5f96",
+      "value": "中"
+    },
+    {
+      "name": "ohos_8b725bc7",
+      "value": "合并"
+    },
+    {
+      "name": "ohos_28064199",
+      "value": "已合并"
+    },
+    {
+      "name": "ohos_38d11e8e",
+      "value": "向智能体发送消息"
+    },
+    {
+      "name": "ohos_1965a278",
+      "value": "向智能体发送消息…"
+    },
+    {
+      "name": "ohos_c24cd8a3",
+      "value": "麦克风访问权限已被拒绝。"
+    },
+    {
+      "name": "ohos_3953c530",
+      "value": "最低"
+    },
+    {
+      "name": "ohos_8285e8fa",
+      "value": "模型"
+    },
+    {
+      "name": "ohos_81e2e888",
+      "value": "已禁用每月支出。"
+    },
+    {
+      "name": "ohos_4f34d900",
+      "value": "更多"
+    },
+    {
+      "name": "ohos_2b87faa8",
+      "value": "下移"
+    },
+    {
+      "name": "ohos_f09fa8d5",
+      "value": "Move this thread?"
+    },
+    {
+      "name": "ohos_3a26fe24",
+      "value": "移动对话"
+    },
+    {
+      "name": "ohos_8ad89e96",
+      "value": "移到分组"
+    },
+    {
+      "name": "ohos_e6379e41",
+      "value": "上移"
+    },
+    {
+      "name": "ohos_5d640b9c",
+      "value": "需要处理"
+    },
+    {
+      "name": "ohos_6974ad65",
+      "value": "网络"
+    },
+    {
+      "name": "ohos_8b242db1",
+      "value": "新款"
+    },
+    {
+      "name": "ohos_b7b3f75a",
+      "value": "新建分组"
+    },
+    {
+      "name": "ohos_b358034c",
+      "value": "新建关联中的敏感操作需要审批。"
+    },
+    {
+      "name": "ohos_3459afc0",
+      "value": "新建项目"
+    },
+    {
+      "name": "ohos_b01c7d4b",
+      "value": "新建会话"
+    },
+    {
+      "name": "ohos_7cc0f942",
+      "value": "新工作树"
+    },
+    {
+      "name": "ohos_6aa63bb8",
+      "value": "未填写"
+    },
+    {
+      "name": "ohos_9767b8c1",
+      "value": "未找到已归档会话。"
+    },
+    {
+      "name": "ohos_d254db96",
+      "value": "未检测到声音"
+    },
+    {
+      "name": "ohos_5b803731",
+      "value": "没有可用的分支"
+    },
+    {
+      "name": "ohos_ef46c59e",
+      "value": "没有可审查的改动。"
+    },
+    {
+      "name": "ohos_2c919b5f",
+      "value": "未连接任何环境"
+    },
+    {
+      "name": "ohos_8831fdf9",
+      "value": "尚无环境。请添加环境以开始使用。"
+    },
+    {
+      "name": "ohos_45dfa0ae",
+      "value": "尚无环境，请与主机配对或登录 T3 Connect。"
+    },
+    {
+      "name": "ohos_845853e1",
+      "value": "未找到文件。"
+    },
+    {
+      "name": "ohos_539efcb5",
+      "value": "尚未配置代码托管服务，请在主机上登录。"
+    },
+    {
+      "name": "ohos_a7df3eb4",
+      "value": "未找到议题。"
+    },
+    {
+      "name": "ohos_4c8f9081",
+      "value": "尚未验证密钥"
+    },
+    {
+      "name": "ohos_156715f5",
+      "value": "暂无可用的关联目标。"
+    },
+    {
+      "name": "ohos_d86ca233",
+      "value": "此操作已失效"
+    },
+    {
+      "name": "ohos_a71ff4a9",
+      "value": "没有匹配的模型"
+    },
+    {
+      "name": "ohos_cd8a5b71",
+      "value": "此环境暂无可用模型"
+    },
+    {
+      "name": "ohos_2f529f2f",
+      "value": "无项目"
+    },
+    {
+      "name": "ohos_eede4590",
+      "value": "未找到项目"
+    },
+    {
+      "name": "ohos_954aef12",
+      "value": "暂无可用的提供方命令。"
+    },
+    {
+      "name": "ohos_3167a6d1",
+      "value": "未找到拉取请求。"
+    },
+    {
+      "name": "ohos_b0076cea",
+      "value": "连接检查未收到回复。"
+    },
+    {
+      "name": "ohos_1ac0b7f9",
+      "value": "未检测到语音。"
+    },
+    {
+      "name": "ohos_a089d231",
+      "value": "此文件没有文本改动。"
+    },
+    {
+      "name": "ohos_badcf4f7",
+      "value": "没有匹配的会话。"
+    },
+    {
+      "name": "ohos_5bcf8589",
+      "value": "暂无会话"
+    },
+    {
+      "name": "ohos_2eaf65e5",
+      "value": "暂无会话。"
+    },
+    {
+      "name": "ohos_789440e8",
+      "value": "此环境未提供用量限额。"
+    },
+    {
+      "name": "ohos_6d64e275",
+      "value": "此时间段暂无用量记录。"
+    },
+    {
+      "name": "ohos_304ff7fb",
+      "value": "无"
+    },
+    {
+      "name": "ohos_20c1b0b",
+      "value": "不是 Git 仓库"
+    },
+    {
+      "name": "ohos_e6116e73",
+      "value": "暂无排队消息。"
+    },
+    {
+      "name": "ohos_146a2866",
+      "value": "通知"
+    },
+    {
+      "name": "ohos_dc6b4aa",
+      "value": "关闭"
+    },
+    {
+      "name": "ohos_c47c37c8",
+      "value": "离线"
+    },
+    {
+      "name": "ohos_b3455e00",
+      "value": "当前离线，仍可查看缓存会话。"
+    },
+    {
+      "name": "ohos_713765ed",
+      "value": "Older terminal output was removed."
+    },
+    {
+      "name": "ohos_bc3b88aa",
+      "value": "在线"
+    },
+    {
+      "name": "ohos_538b10e9",
+      "value": "开放"
+    },
+    {
+      "name": "ohos_8f2c983e",
+      "value": "在 T3 Code 主机上打开“共享与访问”，获取配对链接或二维码。"
+    },
+    {
+      "name": "ohos_e219a7b0",
+      "value": "在浏览器中打开"
+    },
+    {
+      "name": "ohos_df07baaa",
+      "value": "在 %1$s 打开已迁移的会话"
+    },
+    {
+      "name": "ohos_bbe84ed5",
+      "value": "开源许可证"
+    },
+    {
+      "name": "ohos_e600c3d1",
+      "value": "正在打开已保存的连接…"
+    },
+    {
+      "name": "ohos_c2e6c149",
+      "value": "正在打开扫描器…"
+    },
+    {
+      "name": "ohos_8a5820f9",
+      "value": "其他回答"
+    },
+    {
+      "name": "ohos_ee764324",
+      "value": "输出"
+    },
+    {
+      "name": "ohos_85d93963",
+      "value": "输出已不可用。"
+    },
+    {
+      "name": "ohos_ddeadb18",
+      "value": "输出：%1$s · 思考：%2$s"
+    },
+    {
+      "name": "ohos_de6d56ca",
+      "value": "请先配对环境，再检查连接。"
+    },
+    {
+      "name": "ohos_1f60a5c",
+      "value": "配对环境"
+    },
+    {
+      "name": "ohos_b9155d8b",
+      "value": "请先配对环境以查看会话。"
+    },
+    {
+      "name": "ohos_544b057c",
+      "value": "配对码"
+    },
+    {
+      "name": "ohos_a69529a6",
+      "value": "配对失败，请检查连接；配对码过期时请重新获取链接。"
+    },
+    {
+      "name": "ohos_ac8defa1",
+      "value": "配对链接"
+    },
+    {
+      "name": "ohos_a5119d4b",
+      "value": "正在配对…"
+    },
+    {
+      "name": "ohos_83000d73",
+      "value": "上级文件夹"
+    },
+    {
+      "name": "ohos_6aa3f550",
+      "value": "通过"
+    },
+    {
+      "name": "ohos_355a146f",
+      "value": "改为粘贴配对链接"
+    },
+    {
+      "name": "ohos_ba44add8",
+      "value": "粘贴配对码"
+    },
+    {
+      "name": "ohos_a4bb3c65",
+      "value": "粘贴配对链接"
+    },
+    {
+      "name": "ohos_44f9bf2d",
+      "value": "暂停"
+    },
+    {
+      "name": "ohos_de281feb",
+      "value": "已暂停"
+    },
+    {
+      "name": "ohos_3352afdc",
+      "value": "待定"
+    },
+    {
+      "name": "ohos_b9d8a5e0",
+      "value": "持久"
+    },
+    {
+      "name": "ohos_b6e5d7dd",
+      "value": "偏好设置"
+    },
+    {
+      "name": "ohos_fdda4cf7",
+      "value": "预览"
+    },
+    {
+      "name": "ohos_7b5fea5e",
+      "value": "项目"
+    },
+    {
+      "name": "ohos_44d46a8",
+      "value": "项目访问失败，请在主机上登录代码托管平台并检查仓库权限。"
+    },
+    {
+      "name": "ohos_455b308e",
+      "value": "项目已创建，但首次提交失败。"
+    },
+    {
+      "name": "ohos_dd1922d",
+      "value": "当前环境无法创建项目"
+    },
+    {
+      "name": "ohos_bbe9ce1",
+      "value": "项目名称"
+    },
+    {
+      "name": "ohos_f671def7",
+      "value": "拉取请求"
+    },
+    {
+      "name": "ohos_4bdfc2d",
+      "value": "此会话无法使用拉取请求建议。"
+    },
+    {
+      "name": "ohos_794149cc",
+      "value": "拉取请求"
+    },
+    {
+      "name": "ohos_b7f7259c",
+      "value": "此设备不支持二维码扫描，请在下方粘贴配对链接。"
+    },
+    {
+      "name": "ohos_9a9b2a58",
+      "value": "加入队列"
+    },
+    {
+      "name": "ohos_b061e78",
+      "value": "排队消息"
+    },
+    {
+      "name": "ohos_8b98ad11",
+      "value": "排队消息：%1$s"
+    },
+    {
+      "name": "ohos_8e2e13e7",
+      "value": "推理"
+    },
+    {
+      "name": "ohos_46808f2f",
+      "value": "推理强度"
+    },
+    {
+      "name": "ohos_ce43c3b3",
+      "value": "识别服务不可用。"
+    },
+    {
+      "name": "ohos_684e5ca",
+      "value": "正在重新连接"
+    },
+    {
+      "name": "ohos_815aad4",
+      "value": "刷新"
+    },
+    {
+      "name": "ohos_a117442a",
+      "value": "刷新环境"
+    },
+    {
+      "name": "ohos_df2738c6",
+      "value": "正在刷新…"
+    },
+    {
+      "name": "ohos_f050c067",
+      "value": "已拒绝"
+    },
+    {
+      "name": "ohos_c5351f37",
+      "value": "中继地址"
+    },
+    {
+      "name": "ohos_21a5901d",
+      "value": "移除"
+    },
+    {
+      "name": "ohos_26016bf0",
+      "value": "移除 %1$s"
+    },
+    {
+      "name": "ohos_a2507e5",
+      "value": "要将所有会话移出此分组吗？"
+    },
+    {
+      "name": "ohos_ca267000",
+      "value": "移除环境"
+    },
+    {
+      "name": "ohos_7982b32d",
+      "value": "移除环境？"
+    },
+    {
+      "name": "ohos_28d12b38",
+      "value": "从分组中移除"
+    },
+    {
+      "name": "ohos_29f524a0",
+      "value": "重命名分组"
+    },
+    {
+      "name": "ohos_b41fb578",
+      "value": "重新打开"
+    },
+    {
+      "name": "ohos_29b17a6",
+      "value": "重置凭据"
+    },
+    {
+      "name": "ohos_a8bff5ae",
+      "value": "重置已保存的凭据？"
+    },
+    {
+      "name": "ohos_eeefa804",
+      "value": "重置时间：%1$s"
+    },
+    {
+      "name": "ohos_13e10788",
+      "value": "回复已发送"
+    },
+    {
+      "name": "ohos_2f44ed8c",
+      "value": "重新开始"
+    },
+    {
+      "name": "ohos_71a54881",
+      "value": "重新启动终端？"
+    },
+    {
+      "name": "ohos_b325856e",
+      "value": "重新启动将停止当前 Shell 并清空其历史记录。"
+    },
+    {
+      "name": "ohos_3dfcef8b",
+      "value": "恢复会话"
+    },
+    {
+      "name": "ohos_e903d6e1",
+      "value": "结果已截断，请缩小搜索范围。"
+    },
+    {
+      "name": "ohos_454d1d8a",
+      "value": "继续"
+    },
+    {
+      "name": "ohos_8036af59",
+      "value": "重试"
+    },
+    {
+      "name": "ohos_10054f70",
+      "value": "审查差异"
+    },
+    {
+      "name": "ohos_7a178893",
+      "value": "检查配对链接"
+    },
+    {
+      "name": "ohos_d8a552af",
+      "value": "正在运行 %1$s"
+    },
+    {
+      "name": "ohos_b4fab9ad",
+      "value": "正在执行命令"
+    },
+    {
+      "name": "ohos_f8f4d5de",
+      "value": "已运行 %1$s"
+    },
+    {
+      "name": "ohos_a22955a6",
+      "value": "保存云端配置"
+    },
+    {
+      "name": "ohos_547a24b2",
+      "value": "保存排队消息"
+    },
+    {
+      "name": "ohos_5355effe",
+      "value": "保存标题"
+    },
+    {
+      "name": "ohos_f02f7a79",
+      "value": "无法解密已保存的凭据，请重置后重新连接。"
+    },
+    {
+      "name": "ohos_c5358468",
+      "value": "扫描二维码"
+    },
+    {
+      "name": "ohos_eae504e1",
+      "value": "搜索模型"
+    },
+    {
+      "name": "ohos_644e6e3d",
+      "value": "搜索拉取请求或粘贴链接"
+    },
+    {
+      "name": "ohos_9d432950",
+      "value": "搜索会话"
+    },
+    {
+      "name": "ohos_9420d05c",
+      "value": "搜索会话、项目和环境"
+    },
+    {
+      "name": "ohos_4305dd5f",
+      "value": "搜索工作区文件"
+    },
+    {
+      "name": "ohos_7384486d",
+      "value": "请求提供凭据"
+    },
+    {
+      "name": "ohos_f1572fdd",
+      "value": "Select a workspace first."
+    },
+    {
+      "name": "ohos_f28e14cf",
+      "value": "发送"
+    },
+    {
+      "name": "ohos_960025e",
+      "value": "服务器地址"
+    },
+    {
+      "name": "ohos_5b36dba0",
+      "value": "服务器源地址"
+    },
+    {
+      "name": "ohos_42d1b916",
+      "value": "服务器源地址（https://…）"
+    },
+    {
+      "name": "ohos_4b058728",
+      "value": "设置"
+    },
+    {
+      "name": "ohos_1f5fb29a",
+      "value": "搞定"
+    },
+    {
+      "name": "ohos_4f856dd8",
+      "value": "分享"
+    },
+    {
+      "name": "ohos_d4f86bd0",
+      "value": "分享最新消息"
+    },
+    {
+      "name": "ohos_fcc5d010",
+      "value": "此设备不支持分享。"
+    },
+    {
+      "name": "ohos_b137522a",
+      "value": "显示已归档"
+    },
+    {
+      "name": "ohos_d9bb06bb",
+      "value": "显示已归档会话"
+    },
+    {
+      "name": "ohos_4043bfcd",
+      "value": "收起"
+    },
+    {
+      "name": "ohos_4f00845f",
+      "value": "显示工作日志（%1$s）"
+    },
+    {
+      "name": "ohos_cb0e3a13",
+      "value": "登录 T3 Connect"
+    },
+    {
+      "name": "ohos_716c284f",
+      "value": "登录后连接与你的账号关联的环境。"
+    },
+    {
+      "name": "ohos_8b4f3c70",
+      "value": "退出登录"
+    },
+    {
+      "name": "ohos_3f00a433",
+      "value": "登录未完成，请重新登录。"
+    },
+    {
+      "name": "ohos_199f6001",
+      "value": "已登录，关联环境显示在上方。"
+    },
+    {
+      "name": "ohos_2ebfc87",
+      "value": "已登录，正在等待连接。"
+    },
+    {
+      "name": "ohos_31e9e09f",
+      "value": "部分项目加载失败，请检查主机上的远程仓库地址和代码托管工具。"
+    },
+    {
+      "name": "ohos_4030a7f9",
+      "value": "启动终端"
+    },
+    {
+      "name": "ohos_a489de69",
+      "value": "开始会话"
+    },
+    {
+      "name": "ohos_2ae7c6df",
+      "value": "正在启动语音…"
+    },
+    {
+      "name": "ohos_15c5788d",
+      "value": "正在启动…"
+    },
+    {
+      "name": "ohos_d35b7137",
+      "value": "状态：%1$s"
+    },
+    {
+      "name": "ohos_4b7f7705",
+      "value": "停止"
+    },
+    {
+      "name": "ohos_7d165a23",
+      "value": "结束听写"
+    },
+    {
+      "name": "ohos_52431c2e",
+      "value": "提交答案"
+    },
+    {
+      "name": "ohos_6468cd29",
+      "value": "正在提交…"
+    },
+    {
+      "name": "ohos_2c59f11c",
+      "value": "子任务"
+    },
+    {
+      "name": "ohos_6be6f488",
+      "value": "支持"
+    },
+    {
+      "name": "ohos_7d5d1020",
+      "value": "正在同步会话…"
+    },
+    {
+      "name": "ohos_8f3184bc",
+      "value": "跟随系统"
+    },
+    {
+      "name": "ohos_370edca0",
+      "value": "点按说话（普通话）"
+    },
+    {
+      "name": "ohos_f7137761",
+      "value": "点击停止"
+    },
+    {
+      "name": "ohos_93c562d1",
+      "value": "终端"
+    },
+    {
+      "name": "ohos_5ca10641",
+      "value": "输入终端命令"
+    },
+    {
+      "name": "ohos_d0646deb",
+      "value": "暂无输出。启动终端后即可运行命令。"
+    },
+    {
+      "name": "ohos_ddc3d9ef",
+      "value": "测试租户"
+    },
+    {
+      "name": "ohos_8a18e226",
+      "value": "二维码内容为空，请改为粘贴配对链接。"
+    },
+    {
+      "name": "ohos_75308644",
+      "value": "此设备上受影响的凭据将被移除。请重新配对或登录以恢复连接。"
+    },
+    {
+      "name": "ohos_8adb5ada",
+      "value": "已连接的环境未报告任何项目。"
+    },
+    {
+      "name": "ohos_127aa797",
+      "value": "已保存的环境处于离线状态。请检查 URL 或启动该环境，然后重试。"
+    },
+    {
+      "name": "ohos_e3143288",
+      "value": "The server truncated this diff."
+    },
+    {
+      "name": "ohos_a5af5113",
+      "value": "The server truncated this file."
+    },
+    {
+      "name": "ohos_22e0cb46",
+      "value": "The terminal reported an error."
+    },
+    {
+      "name": "ohos_da78185f",
+      "value": "无法同步时间线，若有缓存则显示缓存消息。"
+    },
+    {
+      "name": "ohos_468242dd",
+      "value": "正在思考"
+    },
+    {
+      "name": "ohos_9ab2ca8b",
+      "value": "这将清除此设备上保存的连接与离线缓存。"
+    },
+    {
+      "name": "ohos_f589be5c",
+      "value": "此会话已不可用。"
+    },
+    {
+      "name": "ohos_ea904991",
+      "value": "会话"
+    },
+    {
+      "name": "ohos_f486f9eb",
+      "value": "会话分组"
+    },
+    {
+      "name": "ohos_3d9442fe",
+      "value": "会话为只读或已断开连接"
+    },
+    {
+      "name": "ohos_122d2eee",
+      "value": "Thread settings"
+    },
+    {
+      "name": "ohos_ddb98cd3",
+      "value": "线程标题"
+    },
+    {
+      "name": "ohos_dd476dba",
+      "value": "会话工具"
+    },
+    {
+      "name": "ohos_c971536c",
+      "value": "同一分组的会话会列在一起，也可跨项目和机器。"
+    },
+    {
+      "name": "ohos_24d471a9",
+      "value": "标题"
+    },
+    {
+      "name": "ohos_111afd90",
+      "value": "Token：%1$s · 费用：$%2$s"
+    },
+    {
+      "name": "ohos_7841e629",
+      "value": "工具调用"
+    },
+    {
+      "name": "ohos_d36ca235",
+      "value": "正在转写…"
+    },
+    {
+      "name": "ohos_2298b4eb",
+      "value": "Ultrathink"
+    },
+    {
+      "name": "ohos_6a74474a",
+      "value": "恢复会话"
+    },
+    {
+      "name": "ohos_48015320",
+      "value": "取消归档"
+    },
+    {
+      "name": "ohos_86207d8c",
+      "value": "取消分组"
+    },
+    {
+      "name": "ohos_cc200e59",
+      "value": "未知"
+    },
+    {
+      "name": "ohos_68260637",
+      "value": "请解锁设备后重试打开已保存的连接。"
+    },
+    {
+      "name": "ohos_9b11d6a4",
+      "value": "基于 T3 Code 的非官方 HarmonyOS 客户端，与 T3 Tools, Inc. 无关联，亦未经其背书。"
+    },
+    {
+      "name": "ohos_a48cbd20",
+      "value": "主机不支持该代码托管平台。"
+    },
+    {
+      "name": "ohos_7f550b68",
+      "value": "未命名会话"
+    },
+    {
+      "name": "ohos_7878b0ec",
+      "value": "最多 8 个附件，总计 24 MiB，单张图片不超过 10 MiB。"
+    },
+    {
+      "name": "ohos_740f2048",
+      "value": "用量"
+    },
+    {
+      "name": "ohos_d6272d0c",
+      "value": "此环境的用量数据不可用。"
+    },
+    {
+      "name": "ohos_c6b4f548",
+      "value": "用量限额"
+    },
+    {
+      "name": "ohos_9a1a896a",
+      "value": "用量限额暂不可用。"
+    },
+    {
+      "name": "ohos_5e28746d",
+      "value": "联调请使用测试租户；用于生产前请确认品牌授权。"
+    },
+    {
+      "name": "ohos_815a99e3",
+      "value": "使用其他地址"
+    },
+    {
+      "name": "ohos_a92bc25d",
+      "value": "使用环境"
+    },
+    {
+      "name": "ohos_f3a3765e",
+      "value": "正在验证账号…"
+    },
+    {
+      "name": "ohos_c9450e48",
+      "value": "等待中"
+    },
+    {
+      "name": "ohos_2a6018dc",
+      "value": "正在等待子任务"
+    },
+    {
+      "name": "ohos_d026b6f7",
+      "value": "等待连接"
+    },
+    {
+      "name": "ohos_9d51d8fb",
+      "value": "网页搜索"
+    },
+    {
+      "name": "ohos_b4ba05fd",
+      "value": "WebSocket 会话"
+    },
+    {
+      "name": "ohos_2d671473",
+      "value": "你希望智能体完成什么任务？"
+    },
+    {
+      "name": "ohos_8b0c182d",
+      "value": "时间范围：%1$s 至 %2$s"
+    },
+    {
+      "name": "ohos_c08b976a",
+      "value": "处理中…"
+    },
+    {
+      "name": "ohos_9c715eea",
+      "value": "自动换行"
+    },
+    {
+      "name": "ohos_6355b6e6",
+      "value": "撰写评论"
+    },
+    {
+      "name": "ohos_8b7d675c",
+      "value": "撰写审查评论"
+    },
+    {
+      "name": "ohos_b5bdd13c",
+      "value": "你"
+    },
+    {
+      "name": "ohos_212940e8",
+      "value": "你的回答"
+    },
+    {
+      "name": "ohos_9afb0a61",
+      "value": "身份验证失败"
+    },
+    {
+      "name": "ohos_845df81c",
+      "value": "已取消"
+    },
+    {
+      "name": "ohos_ebee50c5",
+      "value": "已关闭"
+    },
+    {
+      "name": "ohos_f4748112",
+      "value": "已完成"
+    },
+    {
+      "name": "ohos_b576858c",
+      "value": "草稿"
+    },
+    {
+      "name": "ohos_e0accfb4",
+      "value": "失败"
+    },
+    {
+      "name": "ohos_f618f139",
+      "value": "hidden"
+    },
+    {
+      "name": "ohos_c301cf93",
+      "value": "空闲"
+    },
+    {
+      "name": "ohos_56215751",
+      "value": "已中断"
+    },
+    {
+      "name": "ohos_38309b79",
+      "value": "已合并"
+    },
+    {
+      "name": "ohos_521886c5",
+      "value": "网络异常"
+    },
+    {
+      "name": "ohos_771aa43f",
+      "value": "未找到"
+    },
+    {
+      "name": "ohos_d35ec4c9",
+      "value": "未关闭"
+    },
+    {
+      "name": "ohos_ce34e117",
+      "value": "建立连接中"
+    },
+    {
+      "name": "ohos_99bf7f3c",
+      "value": "待处理"
+    },
+    {
+      "name": "ohos_909c7ecf",
+      "value": "准备中"
+    },
+    {
+      "name": "ohos_fb2805b5",
+      "value": "协议不兼容"
+    },
+    {
+      "name": "ohos_58300254",
+      "value": "排队中"
+    },
+    {
+      "name": "ohos_728f96d4",
+      "value": "远程环境不可用"
+    },
+    {
+      "name": "ohos_147eb74c",
+      "value": "运行中"
+    },
+    {
+      "name": "ohos_3a5fbf10",
+      "value": "成功"
+    },
+    {
+      "name": "ohos_d10b31f6",
+      "value": "同步中"
+    },
+    {
+      "name": "ohos_97f68388",
+      "value": "请求超时"
+    },
+    {
+      "name": "ohos_3be54730",
+      "value": "暂不支持"
+    },
+    {
+      "name": "ohos_eeda06a8",
+      "value": "等待中"
+    }
+  ]
+}

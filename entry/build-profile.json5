@@ -1,0 +1,8 @@
+{
+  "apiType": "stageMode",
+  "buildOption": { "sourceOption": { "workers": ["./src/main/ets/workers/RuntimeWorker.ets"] } },
+  "buildOptionSet": [{ "name": "release", "debuggable": false, "arkOptions": { "obfuscation": {
+    "ruleOptions": { "enable": true, "files": ["./obfuscation-rules.txt"] }
+  } } }],
+  "targets": [{ "name": "default" }, { "name": "ohosTest" }]
+}

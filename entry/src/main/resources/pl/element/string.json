@@ -1,0 +1,2592 @@
+{
+  "string": [
+    {
+      "name": "entry_label",
+      "value": "Agent Harbor"
+    },
+    {
+      "name": "microphone_reason",
+      "value": "Dźwięk jest nagrywany tylko podczas dyktowania."
+    },
+    {
+      "name": "mobile_016a8894ec3445da",
+      "value": "Rozgrupuj wątki"
+    },
+    {
+      "name": "mobile_020d18c320e5dd3f",
+      "value": "Przenieś w dół"
+    },
+    {
+      "name": "mobile_0252bf89fc49c890",
+      "value": "Wyłączone"
+    },
+    {
+      "name": "mobile_0311ab4e64a48fbf",
+      "value": "Kontekst"
+    },
+    {
+      "name": "mobile_0487e070e5500e83",
+      "value": "Starsza"
+    },
+    {
+      "name": "mobile_053874d81eaeaa89",
+      "value": "Limity użycia"
+    },
+    {
+      "name": "mobile_06a6837ef2355d03",
+      "value": "Sprawdzanie zapisanych środowisk na tym urządzeniu."
+    },
+    {
+      "name": "mobile_07f0df035a3cea89",
+      "value": "Zażądano danych wejściowych"
+    },
+    {
+      "name": "mobile_0b5fd614f5e2d41c",
+      "value": "Otwarte"
+    },
+    {
+      "name": "mobile_0bd010593ad7eac7",
+      "value": "Wybierz model"
+    },
+    {
+      "name": "mobile_0bfeccb3889fefd7",
+      "value": "Komentarz"
+    },
+    {
+      "name": "mobile_0c883e0c85fa0dc2",
+      "value": "Kod"
+    },
+    {
+      "name": "mobile_0d1ccc6c6b96a0d4",
+      "value": "Wszystko"
+    },
+    {
+      "name": "mobile_0dba4d3b48f689c8",
+      "value": "Kolejka"
+    },
+    {
+      "name": "mobile_0fd616f271df36e3",
+      "value": "otwarty"
+    },
+    {
+      "name": "mobile_1055bdbfa8f7525f",
+      "value": "Wątki z grupy są wyświetlane razem, także z różnych projektów i komputerów."
+    },
+    {
+      "name": "mobile_10cef7320fb0d0e9",
+      "value": "Przywróć z archiwum"
+    },
+    {
+      "name": "mobile_10da7d087cc8511f",
+      "value": "Zamknij"
+    },
+    {
+      "name": "mobile_11635de46626cc0f",
+      "value": "Odrzuć"
+    },
+    {
+      "name": "mobile_1409add0e5c69e07",
+      "value": "Użyj środowiska"
+    },
+    {
+      "name": "mobile_146f0153eea600a0",
+      "value": "Nazwa projektu"
+    },
+    {
+      "name": "mobile_14a6a3829120a098",
+      "value": "Kontrole"
+    },
+    {
+      "name": "mobile_151bdbc3fd1566aa",
+      "value": "Dodaj środowisko"
+    },
+    {
+      "name": "mobile_18a4c64a0e82dd64",
+      "value": "Jasny"
+    },
+    {
+      "name": "mobile_1b88033bee5a9d4e",
+      "value": "Wysyłanie…"
+    },
+    {
+      "name": "mobile_1baf224aab602ee7",
+      "value": "Zamknij obraz"
+    },
+    {
+      "name": "mobile_1bd9dfcadea4c554",
+      "value": "Uruchomiono %1$s"
+    },
+    {
+      "name": "mobile_1beaf4a85c14844b",
+      "value": "Kod parowania"
+    },
+    {
+      "name": "mobile_1d712cbfb1c36bc6",
+      "value": "Nazwa grupy"
+    },
+    {
+      "name": "mobile_201d23b39a70d0df",
+      "value": "Wznów"
+    },
+    {
+      "name": "mobile_23690dc2752c51ab",
+      "value": "Dokończone"
+    },
+    {
+      "name": "mobile_2451a27fb2dd15e8",
+      "value": "Nie ma jeszcze wątków"
+    },
+    {
+      "name": "mobile_24b2406e0c651daa",
+      "value": "scalony"
+    },
+    {
+      "name": "mobile_24cb27df6ff1c9fc",
+      "value": "Zatwierdź"
+    },
+    {
+      "name": "mobile_276c164b589875ce",
+      "value": "Środowisko"
+    },
+    {
+      "name": "mobile_27a6b1d0f7d6626c",
+      "value": "Nowy wątek"
+    },
+    {
+      "name": "mobile_280c97ea2a4db41e",
+      "value": "Ładowanie obrazu…"
+    },
+    {
+      "name": "mobile_295506a7f56f39ef",
+      "value": "Wstrzymane"
+    },
+    {
+      "name": "mobile_2972f2817ea47c52",
+      "value": "Łączenie…"
+    },
+    {
+      "name": "mobile_2d953f6a28ba58e5",
+      "value": "Wybierz plik"
+    },
+    {
+      "name": "mobile_2f50aa20dc2b1bf0",
+      "value": "Grupy wątków"
+    },
+    {
+      "name": "mobile_3230b4dad06dff84",
+      "value": "Użycie"
+    },
+    {
+      "name": "mobile_3411f7cf694a00c3",
+      "value": "Komentarze"
+    },
+    {
+      "name": "mobile_3731506899160dae",
+      "value": "Wywołanie narzędzia"
+    },
+    {
+      "name": "mobile_3c1b66a2c683daa3",
+      "value": "Wyślij"
+    },
+    {
+      "name": "mobile_3d7a303d3e2151e2",
+      "value": "Uruchamianie…"
+    },
+    {
+      "name": "mobile_3e6dabf84db3ba18",
+      "value": "Prześlij odpowiedzi"
+    },
+    {
+      "name": "mobile_3e8600bbd366d3b6",
+      "value": "Skopiuj link"
+    },
+    {
+      "name": "mobile_3f7a4f552eb9ee75",
+      "value": "Połączono"
+    },
+    {
+      "name": "mobile_40676cb9dd979252",
+      "value": "Więcej"
+    },
+    {
+      "name": "mobile_4232ec1946495fe2",
+      "value": "Wczytywanie wątków"
+    },
+    {
+      "name": "mobile_4289aa2fe13992f5",
+      "value": "Język"
+    },
+    {
+      "name": "mobile_434e56cd74e98446",
+      "value": "Wstrzymaj"
+    },
+    {
+      "name": "mobile_45309e4e87cd56db",
+      "value": "Łączenie ze środowiskiem"
+    },
+    {
+      "name": "mobile_476fd625ccf17b09",
+      "value": "Brak połączonych środowisk"
+    },
+    {
+      "name": "mobile_47d6ff1f1ce9259b",
+      "value": "Utwórz projekt"
+    },
+    {
+      "name": "mobile_4afa63da40a79c24",
+      "value": "System"
+    },
+    {
+      "name": "mobile_4d2f2a8680252882",
+      "value": "Wyjście"
+    },
+    {
+      "name": "mobile_505a2a9deaa8fa0e",
+      "value": "Wyloguj się"
+    },
+    {
+      "name": "mobile_53bd5713144c647c",
+      "value": "Gałąź bazowa"
+    },
+    {
+      "name": "mobile_54c7a415088f5c81",
+      "value": "Tytuł wątku"
+    },
+    {
+      "name": "mobile_552e6bb504844616",
+      "value": "Wczytywanie projektów i wątków z zapisanego środowiska."
+    },
+    {
+      "name": "mobile_56b266bf0bdd0a1c",
+      "value": "Dodaj do grupy"
+    },
+    {
+      "name": "mobile_56d3f4a265db57b9",
+      "value": "Odświeżanie…"
+    },
+    {
+      "name": "mobile_5bd53cc3c8ecec50",
+      "value": "Wczytywanie środowisk"
+    },
+    {
+      "name": "mobile_5c9546c1890c92e4",
+      "value": "Ustawienia"
+    },
+    {
+      "name": "mobile_5dc6cba26d903a84",
+      "value": "Oczekująca"
+    },
+    {
+      "name": "mobile_5fc39e81d8249875",
+      "value": "Środowiska"
+    },
+    {
+      "name": "mobile_5fff69737b24d87d",
+      "value": "Szkic"
+    },
+    {
+      "name": "mobile_60ba55c0bc79472b",
+      "value": "oczekuje"
+    },
+    {
+      "name": "mobile_64f1aeaf473ec492",
+      "value": "Brak pasujących modeli"
+    },
+    {
+      "name": "mobile_65be55ab7a5695a0",
+      "value": "Labs"
+    },
+    {
+      "name": "mobile_6622ca7bd0bfb109",
+      "value": "Odrzuć"
+    },
+    {
+      "name": "mobile_6709f3d2bb833134",
+      "value": "Łączenie ponownie"
+    },
+    {
+      "name": "mobile_688481c7d3782a33",
+      "value": "Nowy worktree"
+    },
+    {
+      "name": "mobile_6958c12e7c5bf16f",
+      "value": "Ponów"
+    },
+    {
+      "name": "mobile_6984eaf8ef935d1e",
+      "value": "Przenieś wątek"
+    },
+    {
+      "name": "mobile_6a34c0d17c259cc9",
+      "value": "Brak projektu"
+    },
+    {
+      "name": "mobile_6a46665bf291e113",
+      "value": "Udostępnij"
+    },
+    {
+      "name": "mobile_6e5333e2ae0c75fd",
+      "value": "Wygląd"
+    },
+    {
+      "name": "mobile_702991d004304b1c",
+      "value": "oczekuje"
+    },
+    {
+      "name": "mobile_70ea96f13745580c",
+      "value": "Skopiuj"
+    },
+    {
+      "name": "mobile_7160327ea6c0726c",
+      "value": "Otwórz w przeglądarce"
+    },
+    {
+      "name": "mobile_72161971be7a78f6",
+      "value": "Wykonywanie polecenia"
+    },
+    {
+      "name": "mobile_73e8b461a9d43596",
+      "value": "Rozwiń"
+    },
+    {
+      "name": "mobile_742ebcf8df19d4d8",
+      "value": "Skomentuj"
+    },
+    {
+      "name": "mobile_744985ab3a0d1e4e",
+      "value": "Anuluj"
+    },
+    {
+      "name": "mobile_765df8cc0e8f9ddd",
+      "value": "Zmiana pliku"
+    },
+    {
+      "name": "mobile_7680872380257a67",
+      "value": "Zawijaj wiersze"
+    },
+    {
+      "name": "mobile_768276567a03861e",
+      "value": "Dokończ"
+    },
+    {
+      "name": "mobile_78ae0b1006dcefe8",
+      "value": "Nie znaleziono projektów"
+    },
+    {
+      "name": "mobile_78b96e6088c4cb45",
+      "value": "Usuń z grupy"
+    },
+    {
+      "name": "mobile_795f6b613f378165",
+      "value": "Usuń"
+    },
+    {
+      "name": "mobile_7972b771c0723991",
+      "value": "To nie jest repozytorium Git"
+    },
+    {
+      "name": "mobile_7c2012f984145017",
+      "value": "Utwórz zadanie, aby rozpocząć nową sesję kodowania w jednym z Twoich połączonych projektów."
+    },
+    {
+      "name": "mobile_7c3adb711cde1998",
+      "value": "Tworzy %1$s"
+    },
+    {
+      "name": "mobile_7c8d8879807f87f4",
+      "value": "Pokaż mniej"
+    },
+    {
+      "name": "mobile_7ca97056e5a14fad",
+      "value": "Offline"
+    },
+    {
+      "name": "mobile_7faad0b047fe4aa9",
+      "value": "Zeskanuj kod QR"
+    },
+    {
+      "name": "mobile_83a00a8b00f571db",
+      "value": "Bieżący checkout"
+    },
+    {
+      "name": "mobile_88e62b27bfc8fb32",
+      "value": "szkic"
+    },
+    {
+      "name": "mobile_8b28515eed532490",
+      "value": "Archived"
+    },
+    {
+      "name": "mobile_8b479a8cc85ec5d8",
+      "value": "Szukaj wątków"
+    },
+    {
+      "name": "mobile_91c3bfc16eff1f65",
+      "value": "Przeszukiwanie plików"
+    },
+    {
+      "name": "mobile_91d4bb5c268624f3",
+      "value": "Odśwież"
+    },
+    {
+      "name": "mobile_946012c2d263ccd3",
+      "value": "Myślenie"
+    },
+    {
+      "name": "mobile_9842880493c5d4b3",
+      "value": "Oczekujące"
+    },
+    {
+      "name": "mobile_99509346327b9ec1",
+      "value": "Wstecz"
+    },
+    {
+      "name": "mobile_9a8b3449e0fcf103",
+      "value": "Ciemny"
+    },
+    {
+      "name": "mobile_9cf0f8efc3906636",
+      "value": "niepowodzenie"
+    },
+    {
+      "name": "mobile_9e804a6f336ca577",
+      "value": "Zażądano zatwierdzenia"
+    },
+    {
+      "name": "mobile_9f6b439458af058c",
+      "value": "Łączenie"
+    },
+    {
+      "name": "mobile_a08dc15d5a75f0af",
+      "value": "Tytuł"
+    },
+    {
+      "name": "mobile_a1b1ad7638c27b05",
+      "value": "Zapisane środowisko jest offline. Sprawdź adres URL albo uruchom środowisko, a następnie spróbuj ponownie."
+    },
+    {
+      "name": "mobile_a2abf7c762846f68",
+      "value": "Obraz"
+    },
+    {
+      "name": "mobile_a39354fa42762173",
+      "value": "Scalone"
+    },
+    {
+      "name": "mobile_a3f19ba5f71bb931",
+      "value": "Cofnij dokończenie"
+    },
+    {
+      "name": "mobile_a7ddc2e3231f2462",
+      "value": "Odśwież środowiska"
+    },
+    {
+      "name": "mobile_a931b140eb11a189",
+      "value": "Zakończony"
+    },
+    {
+      "name": "mobile_a98430e73239726f",
+      "value": "Dodaj projekt"
+    },
+    {
+      "name": "mobile_aaefb2f83f151149",
+      "value": "Domyślny"
+    },
+    {
+      "name": "mobile_aafd11c2573b140b",
+      "value": "Zamknięte"
+    },
+    {
+      "name": "mobile_aafff7419638bdb2",
+      "value": "Ty"
+    },
+    {
+      "name": "mobile_acd51e3666266cfb",
+      "value": "Wybierz model"
+    },
+    {
+      "name": "mobile_aff931ed5de6d89b",
+      "value": "Trafia do %1$s"
+    },
+    {
+      "name": "mobile_b0a2aea74890dbd9",
+      "value": "Środowisko niedostępne"
+    },
+    {
+      "name": "mobile_b2f422561edac144",
+      "value": "działa"
+    },
+    {
+      "name": "mobile_b35682794f0edef1",
+      "value": "Połączenia"
+    },
+    {
+      "name": "mobile_b41988d3bac56d0c",
+      "value": "Nie wykryto mowy."
+    },
+    {
+      "name": "mobile_b6bcd5a674924f68",
+      "value": "Pull requesty"
+    },
+    {
+      "name": "mobile_b80b9f86f2172c46",
+      "value": "Wszystkie projekty"
+    },
+    {
+      "name": "mobile_bad8d825cfbc6c4c",
+      "value": "Auto"
+    },
+    {
+      "name": "mobile_bb65b41e1b95fb8b",
+      "value": "Bezpośrednio"
+    },
+    {
+      "name": "mobile_c09ec4b564598a2f",
+      "value": "Uruchom ponownie"
+    },
+    {
+      "name": "mobile_c0ba1ec68e4e3faf",
+      "value": "Polecenie"
+    },
+    {
+      "name": "mobile_c2cb29128044e0d2",
+      "value": "Nowa grupa"
+    },
+    {
+      "name": "mobile_c2cd1abeed1da46d",
+      "value": "Kompaktowanie kontekstu"
+    },
+    {
+      "name": "mobile_c58b93a7d1fc5b54",
+      "value": "Zgłoszenie"
+    },
+    {
+      "name": "mobile_c64ab020a8d1c210",
+      "value": "Model"
+    },
+    {
+      "name": "mobile_c799e4f42463451c",
+      "value": "Usuń środowisko"
+    },
+    {
+      "name": "mobile_ca2186d929e928bc",
+      "value": "Usuń %1$s"
+    },
+    {
+      "name": "mobile_ca49803f0ea85df9",
+      "value": "Diagnostyka połączeń"
+    },
+    {
+      "name": "mobile_caba0d2991f8a230",
+      "value": "Zaawansowane"
+    },
+    {
+      "name": "mobile_cb1660ea32c16e1b",
+      "value": "Pracuje…"
+    },
+    {
+      "name": "mobile_cc499174112e9433",
+      "value": "Nie przechodzą"
+    },
+    {
+      "name": "mobile_cdb305d7c5065a39",
+      "value": "Wątek"
+    },
+    {
+      "name": "mobile_cebc83d08a9ca1ac",
+      "value": "Wyjście nie jest już dostępne."
+    },
+    {
+      "name": "mobile_cf7962a96a14d4ef",
+      "value": "Brak dostępnych gałęzi"
+    },
+    {
+      "name": "mobile_cf8ae88059c0f90f",
+      "value": "Pull request"
+    },
+    {
+      "name": "mobile_cfa7bb72203c70a8",
+      "value": "Dodaj załącznik"
+    },
+    {
+      "name": "mobile_d01cbbcbbb3545c6",
+      "value": "Przenieś w górę"
+    },
+    {
+      "name": "mobile_d35e15e79ab8b8eb",
+      "value": "Wątek bez tytułu"
+    },
+    {
+      "name": "mobile_d373676784a91203",
+      "value": "zamknięty"
+    },
+    {
+      "name": "mobile_d39f4427827563b3",
+      "value": "Wczytaj więcej"
+    },
+    {
+      "name": "mobile_d49a2e7210b8429e",
+      "value": "Zarchiwizuj"
+    },
+    {
+      "name": "mobile_d82c798dc86b7efd",
+      "value": "Przechodzą"
+    },
+    {
+      "name": "mobile_da538f16f19de0d3",
+      "value": "Wczytywanie…"
+    },
+    {
+      "name": "mobile_dbdf2bf688ab29ef",
+      "value": "Zatrzymaj"
+    },
+    {
+      "name": "mobile_dea49c81fa97b424",
+      "value": "Funkcje Labs nie są stabilne"
+    },
+    {
+      "name": "mobile_e2735f656cbb57ce",
+      "value": "Ładowanie gałęzi…"
+    },
+    {
+      "name": "mobile_e383e5fef833243b",
+      "value": "Zmień nazwę grupy"
+    },
+    {
+      "name": "mobile_e5680bbaf9f83c44",
+      "value": "Projekt"
+    },
+    {
+      "name": "mobile_e5739bec88e46560",
+      "value": "Dodaj środowisko, aby wczytać projekty i rozpocząć sesje kodowania."
+    },
+    {
+      "name": "mobile_e656320ba55dca04",
+      "value": "Terminal"
+    },
+    {
+      "name": "mobile_e80ac53c256085a3",
+      "value": "Pliki"
+    },
+    {
+      "name": "mobile_e94e473de6830d10",
+      "value": "Grupa"
+    },
+    {
+      "name": "mobile_e97a2d246812a23c",
+      "value": "Obraz niedostępny"
+    },
+    {
+      "name": "mobile_ea787f86d6102a07",
+      "value": "Aktywne"
+    },
+    {
+      "name": "mobile_eb3d2650a8b6632a",
+      "value": "Przeszukiwanie sieci"
+    },
+    {
+      "name": "mobile_eeae993d86e0ba3b",
+      "value": "Wyjście diffu osiągnęło limit rozmiaru serwera. Wyświetlanie dostępnego fragmentu."
+    },
+    {
+      "name": "mobile_ef47854ab3206640",
+      "value": "Parowanie…"
+    },
+    {
+      "name": "mobile_f5deed8066f7edd5",
+      "value": "Przenieś do grupy"
+    },
+    {
+      "name": "mobile_f5fc4bc69775b43d",
+      "value": "Połączone środowisko nie zgłosiło żadnych projektów."
+    },
+    {
+      "name": "mobile_fa6d4078ba835d1f",
+      "value": "Zgłoszenia"
+    },
+    {
+      "name": "mobile_fce66601871797c5",
+      "value": "Podgląd"
+    },
+    {
+      "name": "mobile_fcec2af28d2309e2",
+      "value": "%1$s działa"
+    },
+    {
+      "name": "mobile_feb51d2aa0bc4416",
+      "value": "Nowy projekt"
+    },
+    {
+      "name": "ohos_811c9dc5",
+      "value": ""
+    },
+    {
+      "name": "ohos_dfd0df1e",
+      "value": " · %1$s s"
+    },
+    {
+      "name": "ohos_79153583",
+      "value": " · Exit %1$s"
+    },
+    {
+      "name": "ohos_1d05b001",
+      "value": " · Selected"
+    },
+    {
+      "name": "ohos_c4be76a9",
+      "value": " · Syncing…"
+    },
+    {
+      "name": "ohos_4a736b7c",
+      "value": "Liczba poleceń: %1$s"
+    },
+    {
+      "name": "ohos_9c9ad5cd",
+      "value": "%1$s ms round trip"
+    },
+    {
+      "name": "ohos_5974ed34",
+      "value": "%1$s of %2$s environments connected"
+    },
+    {
+      "name": "ohos_757bcb88",
+      "value": "Liczba operacji: %1$s"
+    },
+    {
+      "name": "ohos_5b0eeb5",
+      "value": "W toku: %1$s"
+    },
+    {
+      "name": "ohos_7328bdf6",
+      "value": "Podzadania: %1$s"
+    },
+    {
+      "name": "ohos_b92ff283",
+      "value": "A usage source could not refresh."
+    },
+    {
+      "name": "ohos_9e927ca8",
+      "value": "Informacje i licencja"
+    },
+    {
+      "name": "ohos_5e53b4c5",
+      "value": "Odmowa dostępu. Sprawdź uprawnienia środowiska."
+    },
+    {
+      "name": "ohos_1f89134f",
+      "value": "Aktywne"
+    },
+    {
+      "name": "ohos_cd6a4e6b",
+      "value": "Dodaj środowisko, aby wczytać projekty i rozpocząć sesje kodowania."
+    },
+    {
+      "name": "ohos_62c32959",
+      "value": "Dodaj załącznik"
+    },
+    {
+      "name": "ohos_501997dd",
+      "value": "Dodaj środowisko"
+    },
+    {
+      "name": "ohos_c08029d1",
+      "value": "Dodaj projekt"
+    },
+    {
+      "name": "ohos_309c2c8c",
+      "value": "Dodaj ten folder"
+    },
+    {
+      "name": "ohos_a90d8676",
+      "value": "Dodaj do grupy"
+    },
+    {
+      "name": "ohos_60f3de7b",
+      "value": "Zaawansowane"
+    },
+    {
+      "name": "ohos_75afe364",
+      "value": "Wszystko"
+    },
+    {
+      "name": "ohos_9ec1d6f6",
+      "value": "Wszystkie projekty"
+    },
+    {
+      "name": "ohos_b01d0a21",
+      "value": "Allow usage access on the host to view limits."
+    },
+    {
+      "name": "ohos_586f52e3",
+      "value": "Allowed"
+    },
+    {
+      "name": "ohos_31018b9f",
+      "value": "Wygląd"
+    },
+    {
+      "name": "ohos_3062f5d6",
+      "value": "Zastosuj model"
+    },
+    {
+      "name": "ohos_9c7aa7be",
+      "value": "Zażądano zatwierdzenia"
+    },
+    {
+      "name": "ohos_e6edf55a",
+      "value": "Zatwierdź"
+    },
+    {
+      "name": "ohos_73690b65",
+      "value": "Archiwizuj"
+    },
+    {
+      "name": "ohos_3ede352f",
+      "value": "Zarchiwizuj wątek"
+    },
+    {
+      "name": "ohos_af5c5293",
+      "value": "Zarchiwizowano"
+    },
+    {
+      "name": "ohos_16c5f33d",
+      "value": "Zarchiwizowane wątki są niedostępne dla połączonych środowisk."
+    },
+    {
+      "name": "ohos_991d18e0",
+      "value": "Assistant · Writing…"
+    },
+    {
+      "name": "ohos_88a92e64",
+      "value": "Attach"
+    },
+    {
+      "name": "ohos_c80c10fa",
+      "value": "Wiadomość zawierająca tylko załączniki"
+    },
+    {
+      "name": "ohos_126befb6",
+      "value": "Auto"
+    },
+    {
+      "name": "ohos_c2954bc2",
+      "value": "Wstecz"
+    },
+    {
+      "name": "ohos_a84c70ad",
+      "value": "Back to discussion"
+    },
+    {
+      "name": "ohos_c201c81b",
+      "value": "Wróć do rozmowy nadrzędnej"
+    },
+    {
+      "name": "ohos_cf93558",
+      "value": "Gałąź bazowa"
+    },
+    {
+      "name": "ohos_35afca3b",
+      "value": "Anuluj"
+    },
+    {
+      "name": "ohos_812800bd",
+      "value": "Cancel queued run"
+    },
+    {
+      "name": "ohos_daf72acc",
+      "value": "Cancel sign-in"
+    },
+    {
+      "name": "ohos_d8d6e2fa",
+      "value": "Sprawdź publiczne ustawienia dzierżawy."
+    },
+    {
+      "name": "ohos_f7528ef7",
+      "value": "Sprawdzanie zapisanych środowisk na tym urządzeniu."
+    },
+    {
+      "name": "ohos_f522dffc",
+      "value": "Kontrole"
+    },
+    {
+      "name": "ohos_fb27c31e",
+      "value": "Wybierz model"
+    },
+    {
+      "name": "ohos_7c0683c0",
+      "value": "Choose destination"
+    },
+    {
+      "name": "ohos_7ccb86d6",
+      "value": "Wybierz plik"
+    },
+    {
+      "name": "ohos_6cfc55ad",
+      "value": "Wybierz model"
+    },
+    {
+      "name": "ohos_522fa5e4",
+      "value": "Choose photo"
+    },
+    {
+      "name": "ohos_1014b236",
+      "value": "Klucz publiczny Clerk"
+    },
+    {
+      "name": "ohos_8a614b1f",
+      "value": "Szablon tokenu Clerk"
+    },
+    {
+      "name": "ohos_cd86acc3",
+      "value": "Zamknij"
+    },
+    {
+      "name": "ohos_b732f03e",
+      "value": "Zamknij obraz"
+    },
+    {
+      "name": "ohos_79338f6",
+      "value": "Zamknąć terminal?"
+    },
+    {
+      "name": "ohos_3201cae5",
+      "value": "Zamknięty"
+    },
+    {
+      "name": "ohos_409a7d4c",
+      "value": "Zamknięcie zatrzyma obecną powłokę. Wróć do poprzedniego ekranu, aby pozostawić ją uruchomioną."
+    },
+    {
+      "name": "ohos_34ecc11f",
+      "value": "Ustawienia chmury"
+    },
+    {
+      "name": "ohos_c761c0a4",
+      "value": "Zapisano ustawienia chmury. Zaloguj się ponownie."
+    },
+    {
+      "name": "ohos_795db914",
+      "value": "Kod"
+    },
+    {
+      "name": "ohos_5c7fae8",
+      "value": "Code copied"
+    },
+    {
+      "name": "ohos_c67c8f52",
+      "value": "Polecenie"
+    },
+    {
+      "name": "ohos_984f9ffe",
+      "value": "Skomentuj"
+    },
+    {
+      "name": "ohos_52582af7",
+      "value": "Komentarze"
+    },
+    {
+      "name": "ohos_7bf69370",
+      "value": "Połączono"
+    },
+    {
+      "name": "ohos_30e84ec7",
+      "value": "Łączenie"
+    },
+    {
+      "name": "ohos_d8a0f8ed",
+      "value": "Łączenie ze środowiskiem"
+    },
+    {
+      "name": "ohos_dee68c33",
+      "value": "Łączenie…"
+    },
+    {
+      "name": "ohos_16661271",
+      "value": "Diagnostyka połączeń"
+    },
+    {
+      "name": "ohos_a69c6ec",
+      "value": "Błąd połączenia. Połącz ponownie."
+    },
+    {
+      "name": "ohos_25db363e",
+      "value": "Połączenia"
+    },
+    {
+      "name": "ohos_bd317f1c",
+      "value": "Kontekst"
+    },
+    {
+      "name": "ohos_b204569",
+      "value": "Kompresja kontekstu"
+    },
+    {
+      "name": "ohos_c61118a3",
+      "value": "Continue with GitHub"
+    },
+    {
+      "name": "ohos_1ef2c91b",
+      "value": "Continue with Google"
+    },
+    {
+      "name": "ohos_658f3664",
+      "value": "Skopiuj"
+    },
+    {
+      "name": "ohos_23f990dc",
+      "value": "Skopiuj link"
+    },
+    {
+      "name": "ohos_ee27f151",
+      "value": "Nie udało się dodać projektu"
+    },
+    {
+      "name": "ohos_3c7e598f",
+      "value": "Could not add the attachment. Check its format and size."
+    },
+    {
+      "name": "ohos_a97d36ba",
+      "value": "Could not close the terminal."
+    },
+    {
+      "name": "ohos_3fe78d89",
+      "value": "Nie udało się ukończyć operacji. Sprawdź połączenie i uprawnienia."
+    },
+    {
+      "name": "ohos_b6b71ba2",
+      "value": "Could not complete the action. Try again."
+    },
+    {
+      "name": "ohos_bc32305c",
+      "value": "Could not complete the pull-request action."
+    },
+    {
+      "name": "ohos_b147e9",
+      "value": "Could not copy code"
+    },
+    {
+      "name": "ohos_9beb1cdf",
+      "value": "Nie można załadować zarchiwizowanych wątków. Sprawdź dostęp i spróbuj ponownie."
+    },
+    {
+      "name": "ohos_a7114a93",
+      "value": "Nie udało się wczytać gałęzi"
+    },
+    {
+      "name": "ohos_7be0451b",
+      "value": "Could not load earlier messages."
+    },
+    {
+      "name": "ohos_86db2b9f",
+      "value": "Nie można załadować sugestii plików. Sprawdź dostęp i spróbuj ponownie."
+    },
+    {
+      "name": "ohos_1d78101",
+      "value": "Could not load issues. Check the connection and access."
+    },
+    {
+      "name": "ohos_100e611f",
+      "value": "Nie można załadować sugestii pull requestów. Sprawdź dostęp i spróbuj ponownie."
+    },
+    {
+      "name": "ohos_78e85118",
+      "value": "Could not load pull requests. Check the connection and access."
+    },
+    {
+      "name": "ohos_732fd7ed",
+      "value": "Nie udało się wczytać różnic."
+    },
+    {
+      "name": "ohos_a3d951a1",
+      "value": "Could not load the license."
+    },
+    {
+      "name": "ohos_bbac1c06",
+      "value": "Could not load the pull-request diff."
+    },
+    {
+      "name": "ohos_f9c83e56",
+      "value": "Could not load the workspace files."
+    },
+    {
+      "name": "ohos_9ee24baf",
+      "value": "Nie udało się otworzyć folderu"
+    },
+    {
+      "name": "ohos_9ce58783",
+      "value": "Could not open saved connections."
+    },
+    {
+      "name": "ohos_20215a15",
+      "value": "Could not open the issue."
+    },
+    {
+      "name": "ohos_a4e4e182",
+      "value": "Nie udało się otworzyć odnośnika."
+    },
+    {
+      "name": "ohos_bbcc2fa6",
+      "value": "Nie udało się otworzyć pull requestu."
+    },
+    {
+      "name": "ohos_ddebff04",
+      "value": "Could not open the terminal."
+    },
+    {
+      "name": "ohos_8e37d23d",
+      "value": "Could not open the thread timeline."
+    },
+    {
+      "name": "ohos_1f2d987",
+      "value": "Could not read the selected file."
+    },
+    {
+      "name": "ohos_b2d3b93",
+      "value": "Nie udało się odświeżyć pull requestu."
+    },
+    {
+      "name": "ohos_a4dbe20f",
+      "value": "Could not refresh your environments."
+    },
+    {
+      "name": "ohos_49fae9c",
+      "value": "Could not resize the terminal."
+    },
+    {
+      "name": "ohos_b8032808",
+      "value": "Could not save the active environment."
+    },
+    {
+      "name": "ohos_e08ef3f9",
+      "value": "Nie udało się zapisać ustawień grupy."
+    },
+    {
+      "name": "ohos_ee7ef96e",
+      "value": "Nie udało się zapisać preferencji języka."
+    },
+    {
+      "name": "ohos_6ca98dcf",
+      "value": "Nie udało się zapisać preferencji motywu."
+    },
+    {
+      "name": "ohos_293a6e52",
+      "value": "Could not scan the QR code. Paste the pairing link below."
+    },
+    {
+      "name": "ohos_a0ee5d5",
+      "value": "Could not send the comment."
+    },
+    {
+      "name": "ohos_b17a2e92",
+      "value": "Could not start the connection runtime."
+    },
+    {
+      "name": "ohos_b29895b7",
+      "value": "Nie udało się uruchomić mikrofonu. Spróbuj ponownie."
+    },
+    {
+      "name": "ohos_a279fca1",
+      "value": "Could not start the thread. Check the connection and your access."
+    },
+    {
+      "name": "ohos_416eb011",
+      "value": "Could not submit the approval."
+    },
+    {
+      "name": "ohos_5e19fb7b",
+      "value": "Nie udało się zaktualizować grupy. Otwórz ponownie menu grupy i spróbuj jeszcze raz."
+    },
+    {
+      "name": "ohos_5e21769e",
+      "value": "Could not update the issue. The previous state was restored."
+    },
+    {
+      "name": "ohos_1d433078",
+      "value": "Could not write to the terminal."
+    },
+    {
+      "name": "ohos_6b219a67",
+      "value": "Utwórz zadanie, aby rozpocząć nową sesję kodowania w jednym z Twoich połączonych projektów."
+    },
+    {
+      "name": "ohos_2c36aaf4",
+      "value": "Utwórz projekt"
+    },
+    {
+      "name": "ohos_6d87435d",
+      "value": "Tworzy %1$s"
+    },
+    {
+      "name": "ohos_833761fe",
+      "value": "Bieżąca gałąź"
+    },
+    {
+      "name": "ohos_9a9fe6e2",
+      "value": "Bieżący checkout"
+    },
+    {
+      "name": "ohos_9525b78e",
+      "value": "Własny"
+    },
+    {
+      "name": "ohos_c6a7fab2",
+      "value": "DPoP signing key"
+    },
+    {
+      "name": "ohos_45570065",
+      "value": "Ciemny"
+    },
+    {
+      "name": "ohos_58eaef39",
+      "value": "Odrzuć"
+    },
+    {
+      "name": "ohos_19dc307e",
+      "value": "Domyślny"
+    },
+    {
+      "name": "ohos_7bfbbbbc",
+      "value": "Bezpośrednio"
+    },
+    {
+      "name": "ohos_265915f3",
+      "value": "Odrzuć"
+    },
+    {
+      "name": "ohos_8dd31791",
+      "value": "Dokończone"
+    },
+    {
+      "name": "ohos_89eb712c",
+      "value": "Szkic"
+    },
+    {
+      "name": "ohos_e7b92138",
+      "value": "Czas trwania: %1$s"
+    },
+    {
+      "name": "ohos_bfeb2eea",
+      "value": "Edit message"
+    },
+    {
+      "name": "ohos_4e0a2915",
+      "value": "Edit queued message"
+    },
+    {
+      "name": "ohos_70bc66ea",
+      "value": "Wpisz nazwę grupy."
+    },
+    {
+      "name": "ohos_fb1c60e3",
+      "value": "Enter a valid T3 Code pairing link or a server address and code."
+    },
+    {
+      "name": "ohos_3dd93cbf",
+      "value": "Enter address and code instead"
+    },
+    {
+      "name": "ohos_7245a9a",
+      "value": "Środowisko"
+    },
+    {
+      "name": "ohos_2c1c6780",
+      "value": "Environment disconnected. Cached messages remain available."
+    },
+    {
+      "name": "ohos_1eb78c03",
+      "value": "Environment request"
+    },
+    {
+      "name": "ohos_90c83070",
+      "value": "Środowisko niedostępne"
+    },
+    {
+      "name": "ohos_273b1ccb",
+      "value": "Środowiska"
+    },
+    {
+      "name": "ohos_cc925e40",
+      "value": "Istniejący folder"
+    },
+    {
+      "name": "ohos_e2dd86ac",
+      "value": "Zakończony"
+    },
+    {
+      "name": "ohos_e7d05501",
+      "value": "Rozwiń"
+    },
+    {
+      "name": "ohos_28fd4507",
+      "value": "Bardzo wysoki"
+    },
+    {
+      "name": "ohos_6cb4bdd3",
+      "value": "Nie przechodzą"
+    },
+    {
+      "name": "ohos_702aca4a",
+      "value": "Prośba o opinię"
+    },
+    {
+      "name": "ohos_13ca5219",
+      "value": "Zmiana pliku"
+    },
+    {
+      "name": "ohos_b3666c53",
+      "value": "File preview"
+    },
+    {
+      "name": "ohos_5dd7b685",
+      "value": "Przeszukiwanie plików"
+    },
+    {
+      "name": "ohos_5a539ae3",
+      "value": "Sugestie plików są niedostępne bez połączonego projektu."
+    },
+    {
+      "name": "ohos_e71d1b30",
+      "value": "Pliki"
+    },
+    {
+      "name": "ohos_b580dfdd",
+      "value": "Finding your environments…"
+    },
+    {
+      "name": "ohos_35814c20",
+      "value": "Finish signing in in your browser."
+    },
+    {
+      "name": "ohos_3b2277da",
+      "value": "First message"
+    },
+    {
+      "name": "ohos_4dce3c48",
+      "value": "Rozgałęziona rozmowa"
+    },
+    {
+      "name": "ohos_8b73e05",
+      "value": "Trafia do %1$s"
+    },
+    {
+      "name": "ohos_574902c",
+      "value": "Grupa"
+    },
+    {
+      "name": "ohos_1f8de81f",
+      "value": "Nazwa grupy"
+    },
+    {
+      "name": "ohos_7a7019d9",
+      "value": "HUKS signing verified"
+    },
+    {
+      "name": "ohos_c5a096f2",
+      "value": "Hide work log (%1$s)"
+    },
+    {
+      "name": "ohos_be0a061d",
+      "value": "Wysoki"
+    },
+    {
+      "name": "ohos_590ca79a",
+      "value": "Obraz"
+    },
+    {
+      "name": "ohos_e7b25ecc",
+      "value": "Obraz %1$s z %2$s"
+    },
+    {
+      "name": "ohos_fbeeed70",
+      "value": "Obraz niedostępny"
+    },
+    {
+      "name": "ohos_349c415f",
+      "value": "Obraz niedostępny · Ponów"
+    },
+    {
+      "name": "ohos_609a8d17",
+      "value": "Zażądano danych wejściowych"
+    },
+    {
+      "name": "ohos_8c58e834",
+      "value": "Skonfiguruj CLI serwisu Git na hoście i spróbuj ponownie."
+    },
+    {
+      "name": "ohos_600895e0",
+      "value": "Zgłoszenie"
+    },
+    {
+      "name": "ohos_c0837669",
+      "value": "Zgłoszenia"
+    },
+    {
+      "name": "ohos_e53489a5",
+      "value": "Labs"
+    },
+    {
+      "name": "ohos_27883792",
+      "value": "Funkcje Labs nie są stabilne"
+    },
+    {
+      "name": "ohos_9a73db9b",
+      "value": "Język"
+    },
+    {
+      "name": "ohos_55b887e",
+      "value": "Starszy"
+    },
+    {
+      "name": "ohos_8ad2f8cf",
+      "value": "Jasny"
+    },
+    {
+      "name": "ohos_a57b227a",
+      "value": "Link an environment?"
+    },
+    {
+      "name": "ohos_3887d7d3",
+      "value": "Skopiowano link"
+    },
+    {
+      "name": "ohos_98196d74",
+      "value": "Link environment"
+    },
+    {
+      "name": "ohos_feecdfdd",
+      "value": "Słucham · %1$s"
+    },
+    {
+      "name": "ohos_f8ce23d8",
+      "value": "Wyjście diffu osiągnęło limit rozmiaru serwera. Wyświetlanie dostępnego fragmentu."
+    },
+    {
+      "name": "ohos_1d3e3ff7",
+      "value": "Load earlier messages"
+    },
+    {
+      "name": "ohos_2b7b053e",
+      "value": "Wczytaj więcej"
+    },
+    {
+      "name": "ohos_9661e814",
+      "value": "Wczytywanie zarchiwizowanych wątków…"
+    },
+    {
+      "name": "ohos_b614528d",
+      "value": "Ładowanie gałęzi…"
+    },
+    {
+      "name": "ohos_dbdadfb",
+      "value": "Wczytywanie środowisk"
+    },
+    {
+      "name": "ohos_59176c64",
+      "value": "Wczytywanie obrazu…"
+    },
+    {
+      "name": "ohos_fb443c2d",
+      "value": "Loading issues…"
+    },
+    {
+      "name": "ohos_f3b91822",
+      "value": "Wczytywanie projektów i wątków z zapisanego środowiska."
+    },
+    {
+      "name": "ohos_24cc7874",
+      "value": "Wczytywanie poleceń dostawcy…"
+    },
+    {
+      "name": "ohos_55261ace",
+      "value": "Loading pull requests…"
+    },
+    {
+      "name": "ohos_7ca92376",
+      "value": "Wczytywanie wątków"
+    },
+    {
+      "name": "ohos_2e7e4ae3",
+      "value": "Wczytywanie…"
+    },
+    {
+      "name": "ohos_c550d20f",
+      "value": "Przytrzymaj wątek, aby go zgrupować. Podagenci pozostają osobno."
+    },
+    {
+      "name": "ohos_b1dd9521",
+      "value": "Niski"
+    },
+    {
+      "name": "ohos_3eed16bf",
+      "value": "MIT-licensed source code. T3 trademarks and branding remain the property of their owners."
+    },
+    {
+      "name": "ohos_1b06a1f8",
+      "value": "Główna rozmowa"
+    },
+    {
+      "name": "ohos_e2955e21",
+      "value": "Maksymalny"
+    },
+    {
+      "name": "ohos_350d62a1",
+      "value": "Measure latency"
+    },
+    {
+      "name": "ohos_d54a9337",
+      "value": "Measuring round trip…"
+    },
+    {
+      "name": "ohos_9be5f96",
+      "value": "Średni"
+    },
+    {
+      "name": "ohos_8b725bc7",
+      "value": "Merge"
+    },
+    {
+      "name": "ohos_28064199",
+      "value": "Scalone"
+    },
+    {
+      "name": "ohos_38d11e8e",
+      "value": "Message the agent"
+    },
+    {
+      "name": "ohos_1965a278",
+      "value": "Message the agent…"
+    },
+    {
+      "name": "ohos_c24cd8a3",
+      "value": "Odmówiono dostępu do mikrofonu."
+    },
+    {
+      "name": "ohos_3953c530",
+      "value": "Minimalny"
+    },
+    {
+      "name": "ohos_8285e8fa",
+      "value": "Model"
+    },
+    {
+      "name": "ohos_81e2e888",
+      "value": "Monthly spending is disabled."
+    },
+    {
+      "name": "ohos_4f34d900",
+      "value": "Więcej"
+    },
+    {
+      "name": "ohos_2b87faa8",
+      "value": "Przenieś w dół"
+    },
+    {
+      "name": "ohos_f09fa8d5",
+      "value": "Move this thread?"
+    },
+    {
+      "name": "ohos_3a26fe24",
+      "value": "Przenieś wątek"
+    },
+    {
+      "name": "ohos_8ad89e96",
+      "value": "Przenieś do grupy"
+    },
+    {
+      "name": "ohos_e6379e41",
+      "value": "Przenieś w górę"
+    },
+    {
+      "name": "ohos_5d640b9c",
+      "value": "Needs attention"
+    },
+    {
+      "name": "ohos_6974ad65",
+      "value": "Network"
+    },
+    {
+      "name": "ohos_8b242db1",
+      "value": "Nowy"
+    },
+    {
+      "name": "ohos_b7b3f75a",
+      "value": "Nowa grupa"
+    },
+    {
+      "name": "ohos_b358034c",
+      "value": "New links require approval for sensitive actions."
+    },
+    {
+      "name": "ohos_3459afc0",
+      "value": "Nowy projekt"
+    },
+    {
+      "name": "ohos_b01c7d4b",
+      "value": "Nowy wątek"
+    },
+    {
+      "name": "ohos_7cc0f942",
+      "value": "Nowy worktree"
+    },
+    {
+      "name": "ohos_6aa63bb8",
+      "value": "Brak odpowiedzi"
+    },
+    {
+      "name": "ohos_9767b8c1",
+      "value": "Nie znaleziono zarchiwizowanych wątków."
+    },
+    {
+      "name": "ohos_d254db96",
+      "value": "Nie wykryto dźwięku"
+    },
+    {
+      "name": "ohos_5b803731",
+      "value": "Brak dostępnych gałęzi"
+    },
+    {
+      "name": "ohos_ef46c59e",
+      "value": "Brak zmian do przeglądu."
+    },
+    {
+      "name": "ohos_2c919b5f",
+      "value": "Brak połączonych środowisk"
+    },
+    {
+      "name": "ohos_8831fdf9",
+      "value": "Brak środowisk. Dodaj środowisko, aby rozpocząć."
+    },
+    {
+      "name": "ohos_45dfa0ae",
+      "value": "No environments yet. Pair with a host or sign in to T3 Connect."
+    },
+    {
+      "name": "ohos_845853e1",
+      "value": "Nie znaleziono plików."
+    },
+    {
+      "name": "ohos_539efcb5",
+      "value": "Nie skonfigurowano serwisu Git. Zaloguj się na hoście."
+    },
+    {
+      "name": "ohos_a7df3eb4",
+      "value": "No issues found."
+    },
+    {
+      "name": "ohos_4c8f9081",
+      "value": "No key verified yet"
+    },
+    {
+      "name": "ohos_156715f5",
+      "value": "No linked destinations are available."
+    },
+    {
+      "name": "ohos_d86ca233",
+      "value": "No longer actionable"
+    },
+    {
+      "name": "ohos_a71ff4a9",
+      "value": "Brak pasujących modeli"
+    },
+    {
+      "name": "ohos_cd8a5b71",
+      "value": "No models available for this environment"
+    },
+    {
+      "name": "ohos_2f529f2f",
+      "value": "Bez projektu"
+    },
+    {
+      "name": "ohos_eede4590",
+      "value": "Nie znaleziono projektów"
+    },
+    {
+      "name": "ohos_954aef12",
+      "value": "Brak dostępnych poleceń dostawcy."
+    },
+    {
+      "name": "ohos_3167a6d1",
+      "value": "Nie znaleziono pull requestów."
+    },
+    {
+      "name": "ohos_b0076cea",
+      "value": "No reply to the connection check."
+    },
+    {
+      "name": "ohos_1ac0b7f9",
+      "value": "Nie wykryto mowy."
+    },
+    {
+      "name": "ohos_a089d231",
+      "value": "Brak zmian tekstowych w tym pliku."
+    },
+    {
+      "name": "ohos_badcf4f7",
+      "value": "No threads match your search."
+    },
+    {
+      "name": "ohos_5bcf8589",
+      "value": "Nie ma jeszcze wątków"
+    },
+    {
+      "name": "ohos_2eaf65e5",
+      "value": "No threads yet."
+    },
+    {
+      "name": "ohos_789440e8",
+      "value": "No usage limits are advertised by this environment."
+    },
+    {
+      "name": "ohos_6d64e275",
+      "value": "Brak danych użycia w tym okresie."
+    },
+    {
+      "name": "ohos_304ff7fb",
+      "value": "Brak"
+    },
+    {
+      "name": "ohos_20c1b0b",
+      "value": "To nie jest repozytorium Git"
+    },
+    {
+      "name": "ohos_e6116e73",
+      "value": "Nothing is queued."
+    },
+    {
+      "name": "ohos_146a2866",
+      "value": "Powiadomienie"
+    },
+    {
+      "name": "ohos_dc6b4aa",
+      "value": "Wyłączone"
+    },
+    {
+      "name": "ohos_c47c37c8",
+      "value": "Offline"
+    },
+    {
+      "name": "ohos_b3455e00",
+      "value": "Offline. Cached threads are still available."
+    },
+    {
+      "name": "ohos_713765ed",
+      "value": "Older terminal output was removed."
+    },
+    {
+      "name": "ohos_bc3b88aa",
+      "value": "Online"
+    },
+    {
+      "name": "ohos_538b10e9",
+      "value": "Otwarte"
+    },
+    {
+      "name": "ohos_8f2c983e",
+      "value": "Open Sharing & access on your T3 Code host to get a pairing link or QR code."
+    },
+    {
+      "name": "ohos_e219a7b0",
+      "value": "Otwórz w przeglądarce"
+    },
+    {
+      "name": "ohos_df07baaa",
+      "value": "Open moved thread on %1$s"
+    },
+    {
+      "name": "ohos_bbe84ed5",
+      "value": "Licencja open source"
+    },
+    {
+      "name": "ohos_e600c3d1",
+      "value": "Opening saved connections…"
+    },
+    {
+      "name": "ohos_c2e6c149",
+      "value": "Opening scanner…"
+    },
+    {
+      "name": "ohos_8a5820f9",
+      "value": "Other answer"
+    },
+    {
+      "name": "ohos_ee764324",
+      "value": "Wyjście"
+    },
+    {
+      "name": "ohos_85d93963",
+      "value": "Wyjście nie jest już dostępne."
+    },
+    {
+      "name": "ohos_ddeadb18",
+      "value": "Wynik: %1$s · Rozumowanie: %2$s"
+    },
+    {
+      "name": "ohos_de6d56ca",
+      "value": "Pair an environment to check its connection."
+    },
+    {
+      "name": "ohos_1f60a5c",
+      "value": "Pair environment"
+    },
+    {
+      "name": "ohos_b9155d8b",
+      "value": "Pair with an environment to see your threads."
+    },
+    {
+      "name": "ohos_544b057c",
+      "value": "Kod parowania"
+    },
+    {
+      "name": "ohos_a69529a6",
+      "value": "Pairing failed. Check the connection and request a fresh pairing link if the code expired."
+    },
+    {
+      "name": "ohos_ac8defa1",
+      "value": "Pairing link"
+    },
+    {
+      "name": "ohos_a5119d4b",
+      "value": "Parowanie…"
+    },
+    {
+      "name": "ohos_83000d73",
+      "value": "Folder nadrzędny"
+    },
+    {
+      "name": "ohos_6aa3f550",
+      "value": "Przechodzą"
+    },
+    {
+      "name": "ohos_355a146f",
+      "value": "Paste a pairing link instead"
+    },
+    {
+      "name": "ohos_ba44add8",
+      "value": "Paste the pairing code"
+    },
+    {
+      "name": "ohos_a4bb3c65",
+      "value": "Paste the pairing link"
+    },
+    {
+      "name": "ohos_44f9bf2d",
+      "value": "Wstrzymaj"
+    },
+    {
+      "name": "ohos_de281feb",
+      "value": "Wstrzymane"
+    },
+    {
+      "name": "ohos_3352afdc",
+      "value": "Oczekująca"
+    },
+    {
+      "name": "ohos_b9d8a5e0",
+      "value": "Wytrwały"
+    },
+    {
+      "name": "ohos_b6e5d7dd",
+      "value": "Preferencje"
+    },
+    {
+      "name": "ohos_fdda4cf7",
+      "value": "Podgląd"
+    },
+    {
+      "name": "ohos_7b5fea5e",
+      "value": "Projekt"
+    },
+    {
+      "name": "ohos_44d46a8",
+      "value": "Brak dostępu do projektu. Zaloguj się do serwisu Git na hoście."
+    },
+    {
+      "name": "ohos_455b308e",
+      "value": "Utworzono projekt, ale pierwszy commit się nie powiódł."
+    },
+    {
+      "name": "ohos_dd1922d",
+      "value": "Tworzenie projektu niedostępne"
+    },
+    {
+      "name": "ohos_bbe9ce1",
+      "value": "Nazwa projektu"
+    },
+    {
+      "name": "ohos_f671def7",
+      "value": "Pull request"
+    },
+    {
+      "name": "ohos_4bdfc2d",
+      "value": "Sugestie pull requestów są niedostępne dla tego wątku."
+    },
+    {
+      "name": "ohos_794149cc",
+      "value": "Pull requesty"
+    },
+    {
+      "name": "ohos_b7f7259c",
+      "value": "Skanowanie QR jest niedostępne. Wklej poniżej link parowania."
+    },
+    {
+      "name": "ohos_9a9b2a58",
+      "value": "Kolejka"
+    },
+    {
+      "name": "ohos_b061e78",
+      "value": "Queued messages"
+    },
+    {
+      "name": "ohos_8b98ad11",
+      "value": "Queued messages: %1$s"
+    },
+    {
+      "name": "ohos_8e2e13e7",
+      "value": "Reasoning"
+    },
+    {
+      "name": "ohos_46808f2f",
+      "value": "Poziom rozumowania"
+    },
+    {
+      "name": "ohos_ce43c3b3",
+      "value": "Usługa rozpoznawania jest niedostępna."
+    },
+    {
+      "name": "ohos_684e5ca",
+      "value": "Łączenie ponownie"
+    },
+    {
+      "name": "ohos_815aad4",
+      "value": "Odśwież"
+    },
+    {
+      "name": "ohos_a117442a",
+      "value": "Odśwież środowiska"
+    },
+    {
+      "name": "ohos_df2738c6",
+      "value": "Odświeżanie…"
+    },
+    {
+      "name": "ohos_f050c067",
+      "value": "Rejected"
+    },
+    {
+      "name": "ohos_c5351f37",
+      "value": "Adres URL przekaźnika"
+    },
+    {
+      "name": "ohos_21a5901d",
+      "value": "Usuń"
+    },
+    {
+      "name": "ohos_26016bf0",
+      "value": "Usuń %1$s"
+    },
+    {
+      "name": "ohos_a2507e5",
+      "value": "Usunąć wszystkie wątki z tej grupy?"
+    },
+    {
+      "name": "ohos_ca267000",
+      "value": "Usuń środowisko"
+    },
+    {
+      "name": "ohos_7982b32d",
+      "value": "Remove environment?"
+    },
+    {
+      "name": "ohos_28d12b38",
+      "value": "Usuń z grupy"
+    },
+    {
+      "name": "ohos_29f524a0",
+      "value": "Zmień nazwę grupy"
+    },
+    {
+      "name": "ohos_b41fb578",
+      "value": "Reopen"
+    },
+    {
+      "name": "ohos_29b17a6",
+      "value": "Reset credentials"
+    },
+    {
+      "name": "ohos_a8bff5ae",
+      "value": "Reset saved credentials?"
+    },
+    {
+      "name": "ohos_eeefa804",
+      "value": "Reset: %1$s"
+    },
+    {
+      "name": "ohos_13e10788",
+      "value": "Response sent"
+    },
+    {
+      "name": "ohos_2f44ed8c",
+      "value": "Uruchom ponownie"
+    },
+    {
+      "name": "ohos_71a54881",
+      "value": "Uruchomić terminal ponownie?"
+    },
+    {
+      "name": "ohos_b325856e",
+      "value": "Ponowne uruchomienie zatrzyma obecną powłokę i usunie jej historię."
+    },
+    {
+      "name": "ohos_3dfcef8b",
+      "value": "Przywróć wątek"
+    },
+    {
+      "name": "ohos_e903d6e1",
+      "value": "Wyniki obcięto. Zawęź wyszukiwanie."
+    },
+    {
+      "name": "ohos_454d1d8a",
+      "value": "Wznów"
+    },
+    {
+      "name": "ohos_8036af59",
+      "value": "Ponów"
+    },
+    {
+      "name": "ohos_10054f70",
+      "value": "Review diff"
+    },
+    {
+      "name": "ohos_7a178893",
+      "value": "Review pairing link"
+    },
+    {
+      "name": "ohos_d8a552af",
+      "value": "Uruchamianie %1$s"
+    },
+    {
+      "name": "ohos_b4fab9ad",
+      "value": "Wykonywanie polecenia"
+    },
+    {
+      "name": "ohos_f8f4d5de",
+      "value": "Trwa od %1$s"
+    },
+    {
+      "name": "ohos_a22955a6",
+      "value": "Zapisz ustawienia chmury"
+    },
+    {
+      "name": "ohos_547a24b2",
+      "value": "Save queued message"
+    },
+    {
+      "name": "ohos_5355effe",
+      "value": "Save title"
+    },
+    {
+      "name": "ohos_f02f7a79",
+      "value": "Saved credentials cannot be decrypted. Reset them to reconnect."
+    },
+    {
+      "name": "ohos_c5358468",
+      "value": "Zeskanuj kod QR"
+    },
+    {
+      "name": "ohos_eae504e1",
+      "value": "Search models"
+    },
+    {
+      "name": "ohos_644e6e3d",
+      "value": "Szukaj pull requestów lub wklej URL"
+    },
+    {
+      "name": "ohos_9d432950",
+      "value": "Szukaj wątków"
+    },
+    {
+      "name": "ohos_9420d05c",
+      "value": "Search threads, projects, environments"
+    },
+    {
+      "name": "ohos_4305dd5f",
+      "value": "Szukaj plików obszaru roboczego"
+    },
+    {
+      "name": "ohos_7384486d",
+      "value": "Prośba o dane dostępu"
+    },
+    {
+      "name": "ohos_f1572fdd",
+      "value": "Select a workspace first."
+    },
+    {
+      "name": "ohos_f28e14cf",
+      "value": "Wyślij"
+    },
+    {
+      "name": "ohos_960025e",
+      "value": "Server address"
+    },
+    {
+      "name": "ohos_5b36dba0",
+      "value": "Server origin"
+    },
+    {
+      "name": "ohos_42d1b916",
+      "value": "Server origin (https://…)"
+    },
+    {
+      "name": "ohos_4b058728",
+      "value": "Ustawienia"
+    },
+    {
+      "name": "ohos_1f5fb29a",
+      "value": "Dokończ"
+    },
+    {
+      "name": "ohos_4f856dd8",
+      "value": "Udostępnij"
+    },
+    {
+      "name": "ohos_d4f86bd0",
+      "value": "Share latest message"
+    },
+    {
+      "name": "ohos_fcc5d010",
+      "value": "Sharing is unavailable on this device."
+    },
+    {
+      "name": "ohos_b137522a",
+      "value": "Pokaż zarchiwizowane"
+    },
+    {
+      "name": "ohos_d9bb06bb",
+      "value": "Pokaż zarchiwizowane wątki"
+    },
+    {
+      "name": "ohos_4043bfcd",
+      "value": "Pokaż mniej"
+    },
+    {
+      "name": "ohos_4f00845f",
+      "value": "Show work log (%1$s)"
+    },
+    {
+      "name": "ohos_cb0e3a13",
+      "value": "Zaloguj się do T3 Connect"
+    },
+    {
+      "name": "ohos_716c284f",
+      "value": "Sign in to connect to environments linked to your account."
+    },
+    {
+      "name": "ohos_8b4f3c70",
+      "value": "Wyloguj się"
+    },
+    {
+      "name": "ohos_3f00a433",
+      "value": "Sign-in did not finish. Start again to reconnect your account."
+    },
+    {
+      "name": "ohos_199f6001",
+      "value": "Signed in. Linked environments appear above."
+    },
+    {
+      "name": "ohos_2ebfc87",
+      "value": "Signed in. Waiting for a connection."
+    },
+    {
+      "name": "ohos_31e9e09f",
+      "value": "Nie wczytano części projektów. Sprawdź repozytoria zdalne i narzędzia Git."
+    },
+    {
+      "name": "ohos_4030a7f9",
+      "value": "Uruchom terminal"
+    },
+    {
+      "name": "ohos_a489de69",
+      "value": "Start thread"
+    },
+    {
+      "name": "ohos_2ae7c6df",
+      "value": "Uruchamianie dyktowania…"
+    },
+    {
+      "name": "ohos_15c5788d",
+      "value": "Uruchamianie…"
+    },
+    {
+      "name": "ohos_d35b7137",
+      "value": "Stan: %1$s"
+    },
+    {
+      "name": "ohos_4b7f7705",
+      "value": "Zatrzymaj"
+    },
+    {
+      "name": "ohos_7d165a23",
+      "value": "Zatrzymaj dyktowanie"
+    },
+    {
+      "name": "ohos_52431c2e",
+      "value": "Prześlij odpowiedzi"
+    },
+    {
+      "name": "ohos_6468cd29",
+      "value": "Wysyłanie…"
+    },
+    {
+      "name": "ohos_2c59f11c",
+      "value": "Podzadanie"
+    },
+    {
+      "name": "ohos_6be6f488",
+      "value": "Pomoc"
+    },
+    {
+      "name": "ohos_7d5d1020",
+      "value": "Syncing thread…"
+    },
+    {
+      "name": "ohos_8f3184bc",
+      "value": "System"
+    },
+    {
+      "name": "ohos_370edca0",
+      "value": "Dotknij i mów po mandaryńsku"
+    },
+    {
+      "name": "ohos_f7137761",
+      "value": "Dotknij, aby zatrzymać"
+    },
+    {
+      "name": "ohos_93c562d1",
+      "value": "Terminal"
+    },
+    {
+      "name": "ohos_5ca10641",
+      "value": "Dane wejściowe terminala"
+    },
+    {
+      "name": "ohos_d0646deb",
+      "value": "Brak wyników. Uruchom terminal, aby wykonać polecenia."
+    },
+    {
+      "name": "ohos_ddc3d9ef",
+      "value": "Dzierżawa testowa"
+    },
+    {
+      "name": "ohos_8a18e226",
+      "value": "The QR code was empty. Paste a pairing link instead."
+    },
+    {
+      "name": "ohos_75308644",
+      "value": "The affected credentials will be removed from this device. Pair again or sign in to reconnect."
+    },
+    {
+      "name": "ohos_8adb5ada",
+      "value": "Połączone środowisko nie zgłosiło żadnych projektów."
+    },
+    {
+      "name": "ohos_127aa797",
+      "value": "Zapisane środowisko jest offline. Sprawdź adres URL albo uruchom środowisko, a następnie spróbuj ponownie."
+    },
+    {
+      "name": "ohos_e3143288",
+      "value": "The server truncated this diff."
+    },
+    {
+      "name": "ohos_a5af5113",
+      "value": "The server truncated this file."
+    },
+    {
+      "name": "ohos_22e0cb46",
+      "value": "The terminal reported an error."
+    },
+    {
+      "name": "ohos_da78185f",
+      "value": "The timeline could not sync. Cached messages are shown if available."
+    },
+    {
+      "name": "ohos_468242dd",
+      "value": "Myślenie"
+    },
+    {
+      "name": "ohos_9ab2ca8b",
+      "value": "This clears the saved connection and offline cache from this device."
+    },
+    {
+      "name": "ohos_f589be5c",
+      "value": "This thread is no longer available."
+    },
+    {
+      "name": "ohos_ea904991",
+      "value": "Wątek"
+    },
+    {
+      "name": "ohos_f486f9eb",
+      "value": "Grupy wątków"
+    },
+    {
+      "name": "ohos_3d9442fe",
+      "value": "Thread is read-only or disconnected"
+    },
+    {
+      "name": "ohos_122d2eee",
+      "value": "Thread settings"
+    },
+    {
+      "name": "ohos_ddb98cd3",
+      "value": "Tytuł wątku"
+    },
+    {
+      "name": "ohos_dd476dba",
+      "value": "Narzędzia rozmowy"
+    },
+    {
+      "name": "ohos_c971536c",
+      "value": "Wątki z grupy są wyświetlane razem, także z różnych projektów i komputerów."
+    },
+    {
+      "name": "ohos_24d471a9",
+      "value": "Tytuł"
+    },
+    {
+      "name": "ohos_111afd90",
+      "value": "Tokeny: %1$s · Koszt: $%2$s"
+    },
+    {
+      "name": "ohos_7841e629",
+      "value": "Wywołanie narzędzia"
+    },
+    {
+      "name": "ohos_d36ca235",
+      "value": "Transkrypcja…"
+    },
+    {
+      "name": "ohos_2298b4eb",
+      "value": "Ultrathink"
+    },
+    {
+      "name": "ohos_6a74474a",
+      "value": "Cofnij dokończenie"
+    },
+    {
+      "name": "ohos_48015320",
+      "value": "Cofnij archiwizację"
+    },
+    {
+      "name": "ohos_86207d8c",
+      "value": "Rozgrupuj wątki"
+    },
+    {
+      "name": "ohos_cc200e59",
+      "value": "Unknown"
+    },
+    {
+      "name": "ohos_68260637",
+      "value": "Unlock your device and retry opening saved connections."
+    },
+    {
+      "name": "ohos_9b11d6a4",
+      "value": "Unofficial HarmonyOS client based on T3 Code. Not affiliated with or endorsed by T3 Tools, Inc."
+    },
+    {
+      "name": "ohos_a48cbd20",
+      "value": "Host nie obsługuje tego serwisu Git."
+    },
+    {
+      "name": "ohos_7f550b68",
+      "value": "Wątek bez tytułu"
+    },
+    {
+      "name": "ohos_7878b0ec",
+      "value": "Up to eight attachments, 24 MiB total. Images can be up to 10 MiB."
+    },
+    {
+      "name": "ohos_740f2048",
+      "value": "Użycie"
+    },
+    {
+      "name": "ohos_d6272d0c",
+      "value": "Usage data is unavailable for this environment."
+    },
+    {
+      "name": "ohos_c6b4f548",
+      "value": "Limity użycia"
+    },
+    {
+      "name": "ohos_9a1a896a",
+      "value": "Usage limits are unavailable."
+    },
+    {
+      "name": "ohos_5e28746d",
+      "value": "Do integracji użyj dzierżawy testowej. Przed użyciem produkcyjnym potwierdź uprawnienia do marki."
+    },
+    {
+      "name": "ohos_815a99e3",
+      "value": "Use another address"
+    },
+    {
+      "name": "ohos_a92bc25d",
+      "value": "Użyj środowiska"
+    },
+    {
+      "name": "ohos_f3a3765e",
+      "value": "Verifying your account…"
+    },
+    {
+      "name": "ohos_c9450e48",
+      "value": "Oczekiwanie"
+    },
+    {
+      "name": "ohos_2a6018dc",
+      "value": "Oczekiwanie na podzadanie"
+    },
+    {
+      "name": "ohos_d026b6f7",
+      "value": "Waiting to connect"
+    },
+    {
+      "name": "ohos_9d51d8fb",
+      "value": "Przeszukiwanie sieci"
+    },
+    {
+      "name": "ohos_b4ba05fd",
+      "value": "WebSocket sessions"
+    },
+    {
+      "name": "ohos_2d671473",
+      "value": "What should the agent work on?"
+    },
+    {
+      "name": "ohos_8b0c182d",
+      "value": "Okres: od %1$s do %2$s"
+    },
+    {
+      "name": "ohos_c08b976a",
+      "value": "Pracuje…"
+    },
+    {
+      "name": "ohos_9c715eea",
+      "value": "Zawijaj wiersze"
+    },
+    {
+      "name": "ohos_6355b6e6",
+      "value": "Write a comment"
+    },
+    {
+      "name": "ohos_8b7d675c",
+      "value": "Write a review comment"
+    },
+    {
+      "name": "ohos_b5bdd13c",
+      "value": "Ty"
+    },
+    {
+      "name": "ohos_212940e8",
+      "value": "Your answer"
+    },
+    {
+      "name": "ohos_9afb0a61",
+      "value": "authentication"
+    },
+    {
+      "name": "ohos_845df81c",
+      "value": "cancelled"
+    },
+    {
+      "name": "ohos_ebee50c5",
+      "value": "zamknięty"
+    },
+    {
+      "name": "ohos_f4748112",
+      "value": "completed"
+    },
+    {
+      "name": "ohos_b576858c",
+      "value": "szkic"
+    },
+    {
+      "name": "ohos_e0accfb4",
+      "value": "niepowodzenie"
+    },
+    {
+      "name": "ohos_f618f139",
+      "value": "hidden"
+    },
+    {
+      "name": "ohos_c301cf93",
+      "value": "idle"
+    },
+    {
+      "name": "ohos_56215751",
+      "value": "interrupted"
+    },
+    {
+      "name": "ohos_38309b79",
+      "value": "scalony"
+    },
+    {
+      "name": "ohos_521886c5",
+      "value": "network"
+    },
+    {
+      "name": "ohos_771aa43f",
+      "value": "not-found"
+    },
+    {
+      "name": "ohos_d35ec4c9",
+      "value": "otwarty"
+    },
+    {
+      "name": "ohos_ce34e117",
+      "value": "opening"
+    },
+    {
+      "name": "ohos_99bf7f3c",
+      "value": "oczekuje"
+    },
+    {
+      "name": "ohos_909c7ecf",
+      "value": "preparing"
+    },
+    {
+      "name": "ohos_fb2805b5",
+      "value": "protocol"
+    },
+    {
+      "name": "ohos_58300254",
+      "value": "queued"
+    },
+    {
+      "name": "ohos_728f96d4",
+      "value": "remote-unavailable"
+    },
+    {
+      "name": "ohos_147eb74c",
+      "value": "działa"
+    },
+    {
+      "name": "ohos_3a5fbf10",
+      "value": "success"
+    },
+    {
+      "name": "ohos_d10b31f6",
+      "value": "synchronizing"
+    },
+    {
+      "name": "ohos_97f68388",
+      "value": "timeout"
+    },
+    {
+      "name": "ohos_3be54730",
+      "value": "unsupported"
+    },
+    {
+      "name": "ohos_eeda06a8",
+      "value": "oczekuje"
+    }
+  ]
+}

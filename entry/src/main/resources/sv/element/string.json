@@ -1,0 +1,2592 @@
+{
+  "string": [
+    {
+      "name": "entry_label",
+      "value": "Agent Harbor"
+    },
+    {
+      "name": "microphone_reason",
+      "value": "Ljud spelas bara in under diktering."
+    },
+    {
+      "name": "mobile_016a8894ec3445da",
+      "value": "Dela upp gruppen"
+    },
+    {
+      "name": "mobile_020d18c320e5dd3f",
+      "value": "Flytta ned"
+    },
+    {
+      "name": "mobile_0252bf89fc49c890",
+      "value": "Av"
+    },
+    {
+      "name": "mobile_0311ab4e64a48fbf",
+      "value": "Kontext"
+    },
+    {
+      "name": "mobile_0487e070e5500e83",
+      "value": "Äldre"
+    },
+    {
+      "name": "mobile_053874d81eaeaa89",
+      "value": "Användningsgränser"
+    },
+    {
+      "name": "mobile_06a6837ef2355d03",
+      "value": "Kontrollerar sparade miljöer på den här enheten."
+    },
+    {
+      "name": "mobile_07f0df035a3cea89",
+      "value": "Input begärd"
+    },
+    {
+      "name": "mobile_0b5fd614f5e2d41c",
+      "value": "Öppet"
+    },
+    {
+      "name": "mobile_0bd010593ad7eac7",
+      "value": "Välj en modell"
+    },
+    {
+      "name": "mobile_0bfeccb3889fefd7",
+      "value": "Kommentar"
+    },
+    {
+      "name": "mobile_0c883e0c85fa0dc2",
+      "value": "Kod"
+    },
+    {
+      "name": "mobile_0d1ccc6c6b96a0d4",
+      "value": "Alla"
+    },
+    {
+      "name": "mobile_0dba4d3b48f689c8",
+      "value": "Köa"
+    },
+    {
+      "name": "mobile_0fd616f271df36e3",
+      "value": "öppen"
+    },
+    {
+      "name": "mobile_1055bdbfa8f7525f",
+      "value": "Trådar i en grupp listas tillsammans, även över projekt och datorer."
+    },
+    {
+      "name": "mobile_10cef7320fb0d0e9",
+      "value": "Avarkivera"
+    },
+    {
+      "name": "mobile_10da7d087cc8511f",
+      "value": "Stäng"
+    },
+    {
+      "name": "mobile_11635de46626cc0f",
+      "value": "Avböj"
+    },
+    {
+      "name": "mobile_1409add0e5c69e07",
+      "value": "Använd miljö"
+    },
+    {
+      "name": "mobile_146f0153eea600a0",
+      "value": "Projektnamn"
+    },
+    {
+      "name": "mobile_14a6a3829120a098",
+      "value": "Kontroller"
+    },
+    {
+      "name": "mobile_151bdbc3fd1566aa",
+      "value": "Lägg till miljö"
+    },
+    {
+      "name": "mobile_18a4c64a0e82dd64",
+      "value": "Ljust"
+    },
+    {
+      "name": "mobile_1b88033bee5a9d4e",
+      "value": "Skickar…"
+    },
+    {
+      "name": "mobile_1baf224aab602ee7",
+      "value": "Stäng bild"
+    },
+    {
+      "name": "mobile_1bd9dfcadea4c554",
+      "value": "Kör %1$s"
+    },
+    {
+      "name": "mobile_1beaf4a85c14844b",
+      "value": "Parkopplingskod"
+    },
+    {
+      "name": "mobile_1d712cbfb1c36bc6",
+      "value": "Gruppnamn"
+    },
+    {
+      "name": "mobile_201d23b39a70d0df",
+      "value": "Återuppta"
+    },
+    {
+      "name": "mobile_23690dc2752c51ab",
+      "value": "Klar"
+    },
+    {
+      "name": "mobile_2451a27fb2dd15e8",
+      "value": "Inga trådar än"
+    },
+    {
+      "name": "mobile_24b2406e0c651daa",
+      "value": "mergad"
+    },
+    {
+      "name": "mobile_24cb27df6ff1c9fc",
+      "value": "Godkänn"
+    },
+    {
+      "name": "mobile_276c164b589875ce",
+      "value": "Miljö"
+    },
+    {
+      "name": "mobile_27a6b1d0f7d6626c",
+      "value": "Ny tråd"
+    },
+    {
+      "name": "mobile_280c97ea2a4db41e",
+      "value": "Läser in bild…"
+    },
+    {
+      "name": "mobile_295506a7f56f39ef",
+      "value": "Pausad"
+    },
+    {
+      "name": "mobile_2972f2817ea47c52",
+      "value": "Ansluter…"
+    },
+    {
+      "name": "mobile_2d953f6a28ba58e5",
+      "value": "Välj fil"
+    },
+    {
+      "name": "mobile_2f50aa20dc2b1bf0",
+      "value": "Trådgrupper"
+    },
+    {
+      "name": "mobile_3230b4dad06dff84",
+      "value": "Användning"
+    },
+    {
+      "name": "mobile_3411f7cf694a00c3",
+      "value": "Kommentarer"
+    },
+    {
+      "name": "mobile_3731506899160dae",
+      "value": "Verktygsanrop"
+    },
+    {
+      "name": "mobile_3c1b66a2c683daa3",
+      "value": "Skicka"
+    },
+    {
+      "name": "mobile_3d7a303d3e2151e2",
+      "value": "Startar…"
+    },
+    {
+      "name": "mobile_3e6dabf84db3ba18",
+      "value": "Skicka svar"
+    },
+    {
+      "name": "mobile_3e8600bbd366d3b6",
+      "value": "Kopiera länk"
+    },
+    {
+      "name": "mobile_3f7a4f552eb9ee75",
+      "value": "Ansluten"
+    },
+    {
+      "name": "mobile_40676cb9dd979252",
+      "value": "Mer"
+    },
+    {
+      "name": "mobile_4232ec1946495fe2",
+      "value": "Läser in trådar"
+    },
+    {
+      "name": "mobile_4289aa2fe13992f5",
+      "value": "Språk"
+    },
+    {
+      "name": "mobile_434e56cd74e98446",
+      "value": "Pausa"
+    },
+    {
+      "name": "mobile_45309e4e87cd56db",
+      "value": "Ansluter till miljön"
+    },
+    {
+      "name": "mobile_476fd625ccf17b09",
+      "value": "Inga miljöer anslutna"
+    },
+    {
+      "name": "mobile_47d6ff1f1ce9259b",
+      "value": "Skapa projekt"
+    },
+    {
+      "name": "mobile_4afa63da40a79c24",
+      "value": "System"
+    },
+    {
+      "name": "mobile_4d2f2a8680252882",
+      "value": "Utdata"
+    },
+    {
+      "name": "mobile_505a2a9deaa8fa0e",
+      "value": "Logga ut"
+    },
+    {
+      "name": "mobile_53bd5713144c647c",
+      "value": "Basgren"
+    },
+    {
+      "name": "mobile_54c7a415088f5c81",
+      "value": "Trådtitel"
+    },
+    {
+      "name": "mobile_552e6bb504844616",
+      "value": "Läser in projekt och trådar från den sparade miljön."
+    },
+    {
+      "name": "mobile_56b266bf0bdd0a1c",
+      "value": "Lägg till i grupp"
+    },
+    {
+      "name": "mobile_56d3f4a265db57b9",
+      "value": "Uppdaterar…"
+    },
+    {
+      "name": "mobile_5bd53cc3c8ecec50",
+      "value": "Läser in miljöer"
+    },
+    {
+      "name": "mobile_5c9546c1890c92e4",
+      "value": "Inställningar"
+    },
+    {
+      "name": "mobile_5dc6cba26d903a84",
+      "value": "Väntar"
+    },
+    {
+      "name": "mobile_5fc39e81d8249875",
+      "value": "Miljöer"
+    },
+    {
+      "name": "mobile_5fff69737b24d87d",
+      "value": "Utkast"
+    },
+    {
+      "name": "mobile_60ba55c0bc79472b",
+      "value": "väntar"
+    },
+    {
+      "name": "mobile_64f1aeaf473ec492",
+      "value": "Inga matchande modeller"
+    },
+    {
+      "name": "mobile_65be55ab7a5695a0",
+      "value": "Labs"
+    },
+    {
+      "name": "mobile_6622ca7bd0bfb109",
+      "value": "Avvisa"
+    },
+    {
+      "name": "mobile_6709f3d2bb833134",
+      "value": "Återansluter"
+    },
+    {
+      "name": "mobile_688481c7d3782a33",
+      "value": "Ny worktree"
+    },
+    {
+      "name": "mobile_6958c12e7c5bf16f",
+      "value": "Försök igen"
+    },
+    {
+      "name": "mobile_6984eaf8ef935d1e",
+      "value": "Flytta tråd"
+    },
+    {
+      "name": "mobile_6a34c0d17c259cc9",
+      "value": "Inget projekt"
+    },
+    {
+      "name": "mobile_6a46665bf291e113",
+      "value": "Dela"
+    },
+    {
+      "name": "mobile_6e5333e2ae0c75fd",
+      "value": "Utseende"
+    },
+    {
+      "name": "mobile_702991d004304b1c",
+      "value": "väntar"
+    },
+    {
+      "name": "mobile_70ea96f13745580c",
+      "value": "Kopiera"
+    },
+    {
+      "name": "mobile_7160327ea6c0726c",
+      "value": "Öppna i webbläsaren"
+    },
+    {
+      "name": "mobile_72161971be7a78f6",
+      "value": "Kör kommando"
+    },
+    {
+      "name": "mobile_73e8b461a9d43596",
+      "value": "Expandera"
+    },
+    {
+      "name": "mobile_742ebcf8df19d4d8",
+      "value": "Kommentera"
+    },
+    {
+      "name": "mobile_744985ab3a0d1e4e",
+      "value": "Avbryt"
+    },
+    {
+      "name": "mobile_765df8cc0e8f9ddd",
+      "value": "Filändring"
+    },
+    {
+      "name": "mobile_7680872380257a67",
+      "value": "Bryt rader"
+    },
+    {
+      "name": "mobile_768276567a03861e",
+      "value": "Markera som klar"
+    },
+    {
+      "name": "mobile_78ae0b1006dcefe8",
+      "value": "Inga projekt hittades"
+    },
+    {
+      "name": "mobile_78b96e6088c4cb45",
+      "value": "Ta bort från grupp"
+    },
+    {
+      "name": "mobile_795f6b613f378165",
+      "value": "Ta bort"
+    },
+    {
+      "name": "mobile_7972b771c0723991",
+      "value": "Inte ett Git-repo"
+    },
+    {
+      "name": "mobile_7c2012f984145017",
+      "value": "Skapa en uppgift för att starta en ny kodkörning i ett av dina anslutna projekt."
+    },
+    {
+      "name": "mobile_7c3adb711cde1998",
+      "value": "Skapar %1$s"
+    },
+    {
+      "name": "mobile_7c8d8879807f87f4",
+      "value": "Visa färre"
+    },
+    {
+      "name": "mobile_7ca97056e5a14fad",
+      "value": "Offline"
+    },
+    {
+      "name": "mobile_7faad0b047fe4aa9",
+      "value": "Skanna QR-kod"
+    },
+    {
+      "name": "mobile_83a00a8b00f571db",
+      "value": "Aktuell utcheckning"
+    },
+    {
+      "name": "mobile_88e62b27bfc8fb32",
+      "value": "utkast"
+    },
+    {
+      "name": "mobile_8b28515eed532490",
+      "value": "Arkiverade"
+    },
+    {
+      "name": "mobile_8b479a8cc85ec5d8",
+      "value": "Sök trådar"
+    },
+    {
+      "name": "mobile_91c3bfc16eff1f65",
+      "value": "Filsökning"
+    },
+    {
+      "name": "mobile_91d4bb5c268624f3",
+      "value": "Uppdatera"
+    },
+    {
+      "name": "mobile_946012c2d263ccd3",
+      "value": "Tänker"
+    },
+    {
+      "name": "mobile_9842880493c5d4b3",
+      "value": "Väntar"
+    },
+    {
+      "name": "mobile_99509346327b9ec1",
+      "value": "Bakåt"
+    },
+    {
+      "name": "mobile_9a8b3449e0fcf103",
+      "value": "Mörkt"
+    },
+    {
+      "name": "mobile_9cf0f8efc3906636",
+      "value": "misslyckades"
+    },
+    {
+      "name": "mobile_9e804a6f336ca577",
+      "value": "Godkännande begärt"
+    },
+    {
+      "name": "mobile_9f6b439458af058c",
+      "value": "Ansluter"
+    },
+    {
+      "name": "mobile_a08dc15d5a75f0af",
+      "value": "Titel"
+    },
+    {
+      "name": "mobile_a1b1ad7638c27b05",
+      "value": "Den sparade miljön är offline. Kontrollera URL:en eller starta miljön och försök sedan igen."
+    },
+    {
+      "name": "mobile_a2abf7c762846f68",
+      "value": "Bild"
+    },
+    {
+      "name": "mobile_a39354fa42762173",
+      "value": "Mergade"
+    },
+    {
+      "name": "mobile_a3f19ba5f71bb931",
+      "value": "Markera som ej klar"
+    },
+    {
+      "name": "mobile_a7ddc2e3231f2462",
+      "value": "Uppdatera miljöer"
+    },
+    {
+      "name": "mobile_a931b140eb11a189",
+      "value": "Avslutad"
+    },
+    {
+      "name": "mobile_a98430e73239726f",
+      "value": "Lägg till projekt"
+    },
+    {
+      "name": "mobile_aaefb2f83f151149",
+      "value": "Standard"
+    },
+    {
+      "name": "mobile_aafd11c2573b140b",
+      "value": "Stängt"
+    },
+    {
+      "name": "mobile_aafff7419638bdb2",
+      "value": "Du"
+    },
+    {
+      "name": "mobile_acd51e3666266cfb",
+      "value": "Välj modell"
+    },
+    {
+      "name": "mobile_aff931ed5de6d89b",
+      "value": "Hamnar i %1$s"
+    },
+    {
+      "name": "mobile_b0a2aea74890dbd9",
+      "value": "Miljön är inte tillgänglig"
+    },
+    {
+      "name": "mobile_b2f422561edac144",
+      "value": "körs"
+    },
+    {
+      "name": "mobile_b35682794f0edef1",
+      "value": "Anslutningar"
+    },
+    {
+      "name": "mobile_b41988d3bac56d0c",
+      "value": "Inget tal upptäcktes."
+    },
+    {
+      "name": "mobile_b6bcd5a674924f68",
+      "value": "Pull requests"
+    },
+    {
+      "name": "mobile_b80b9f86f2172c46",
+      "value": "Alla projekt"
+    },
+    {
+      "name": "mobile_bad8d825cfbc6c4c",
+      "value": "Auto"
+    },
+    {
+      "name": "mobile_bb65b41e1b95fb8b",
+      "value": "Direkt"
+    },
+    {
+      "name": "mobile_c09ec4b564598a2f",
+      "value": "Starta om"
+    },
+    {
+      "name": "mobile_c0ba1ec68e4e3faf",
+      "value": "Kommando"
+    },
+    {
+      "name": "mobile_c2cb29128044e0d2",
+      "value": "Ny grupp"
+    },
+    {
+      "name": "mobile_c2cd1abeed1da46d",
+      "value": "Kontextkomprimering"
+    },
+    {
+      "name": "mobile_c58b93a7d1fc5b54",
+      "value": "Ärende"
+    },
+    {
+      "name": "mobile_c64ab020a8d1c210",
+      "value": "Modell"
+    },
+    {
+      "name": "mobile_c799e4f42463451c",
+      "value": "Ta bort miljön"
+    },
+    {
+      "name": "mobile_ca2186d929e928bc",
+      "value": "Ta bort %1$s"
+    },
+    {
+      "name": "mobile_ca49803f0ea85df9",
+      "value": "Anslutningsdiagnostik"
+    },
+    {
+      "name": "mobile_caba0d2991f8a230",
+      "value": "Avancerat"
+    },
+    {
+      "name": "mobile_cb1660ea32c16e1b",
+      "value": "Arbetar…"
+    },
+    {
+      "name": "mobile_cc499174112e9433",
+      "value": "Misslyckade"
+    },
+    {
+      "name": "mobile_cdb305d7c5065a39",
+      "value": "Tråd"
+    },
+    {
+      "name": "mobile_cebc83d08a9ca1ac",
+      "value": "Utdata är inte längre tillgängliga."
+    },
+    {
+      "name": "mobile_cf7962a96a14d4ef",
+      "value": "Inga grenar tillgängliga"
+    },
+    {
+      "name": "mobile_cf8ae88059c0f90f",
+      "value": "Pull request"
+    },
+    {
+      "name": "mobile_cfa7bb72203c70a8",
+      "value": "Lägg till bilaga"
+    },
+    {
+      "name": "mobile_d01cbbcbbb3545c6",
+      "value": "Flytta upp"
+    },
+    {
+      "name": "mobile_d35e15e79ab8b8eb",
+      "value": "Namnlös tråd"
+    },
+    {
+      "name": "mobile_d373676784a91203",
+      "value": "stängd"
+    },
+    {
+      "name": "mobile_d39f4427827563b3",
+      "value": "Läs in fler"
+    },
+    {
+      "name": "mobile_d49a2e7210b8429e",
+      "value": "Arkivera"
+    },
+    {
+      "name": "mobile_d82c798dc86b7efd",
+      "value": "Godkända"
+    },
+    {
+      "name": "mobile_da538f16f19de0d3",
+      "value": "Läser in…"
+    },
+    {
+      "name": "mobile_dbdf2bf688ab29ef",
+      "value": "Stoppa"
+    },
+    {
+      "name": "mobile_dea49c81fa97b424",
+      "value": "Labs-funktioner är inte stabila"
+    },
+    {
+      "name": "mobile_e2735f656cbb57ce",
+      "value": "Läser in grenar…"
+    },
+    {
+      "name": "mobile_e383e5fef833243b",
+      "value": "Byt namn på grupp"
+    },
+    {
+      "name": "mobile_e5680bbaf9f83c44",
+      "value": "Projekt"
+    },
+    {
+      "name": "mobile_e5739bec88e46560",
+      "value": "Lägg till en miljö för att läsa in projekt och starta kodsessioner."
+    },
+    {
+      "name": "mobile_e656320ba55dca04",
+      "value": "Terminal"
+    },
+    {
+      "name": "mobile_e80ac53c256085a3",
+      "value": "Filer"
+    },
+    {
+      "name": "mobile_e94e473de6830d10",
+      "value": "Grupp"
+    },
+    {
+      "name": "mobile_e97a2d246812a23c",
+      "value": "Bilden är inte tillgänglig"
+    },
+    {
+      "name": "mobile_ea787f86d6102a07",
+      "value": "Aktiva"
+    },
+    {
+      "name": "mobile_eb3d2650a8b6632a",
+      "value": "Webbsökning"
+    },
+    {
+      "name": "mobile_eeae993d86e0ba3b",
+      "value": "Läs in diff"
+    },
+    {
+      "name": "mobile_ef47854ab3206640",
+      "value": "Parkopplar…"
+    },
+    {
+      "name": "mobile_f5deed8066f7edd5",
+      "value": "Flytta till grupp"
+    },
+    {
+      "name": "mobile_f5fc4bc69775b43d",
+      "value": "Den anslutna miljön rapporterade inga projekt."
+    },
+    {
+      "name": "mobile_fa6d4078ba835d1f",
+      "value": "Ärenden"
+    },
+    {
+      "name": "mobile_fce66601871797c5",
+      "value": "Förhandsvisning"
+    },
+    {
+      "name": "mobile_fcec2af28d2309e2",
+      "value": "%1$s körs"
+    },
+    {
+      "name": "mobile_feb51d2aa0bc4416",
+      "value": "Nytt projekt"
+    },
+    {
+      "name": "ohos_811c9dc5",
+      "value": ""
+    },
+    {
+      "name": "ohos_dfd0df1e",
+      "value": " · %1$s s"
+    },
+    {
+      "name": "ohos_79153583",
+      "value": " · Exit %1$s"
+    },
+    {
+      "name": "ohos_1d05b001",
+      "value": " · Selected"
+    },
+    {
+      "name": "ohos_c4be76a9",
+      "value": " · Syncing…"
+    },
+    {
+      "name": "ohos_4a736b7c",
+      "value": "%1$s kommandon"
+    },
+    {
+      "name": "ohos_9c9ad5cd",
+      "value": "%1$s ms round trip"
+    },
+    {
+      "name": "ohos_5974ed34",
+      "value": "%1$s of %2$s environments connected"
+    },
+    {
+      "name": "ohos_757bcb88",
+      "value": "%1$s åtgärder"
+    },
+    {
+      "name": "ohos_5b0eeb5",
+      "value": "%1$s pågår"
+    },
+    {
+      "name": "ohos_7328bdf6",
+      "value": "%1$s deluppgifter"
+    },
+    {
+      "name": "ohos_b92ff283",
+      "value": "A usage source could not refresh."
+    },
+    {
+      "name": "ohos_9e927ca8",
+      "value": "Om och licens"
+    },
+    {
+      "name": "ohos_5e53b4c5",
+      "value": "Åtkomst nekad. Kontrollera miljöns behörigheter."
+    },
+    {
+      "name": "ohos_1f89134f",
+      "value": "Aktiva"
+    },
+    {
+      "name": "ohos_cd6a4e6b",
+      "value": "Lägg till en miljö för att läsa in projekt och starta kodsessioner."
+    },
+    {
+      "name": "ohos_62c32959",
+      "value": "Lägg till bilaga"
+    },
+    {
+      "name": "ohos_501997dd",
+      "value": "Lägg till miljö"
+    },
+    {
+      "name": "ohos_c08029d1",
+      "value": "Lägg till projekt"
+    },
+    {
+      "name": "ohos_309c2c8c",
+      "value": "Lägg till den här mappen"
+    },
+    {
+      "name": "ohos_a90d8676",
+      "value": "Lägg till i grupp"
+    },
+    {
+      "name": "ohos_60f3de7b",
+      "value": "Avancerat"
+    },
+    {
+      "name": "ohos_75afe364",
+      "value": "Alla"
+    },
+    {
+      "name": "ohos_9ec1d6f6",
+      "value": "Alla projekt"
+    },
+    {
+      "name": "ohos_b01d0a21",
+      "value": "Allow usage access on the host to view limits."
+    },
+    {
+      "name": "ohos_586f52e3",
+      "value": "Allowed"
+    },
+    {
+      "name": "ohos_31018b9f",
+      "value": "Utseende"
+    },
+    {
+      "name": "ohos_3062f5d6",
+      "value": "Använd modell"
+    },
+    {
+      "name": "ohos_9c7aa7be",
+      "value": "Godkännande begärt"
+    },
+    {
+      "name": "ohos_e6edf55a",
+      "value": "Godkänn"
+    },
+    {
+      "name": "ohos_73690b65",
+      "value": "Arkivera"
+    },
+    {
+      "name": "ohos_3ede352f",
+      "value": "Arkivera tråd"
+    },
+    {
+      "name": "ohos_af5c5293",
+      "value": "Arkiverad"
+    },
+    {
+      "name": "ohos_16c5f33d",
+      "value": "Arkiverade trådar är inte tillgängliga för anslutna miljöer."
+    },
+    {
+      "name": "ohos_991d18e0",
+      "value": "Assistant · Writing…"
+    },
+    {
+      "name": "ohos_88a92e64",
+      "value": "Attach"
+    },
+    {
+      "name": "ohos_c80c10fa",
+      "value": "Meddelande med enbart bilagor"
+    },
+    {
+      "name": "ohos_126befb6",
+      "value": "Auto"
+    },
+    {
+      "name": "ohos_c2954bc2",
+      "value": "Bakåt"
+    },
+    {
+      "name": "ohos_a84c70ad",
+      "value": "Back to discussion"
+    },
+    {
+      "name": "ohos_c201c81b",
+      "value": "Till överordnad konversation"
+    },
+    {
+      "name": "ohos_cf93558",
+      "value": "Basgren"
+    },
+    {
+      "name": "ohos_35afca3b",
+      "value": "Avbryt"
+    },
+    {
+      "name": "ohos_812800bd",
+      "value": "Cancel queued run"
+    },
+    {
+      "name": "ohos_daf72acc",
+      "value": "Cancel sign-in"
+    },
+    {
+      "name": "ohos_d8d6e2fa",
+      "value": "Kontrollera klientorganisationens offentliga inställningar."
+    },
+    {
+      "name": "ohos_f7528ef7",
+      "value": "Kontrollerar sparade miljöer på den här enheten."
+    },
+    {
+      "name": "ohos_f522dffc",
+      "value": "Kontroller"
+    },
+    {
+      "name": "ohos_fb27c31e",
+      "value": "Välj en modell"
+    },
+    {
+      "name": "ohos_7c0683c0",
+      "value": "Choose destination"
+    },
+    {
+      "name": "ohos_7ccb86d6",
+      "value": "Välj fil"
+    },
+    {
+      "name": "ohos_6cfc55ad",
+      "value": "Välj modell"
+    },
+    {
+      "name": "ohos_522fa5e4",
+      "value": "Choose photo"
+    },
+    {
+      "name": "ohos_1014b236",
+      "value": "Publicerbar Clerk-nyckel"
+    },
+    {
+      "name": "ohos_8a614b1f",
+      "value": "Clerk-tokenmall"
+    },
+    {
+      "name": "ohos_cd86acc3",
+      "value": "Stäng"
+    },
+    {
+      "name": "ohos_b732f03e",
+      "value": "Stäng bild"
+    },
+    {
+      "name": "ohos_79338f6",
+      "value": "Stäng terminalen?"
+    },
+    {
+      "name": "ohos_3201cae5",
+      "value": "Stängd"
+    },
+    {
+      "name": "ohos_409a7d4c",
+      "value": "Stängning stoppar det aktuella skalet. Gå tillbaka för att låta det fortsätta köras."
+    },
+    {
+      "name": "ohos_34ecc11f",
+      "value": "Molninställningar"
+    },
+    {
+      "name": "ohos_c761c0a4",
+      "value": "Molninställningarna har sparats. Logga in igen."
+    },
+    {
+      "name": "ohos_795db914",
+      "value": "Kod"
+    },
+    {
+      "name": "ohos_5c7fae8",
+      "value": "Code copied"
+    },
+    {
+      "name": "ohos_c67c8f52",
+      "value": "Kommando"
+    },
+    {
+      "name": "ohos_984f9ffe",
+      "value": "Kommentera"
+    },
+    {
+      "name": "ohos_52582af7",
+      "value": "Kommentarer"
+    },
+    {
+      "name": "ohos_7bf69370",
+      "value": "Ansluten"
+    },
+    {
+      "name": "ohos_30e84ec7",
+      "value": "Ansluter"
+    },
+    {
+      "name": "ohos_d8a0f8ed",
+      "value": "Ansluter till miljön"
+    },
+    {
+      "name": "ohos_dee68c33",
+      "value": "Ansluter…"
+    },
+    {
+      "name": "ohos_16661271",
+      "value": "Anslutningsdiagnostik"
+    },
+    {
+      "name": "ohos_a69c6ec",
+      "value": "Anslutningen misslyckades. Anslut igen."
+    },
+    {
+      "name": "ohos_25db363e",
+      "value": "Anslutningar"
+    },
+    {
+      "name": "ohos_bd317f1c",
+      "value": "Kontext"
+    },
+    {
+      "name": "ohos_b204569",
+      "value": "Kontextkomprimering"
+    },
+    {
+      "name": "ohos_c61118a3",
+      "value": "Continue with GitHub"
+    },
+    {
+      "name": "ohos_1ef2c91b",
+      "value": "Continue with Google"
+    },
+    {
+      "name": "ohos_658f3664",
+      "value": "Kopiera"
+    },
+    {
+      "name": "ohos_23f990dc",
+      "value": "Kopiera länk"
+    },
+    {
+      "name": "ohos_ee27f151",
+      "value": "Det gick inte att lägga till projektet"
+    },
+    {
+      "name": "ohos_3c7e598f",
+      "value": "Could not add the attachment. Check its format and size."
+    },
+    {
+      "name": "ohos_a97d36ba",
+      "value": "Could not close the terminal."
+    },
+    {
+      "name": "ohos_3fe78d89",
+      "value": "Det gick inte att slutföra åtgärden. Kontrollera anslutningen och dina behörigheter."
+    },
+    {
+      "name": "ohos_b6b71ba2",
+      "value": "Could not complete the action. Try again."
+    },
+    {
+      "name": "ohos_bc32305c",
+      "value": "Could not complete the pull-request action."
+    },
+    {
+      "name": "ohos_b147e9",
+      "value": "Could not copy code"
+    },
+    {
+      "name": "ohos_9beb1cdf",
+      "value": "Det gick inte att läsa in arkiverade trådar. Kontrollera åtkomsten och försök igen."
+    },
+    {
+      "name": "ohos_a7114a93",
+      "value": "Det gick inte att läsa in grenarna"
+    },
+    {
+      "name": "ohos_7be0451b",
+      "value": "Could not load earlier messages."
+    },
+    {
+      "name": "ohos_86db2b9f",
+      "value": "Det gick inte att läsa in filförslag. Kontrollera åtkomsten och försök igen."
+    },
+    {
+      "name": "ohos_1d78101",
+      "value": "Could not load issues. Check the connection and access."
+    },
+    {
+      "name": "ohos_100e611f",
+      "value": "Det gick inte att läsa in förslag på pull requests. Kontrollera åtkomsten och försök igen."
+    },
+    {
+      "name": "ohos_78e85118",
+      "value": "Could not load pull requests. Check the connection and access."
+    },
+    {
+      "name": "ohos_732fd7ed",
+      "value": "Det gick inte att läsa in ändringarna."
+    },
+    {
+      "name": "ohos_a3d951a1",
+      "value": "Could not load the license."
+    },
+    {
+      "name": "ohos_bbac1c06",
+      "value": "Could not load the pull-request diff."
+    },
+    {
+      "name": "ohos_f9c83e56",
+      "value": "Could not load the workspace files."
+    },
+    {
+      "name": "ohos_9ee24baf",
+      "value": "Det gick inte att öppna mappen"
+    },
+    {
+      "name": "ohos_9ce58783",
+      "value": "Could not open saved connections."
+    },
+    {
+      "name": "ohos_20215a15",
+      "value": "Could not open the issue."
+    },
+    {
+      "name": "ohos_a4e4e182",
+      "value": "Det gick inte att öppna länken."
+    },
+    {
+      "name": "ohos_bbcc2fa6",
+      "value": "Det gick inte att öppna pull-förfrågan."
+    },
+    {
+      "name": "ohos_ddebff04",
+      "value": "Could not open the terminal."
+    },
+    {
+      "name": "ohos_8e37d23d",
+      "value": "Could not open the thread timeline."
+    },
+    {
+      "name": "ohos_1f2d987",
+      "value": "Could not read the selected file."
+    },
+    {
+      "name": "ohos_b2d3b93",
+      "value": "Det gick inte att uppdatera pull-förfrågan."
+    },
+    {
+      "name": "ohos_a4dbe20f",
+      "value": "Could not refresh your environments."
+    },
+    {
+      "name": "ohos_49fae9c",
+      "value": "Could not resize the terminal."
+    },
+    {
+      "name": "ohos_b8032808",
+      "value": "Could not save the active environment."
+    },
+    {
+      "name": "ohos_e08ef3f9",
+      "value": "Det gick inte att spara gruppinställningen."
+    },
+    {
+      "name": "ohos_ee7ef96e",
+      "value": "Det gick inte att spara språkinställningen."
+    },
+    {
+      "name": "ohos_6ca98dcf",
+      "value": "Det gick inte att spara temainställningen."
+    },
+    {
+      "name": "ohos_293a6e52",
+      "value": "Could not scan the QR code. Paste the pairing link below."
+    },
+    {
+      "name": "ohos_a0ee5d5",
+      "value": "Could not send the comment."
+    },
+    {
+      "name": "ohos_b17a2e92",
+      "value": "Could not start the connection runtime."
+    },
+    {
+      "name": "ohos_b29895b7",
+      "value": "Det gick inte att starta mikrofonen. Försök igen."
+    },
+    {
+      "name": "ohos_a279fca1",
+      "value": "Could not start the thread. Check the connection and your access."
+    },
+    {
+      "name": "ohos_416eb011",
+      "value": "Could not submit the approval."
+    },
+    {
+      "name": "ohos_5e19fb7b",
+      "value": "Gruppen kunde inte uppdateras. Öppna gruppmenyn igen och försök igen."
+    },
+    {
+      "name": "ohos_5e21769e",
+      "value": "Could not update the issue. The previous state was restored."
+    },
+    {
+      "name": "ohos_1d433078",
+      "value": "Could not write to the terminal."
+    },
+    {
+      "name": "ohos_6b219a67",
+      "value": "Skapa en uppgift för att starta en ny kodkörning i ett av dina anslutna projekt."
+    },
+    {
+      "name": "ohos_2c36aaf4",
+      "value": "Skapa projekt"
+    },
+    {
+      "name": "ohos_6d87435d",
+      "value": "Skapar %1$s"
+    },
+    {
+      "name": "ohos_833761fe",
+      "value": "Aktuell gren"
+    },
+    {
+      "name": "ohos_9a9fe6e2",
+      "value": "Aktuell utcheckning"
+    },
+    {
+      "name": "ohos_9525b78e",
+      "value": "Anpassad"
+    },
+    {
+      "name": "ohos_c6a7fab2",
+      "value": "DPoP signing key"
+    },
+    {
+      "name": "ohos_45570065",
+      "value": "Mörkt"
+    },
+    {
+      "name": "ohos_58eaef39",
+      "value": "Avböj"
+    },
+    {
+      "name": "ohos_19dc307e",
+      "value": "Standard"
+    },
+    {
+      "name": "ohos_7bfbbbbc",
+      "value": "Direkt"
+    },
+    {
+      "name": "ohos_265915f3",
+      "value": "Avvisa"
+    },
+    {
+      "name": "ohos_8dd31791",
+      "value": "Klar"
+    },
+    {
+      "name": "ohos_89eb712c",
+      "value": "Utkast"
+    },
+    {
+      "name": "ohos_e7b92138",
+      "value": "Tidsåtgång: %1$s"
+    },
+    {
+      "name": "ohos_bfeb2eea",
+      "value": "Edit message"
+    },
+    {
+      "name": "ohos_4e0a2915",
+      "value": "Edit queued message"
+    },
+    {
+      "name": "ohos_70bc66ea",
+      "value": "Ange ett gruppnamn."
+    },
+    {
+      "name": "ohos_fb1c60e3",
+      "value": "Enter a valid T3 Code pairing link or a server address and code."
+    },
+    {
+      "name": "ohos_3dd93cbf",
+      "value": "Enter address and code instead"
+    },
+    {
+      "name": "ohos_7245a9a",
+      "value": "Miljö"
+    },
+    {
+      "name": "ohos_2c1c6780",
+      "value": "Environment disconnected. Cached messages remain available."
+    },
+    {
+      "name": "ohos_1eb78c03",
+      "value": "Environment request"
+    },
+    {
+      "name": "ohos_90c83070",
+      "value": "Miljön är inte tillgänglig"
+    },
+    {
+      "name": "ohos_273b1ccb",
+      "value": "Miljöer"
+    },
+    {
+      "name": "ohos_cc925e40",
+      "value": "Befintlig mapp"
+    },
+    {
+      "name": "ohos_e2dd86ac",
+      "value": "Avslutad"
+    },
+    {
+      "name": "ohos_e7d05501",
+      "value": "Expandera"
+    },
+    {
+      "name": "ohos_28fd4507",
+      "value": "Mycket hög"
+    },
+    {
+      "name": "ohos_6cb4bdd3",
+      "value": "Misslyckade"
+    },
+    {
+      "name": "ohos_702aca4a",
+      "value": "Feedback begärd"
+    },
+    {
+      "name": "ohos_13ca5219",
+      "value": "Filändring"
+    },
+    {
+      "name": "ohos_b3666c53",
+      "value": "File preview"
+    },
+    {
+      "name": "ohos_5dd7b685",
+      "value": "Filsökning"
+    },
+    {
+      "name": "ohos_5a539ae3",
+      "value": "Filförslag är inte tillgängliga utan ett anslutet projekt."
+    },
+    {
+      "name": "ohos_e71d1b30",
+      "value": "Filer"
+    },
+    {
+      "name": "ohos_b580dfdd",
+      "value": "Finding your environments…"
+    },
+    {
+      "name": "ohos_35814c20",
+      "value": "Finish signing in in your browser."
+    },
+    {
+      "name": "ohos_3b2277da",
+      "value": "First message"
+    },
+    {
+      "name": "ohos_4dce3c48",
+      "value": "Förgrenad konversation"
+    },
+    {
+      "name": "ohos_8b73e05",
+      "value": "Hamnar i %1$s"
+    },
+    {
+      "name": "ohos_574902c",
+      "value": "Grupp"
+    },
+    {
+      "name": "ohos_1f8de81f",
+      "value": "Gruppnamn"
+    },
+    {
+      "name": "ohos_7a7019d9",
+      "value": "HUKS signing verified"
+    },
+    {
+      "name": "ohos_c5a096f2",
+      "value": "Hide work log (%1$s)"
+    },
+    {
+      "name": "ohos_be0a061d",
+      "value": "Hög"
+    },
+    {
+      "name": "ohos_590ca79a",
+      "value": "Bild"
+    },
+    {
+      "name": "ohos_e7b25ecc",
+      "value": "Bild %1$s av %2$s"
+    },
+    {
+      "name": "ohos_fbeeed70",
+      "value": "Bilden är inte tillgänglig"
+    },
+    {
+      "name": "ohos_349c415f",
+      "value": "Bilden är inte tillgänglig · Försök igen"
+    },
+    {
+      "name": "ohos_609a8d17",
+      "value": "Input begärd"
+    },
+    {
+      "name": "ohos_8c58e834",
+      "value": "Konfigurera Git-tjänstens CLI på värden och försök igen."
+    },
+    {
+      "name": "ohos_600895e0",
+      "value": "Ärende"
+    },
+    {
+      "name": "ohos_c0837669",
+      "value": "Ärenden"
+    },
+    {
+      "name": "ohos_e53489a5",
+      "value": "Labs"
+    },
+    {
+      "name": "ohos_27883792",
+      "value": "Labs-funktioner är inte stabila"
+    },
+    {
+      "name": "ohos_9a73db9b",
+      "value": "Språk"
+    },
+    {
+      "name": "ohos_55b887e",
+      "value": "Äldre"
+    },
+    {
+      "name": "ohos_8ad2f8cf",
+      "value": "Ljust"
+    },
+    {
+      "name": "ohos_a57b227a",
+      "value": "Link an environment?"
+    },
+    {
+      "name": "ohos_3887d7d3",
+      "value": "Länken kopierades"
+    },
+    {
+      "name": "ohos_98196d74",
+      "value": "Link environment"
+    },
+    {
+      "name": "ohos_feecdfdd",
+      "value": "Lyssnar · %1$s"
+    },
+    {
+      "name": "ohos_f8ce23d8",
+      "value": "Läs in diff"
+    },
+    {
+      "name": "ohos_1d3e3ff7",
+      "value": "Load earlier messages"
+    },
+    {
+      "name": "ohos_2b7b053e",
+      "value": "Läs in fler"
+    },
+    {
+      "name": "ohos_9661e814",
+      "value": "Läser in arkiverade trådar…"
+    },
+    {
+      "name": "ohos_b614528d",
+      "value": "Läser in grenar…"
+    },
+    {
+      "name": "ohos_dbdadfb",
+      "value": "Läser in miljöer"
+    },
+    {
+      "name": "ohos_59176c64",
+      "value": "Läser in bild…"
+    },
+    {
+      "name": "ohos_fb443c2d",
+      "value": "Loading issues…"
+    },
+    {
+      "name": "ohos_f3b91822",
+      "value": "Läser in projekt och trådar från den sparade miljön."
+    },
+    {
+      "name": "ohos_24cc7874",
+      "value": "Läser in leverantörens kommandon…"
+    },
+    {
+      "name": "ohos_55261ace",
+      "value": "Loading pull requests…"
+    },
+    {
+      "name": "ohos_7ca92376",
+      "value": "Läser in trådar"
+    },
+    {
+      "name": "ohos_2e7e4ae3",
+      "value": "Läser in…"
+    },
+    {
+      "name": "ohos_c550d20f",
+      "value": "Håll ned en tråd för att gruppera den. Underagenter hålls separat."
+    },
+    {
+      "name": "ohos_b1dd9521",
+      "value": "Låg"
+    },
+    {
+      "name": "ohos_3eed16bf",
+      "value": "MIT-licensed source code. T3 trademarks and branding remain the property of their owners."
+    },
+    {
+      "name": "ohos_1b06a1f8",
+      "value": "Huvudkonversation"
+    },
+    {
+      "name": "ohos_e2955e21",
+      "value": "Maximal"
+    },
+    {
+      "name": "ohos_350d62a1",
+      "value": "Measure latency"
+    },
+    {
+      "name": "ohos_d54a9337",
+      "value": "Measuring round trip…"
+    },
+    {
+      "name": "ohos_9be5f96",
+      "value": "Medel"
+    },
+    {
+      "name": "ohos_8b725bc7",
+      "value": "Merge"
+    },
+    {
+      "name": "ohos_28064199",
+      "value": "Mergade"
+    },
+    {
+      "name": "ohos_38d11e8e",
+      "value": "Message the agent"
+    },
+    {
+      "name": "ohos_1965a278",
+      "value": "Message the agent…"
+    },
+    {
+      "name": "ohos_c24cd8a3",
+      "value": "Mikrofonåtkomst nekades."
+    },
+    {
+      "name": "ohos_3953c530",
+      "value": "Minimal"
+    },
+    {
+      "name": "ohos_8285e8fa",
+      "value": "Modell"
+    },
+    {
+      "name": "ohos_81e2e888",
+      "value": "Monthly spending is disabled."
+    },
+    {
+      "name": "ohos_4f34d900",
+      "value": "Mer"
+    },
+    {
+      "name": "ohos_2b87faa8",
+      "value": "Flytta ned"
+    },
+    {
+      "name": "ohos_f09fa8d5",
+      "value": "Move this thread?"
+    },
+    {
+      "name": "ohos_3a26fe24",
+      "value": "Flytta tråd"
+    },
+    {
+      "name": "ohos_8ad89e96",
+      "value": "Flytta till grupp"
+    },
+    {
+      "name": "ohos_e6379e41",
+      "value": "Flytta upp"
+    },
+    {
+      "name": "ohos_5d640b9c",
+      "value": "Needs attention"
+    },
+    {
+      "name": "ohos_6974ad65",
+      "value": "Network"
+    },
+    {
+      "name": "ohos_8b242db1",
+      "value": "Ny"
+    },
+    {
+      "name": "ohos_b7b3f75a",
+      "value": "Ny grupp"
+    },
+    {
+      "name": "ohos_b358034c",
+      "value": "New links require approval for sensitive actions."
+    },
+    {
+      "name": "ohos_3459afc0",
+      "value": "Nytt projekt"
+    },
+    {
+      "name": "ohos_b01c7d4b",
+      "value": "Ny tråd"
+    },
+    {
+      "name": "ohos_7cc0f942",
+      "value": "Ny worktree"
+    },
+    {
+      "name": "ohos_6aa63bb8",
+      "value": "Inget svar"
+    },
+    {
+      "name": "ohos_9767b8c1",
+      "value": "Inga arkiverade trådar hittades."
+    },
+    {
+      "name": "ohos_d254db96",
+      "value": "Inget ljud upptäcktes"
+    },
+    {
+      "name": "ohos_5b803731",
+      "value": "Inga grenar tillgängliga"
+    },
+    {
+      "name": "ohos_ef46c59e",
+      "value": "Inga ändringar att granska."
+    },
+    {
+      "name": "ohos_2c919b5f",
+      "value": "Inga miljöer anslutna"
+    },
+    {
+      "name": "ohos_8831fdf9",
+      "value": "Inga miljöer ännu. Lägg till en miljö för att börja."
+    },
+    {
+      "name": "ohos_45dfa0ae",
+      "value": "No environments yet. Pair with a host or sign in to T3 Connect."
+    },
+    {
+      "name": "ohos_845853e1",
+      "value": "Inga filer hittades."
+    },
+    {
+      "name": "ohos_539efcb5",
+      "value": "Ingen Git-tjänst har konfigurerats. Logga in på värden."
+    },
+    {
+      "name": "ohos_a7df3eb4",
+      "value": "No issues found."
+    },
+    {
+      "name": "ohos_4c8f9081",
+      "value": "No key verified yet"
+    },
+    {
+      "name": "ohos_156715f5",
+      "value": "No linked destinations are available."
+    },
+    {
+      "name": "ohos_d86ca233",
+      "value": "No longer actionable"
+    },
+    {
+      "name": "ohos_a71ff4a9",
+      "value": "Inga matchande modeller"
+    },
+    {
+      "name": "ohos_cd8a5b71",
+      "value": "No models available for this environment"
+    },
+    {
+      "name": "ohos_2f529f2f",
+      "value": "Inget projekt"
+    },
+    {
+      "name": "ohos_eede4590",
+      "value": "Inga projekt hittades"
+    },
+    {
+      "name": "ohos_954aef12",
+      "value": "Inga kommandon från leverantören är tillgängliga."
+    },
+    {
+      "name": "ohos_3167a6d1",
+      "value": "Inga pull-förfrågningar hittades."
+    },
+    {
+      "name": "ohos_b0076cea",
+      "value": "No reply to the connection check."
+    },
+    {
+      "name": "ohos_1ac0b7f9",
+      "value": "Ingen talad röst upptäcktes."
+    },
+    {
+      "name": "ohos_a089d231",
+      "value": "Inga textändringar i den här filen."
+    },
+    {
+      "name": "ohos_badcf4f7",
+      "value": "No threads match your search."
+    },
+    {
+      "name": "ohos_5bcf8589",
+      "value": "Inga trådar än"
+    },
+    {
+      "name": "ohos_2eaf65e5",
+      "value": "No threads yet."
+    },
+    {
+      "name": "ohos_789440e8",
+      "value": "No usage limits are advertised by this environment."
+    },
+    {
+      "name": "ohos_6d64e275",
+      "value": "Inga användningsposter för den här perioden."
+    },
+    {
+      "name": "ohos_304ff7fb",
+      "value": "Ingen"
+    },
+    {
+      "name": "ohos_20c1b0b",
+      "value": "Inte ett Git-repo"
+    },
+    {
+      "name": "ohos_e6116e73",
+      "value": "Nothing is queued."
+    },
+    {
+      "name": "ohos_146a2866",
+      "value": "Avisering"
+    },
+    {
+      "name": "ohos_dc6b4aa",
+      "value": "Av"
+    },
+    {
+      "name": "ohos_c47c37c8",
+      "value": "Offline"
+    },
+    {
+      "name": "ohos_b3455e00",
+      "value": "Offline. Cached threads are still available."
+    },
+    {
+      "name": "ohos_713765ed",
+      "value": "Older terminal output was removed."
+    },
+    {
+      "name": "ohos_bc3b88aa",
+      "value": "Online"
+    },
+    {
+      "name": "ohos_538b10e9",
+      "value": "Öppet"
+    },
+    {
+      "name": "ohos_8f2c983e",
+      "value": "Open Sharing & access on your T3 Code host to get a pairing link or QR code."
+    },
+    {
+      "name": "ohos_e219a7b0",
+      "value": "Öppna i webbläsaren"
+    },
+    {
+      "name": "ohos_df07baaa",
+      "value": "Open moved thread on %1$s"
+    },
+    {
+      "name": "ohos_bbe84ed5",
+      "value": "Licens för öppen källkod"
+    },
+    {
+      "name": "ohos_e600c3d1",
+      "value": "Opening saved connections…"
+    },
+    {
+      "name": "ohos_c2e6c149",
+      "value": "Opening scanner…"
+    },
+    {
+      "name": "ohos_8a5820f9",
+      "value": "Other answer"
+    },
+    {
+      "name": "ohos_ee764324",
+      "value": "Utdata"
+    },
+    {
+      "name": "ohos_85d93963",
+      "value": "Utdata är inte längre tillgängliga."
+    },
+    {
+      "name": "ohos_ddeadb18",
+      "value": "Utdata: %1$s · Resonemang: %2$s"
+    },
+    {
+      "name": "ohos_de6d56ca",
+      "value": "Pair an environment to check its connection."
+    },
+    {
+      "name": "ohos_1f60a5c",
+      "value": "Pair environment"
+    },
+    {
+      "name": "ohos_b9155d8b",
+      "value": "Pair with an environment to see your threads."
+    },
+    {
+      "name": "ohos_544b057c",
+      "value": "Parkopplingskod"
+    },
+    {
+      "name": "ohos_a69529a6",
+      "value": "Pairing failed. Check the connection and request a fresh pairing link if the code expired."
+    },
+    {
+      "name": "ohos_ac8defa1",
+      "value": "Pairing link"
+    },
+    {
+      "name": "ohos_a5119d4b",
+      "value": "Parkopplar…"
+    },
+    {
+      "name": "ohos_83000d73",
+      "value": "Överordnad mapp"
+    },
+    {
+      "name": "ohos_6aa3f550",
+      "value": "Godkända"
+    },
+    {
+      "name": "ohos_355a146f",
+      "value": "Paste a pairing link instead"
+    },
+    {
+      "name": "ohos_ba44add8",
+      "value": "Paste the pairing code"
+    },
+    {
+      "name": "ohos_a4bb3c65",
+      "value": "Paste the pairing link"
+    },
+    {
+      "name": "ohos_44f9bf2d",
+      "value": "Pausa"
+    },
+    {
+      "name": "ohos_de281feb",
+      "value": "Pausad"
+    },
+    {
+      "name": "ohos_3352afdc",
+      "value": "Väntar"
+    },
+    {
+      "name": "ohos_b9d8a5e0",
+      "value": "Ihållande"
+    },
+    {
+      "name": "ohos_b6e5d7dd",
+      "value": "Inställningar"
+    },
+    {
+      "name": "ohos_fdda4cf7",
+      "value": "Förhandsvisning"
+    },
+    {
+      "name": "ohos_7b5fea5e",
+      "value": "Projekt"
+    },
+    {
+      "name": "ohos_44d46a8",
+      "value": "Åtkomst till projektet saknas. Logga in på Git-tjänsten på värden."
+    },
+    {
+      "name": "ohos_455b308e",
+      "value": "Projektet skapades, men den första incheckningen misslyckades."
+    },
+    {
+      "name": "ohos_dd1922d",
+      "value": "Det går inte att skapa projekt"
+    },
+    {
+      "name": "ohos_bbe9ce1",
+      "value": "Projektnamn"
+    },
+    {
+      "name": "ohos_f671def7",
+      "value": "Pull request"
+    },
+    {
+      "name": "ohos_4bdfc2d",
+      "value": "Förslag på pull requests är inte tillgängliga för den här tråden."
+    },
+    {
+      "name": "ohos_794149cc",
+      "value": "Pull-förfrågningar"
+    },
+    {
+      "name": "ohos_b7f7259c",
+      "value": "QR-skanning är inte tillgänglig. Klistra in parkopplingslänken nedan."
+    },
+    {
+      "name": "ohos_9a9b2a58",
+      "value": "Köa"
+    },
+    {
+      "name": "ohos_b061e78",
+      "value": "Queued messages"
+    },
+    {
+      "name": "ohos_8b98ad11",
+      "value": "Queued messages: %1$s"
+    },
+    {
+      "name": "ohos_8e2e13e7",
+      "value": "Reasoning"
+    },
+    {
+      "name": "ohos_46808f2f",
+      "value": "Resonemangsnivå"
+    },
+    {
+      "name": "ohos_ce43c3b3",
+      "value": "Igenkänningstjänsten är inte tillgänglig."
+    },
+    {
+      "name": "ohos_684e5ca",
+      "value": "Återansluter"
+    },
+    {
+      "name": "ohos_815aad4",
+      "value": "Uppdatera"
+    },
+    {
+      "name": "ohos_a117442a",
+      "value": "Uppdatera miljöer"
+    },
+    {
+      "name": "ohos_df2738c6",
+      "value": "Uppdaterar…"
+    },
+    {
+      "name": "ohos_f050c067",
+      "value": "Rejected"
+    },
+    {
+      "name": "ohos_c5351f37",
+      "value": "Relä-URL"
+    },
+    {
+      "name": "ohos_21a5901d",
+      "value": "Ta bort"
+    },
+    {
+      "name": "ohos_26016bf0",
+      "value": "Ta bort %1$s"
+    },
+    {
+      "name": "ohos_a2507e5",
+      "value": "Ta bort alla trådar från gruppen?"
+    },
+    {
+      "name": "ohos_ca267000",
+      "value": "Ta bort miljön"
+    },
+    {
+      "name": "ohos_7982b32d",
+      "value": "Remove environment?"
+    },
+    {
+      "name": "ohos_28d12b38",
+      "value": "Ta bort från grupp"
+    },
+    {
+      "name": "ohos_29f524a0",
+      "value": "Byt namn på grupp"
+    },
+    {
+      "name": "ohos_b41fb578",
+      "value": "Reopen"
+    },
+    {
+      "name": "ohos_29b17a6",
+      "value": "Reset credentials"
+    },
+    {
+      "name": "ohos_a8bff5ae",
+      "value": "Reset saved credentials?"
+    },
+    {
+      "name": "ohos_eeefa804",
+      "value": "Återställs: %1$s"
+    },
+    {
+      "name": "ohos_13e10788",
+      "value": "Response sent"
+    },
+    {
+      "name": "ohos_2f44ed8c",
+      "value": "Starta om"
+    },
+    {
+      "name": "ohos_71a54881",
+      "value": "Starta om terminalen?"
+    },
+    {
+      "name": "ohos_b325856e",
+      "value": "Omstart stoppar det aktuella skalet och rensar dess historik."
+    },
+    {
+      "name": "ohos_3dfcef8b",
+      "value": "Återställ tråd"
+    },
+    {
+      "name": "ohos_e903d6e1",
+      "value": "Resultaten har kortats. Begränsa sökningen."
+    },
+    {
+      "name": "ohos_454d1d8a",
+      "value": "Återuppta"
+    },
+    {
+      "name": "ohos_8036af59",
+      "value": "Försök igen"
+    },
+    {
+      "name": "ohos_10054f70",
+      "value": "Review diff"
+    },
+    {
+      "name": "ohos_7a178893",
+      "value": "Review pairing link"
+    },
+    {
+      "name": "ohos_d8a552af",
+      "value": "Kör %1$s"
+    },
+    {
+      "name": "ohos_b4fab9ad",
+      "value": "Kör kommando"
+    },
+    {
+      "name": "ohos_f8f4d5de",
+      "value": "Har körts i %1$s"
+    },
+    {
+      "name": "ohos_a22955a6",
+      "value": "Spara molninställningar"
+    },
+    {
+      "name": "ohos_547a24b2",
+      "value": "Save queued message"
+    },
+    {
+      "name": "ohos_5355effe",
+      "value": "Save title"
+    },
+    {
+      "name": "ohos_f02f7a79",
+      "value": "Saved credentials cannot be decrypted. Reset them to reconnect."
+    },
+    {
+      "name": "ohos_c5358468",
+      "value": "Skanna QR-kod"
+    },
+    {
+      "name": "ohos_eae504e1",
+      "value": "Search models"
+    },
+    {
+      "name": "ohos_644e6e3d",
+      "value": "Sök pull requests eller klistra in URL"
+    },
+    {
+      "name": "ohos_9d432950",
+      "value": "Sök trådar"
+    },
+    {
+      "name": "ohos_9420d05c",
+      "value": "Search threads, projects, environments"
+    },
+    {
+      "name": "ohos_4305dd5f",
+      "value": "Sök efter filer i arbetsytan"
+    },
+    {
+      "name": "ohos_7384486d",
+      "value": "Inloggningsuppgifter begärda"
+    },
+    {
+      "name": "ohos_f1572fdd",
+      "value": "Select a workspace first."
+    },
+    {
+      "name": "ohos_f28e14cf",
+      "value": "Skicka"
+    },
+    {
+      "name": "ohos_960025e",
+      "value": "Server address"
+    },
+    {
+      "name": "ohos_5b36dba0",
+      "value": "Server origin"
+    },
+    {
+      "name": "ohos_42d1b916",
+      "value": "Server origin (https://…)"
+    },
+    {
+      "name": "ohos_4b058728",
+      "value": "Inställningar"
+    },
+    {
+      "name": "ohos_1f5fb29a",
+      "value": "Markera som klar"
+    },
+    {
+      "name": "ohos_4f856dd8",
+      "value": "Dela"
+    },
+    {
+      "name": "ohos_d4f86bd0",
+      "value": "Share latest message"
+    },
+    {
+      "name": "ohos_fcc5d010",
+      "value": "Sharing is unavailable on this device."
+    },
+    {
+      "name": "ohos_b137522a",
+      "value": "Visa arkiverade"
+    },
+    {
+      "name": "ohos_d9bb06bb",
+      "value": "Visa arkiverade trådar"
+    },
+    {
+      "name": "ohos_4043bfcd",
+      "value": "Visa färre"
+    },
+    {
+      "name": "ohos_4f00845f",
+      "value": "Show work log (%1$s)"
+    },
+    {
+      "name": "ohos_cb0e3a13",
+      "value": "Logga in på T3 Connect"
+    },
+    {
+      "name": "ohos_716c284f",
+      "value": "Sign in to connect to environments linked to your account."
+    },
+    {
+      "name": "ohos_8b4f3c70",
+      "value": "Logga ut"
+    },
+    {
+      "name": "ohos_3f00a433",
+      "value": "Sign-in did not finish. Start again to reconnect your account."
+    },
+    {
+      "name": "ohos_199f6001",
+      "value": "Signed in. Linked environments appear above."
+    },
+    {
+      "name": "ohos_2ebfc87",
+      "value": "Signed in. Waiting for a connection."
+    },
+    {
+      "name": "ohos_31e9e09f",
+      "value": "Vissa projekt kunde inte läsas in. Kontrollera fjärrarkiv och Git-verktyg."
+    },
+    {
+      "name": "ohos_4030a7f9",
+      "value": "Starta terminal"
+    },
+    {
+      "name": "ohos_a489de69",
+      "value": "Start thread"
+    },
+    {
+      "name": "ohos_2ae7c6df",
+      "value": "Startar röstinmatning…"
+    },
+    {
+      "name": "ohos_15c5788d",
+      "value": "Startar…"
+    },
+    {
+      "name": "ohos_d35b7137",
+      "value": "Status: %1$s"
+    },
+    {
+      "name": "ohos_4b7f7705",
+      "value": "Stoppa"
+    },
+    {
+      "name": "ohos_7d165a23",
+      "value": "Stoppa diktering"
+    },
+    {
+      "name": "ohos_52431c2e",
+      "value": "Skicka svar"
+    },
+    {
+      "name": "ohos_6468cd29",
+      "value": "Skickar…"
+    },
+    {
+      "name": "ohos_2c59f11c",
+      "value": "Deluppgift"
+    },
+    {
+      "name": "ohos_6be6f488",
+      "value": "Support"
+    },
+    {
+      "name": "ohos_7d5d1020",
+      "value": "Syncing thread…"
+    },
+    {
+      "name": "ohos_8f3184bc",
+      "value": "System"
+    },
+    {
+      "name": "ohos_370edca0",
+      "value": "Tryck för att tala mandarin"
+    },
+    {
+      "name": "ohos_f7137761",
+      "value": "Tryck för att stoppa"
+    },
+    {
+      "name": "ohos_93c562d1",
+      "value": "Terminal"
+    },
+    {
+      "name": "ohos_5ca10641",
+      "value": "Terminalinmatning"
+    },
+    {
+      "name": "ohos_d0646deb",
+      "value": "Ingen utdata. Starta terminalen för att köra kommandon."
+    },
+    {
+      "name": "ohos_ddc3d9ef",
+      "value": "Testklientorganisation"
+    },
+    {
+      "name": "ohos_8a18e226",
+      "value": "The QR code was empty. Paste a pairing link instead."
+    },
+    {
+      "name": "ohos_75308644",
+      "value": "The affected credentials will be removed from this device. Pair again or sign in to reconnect."
+    },
+    {
+      "name": "ohos_8adb5ada",
+      "value": "Den anslutna miljön rapporterade inga projekt."
+    },
+    {
+      "name": "ohos_127aa797",
+      "value": "Den sparade miljön är offline. Kontrollera URL:en eller starta miljön och försök sedan igen."
+    },
+    {
+      "name": "ohos_e3143288",
+      "value": "The server truncated this diff."
+    },
+    {
+      "name": "ohos_a5af5113",
+      "value": "The server truncated this file."
+    },
+    {
+      "name": "ohos_22e0cb46",
+      "value": "The terminal reported an error."
+    },
+    {
+      "name": "ohos_da78185f",
+      "value": "The timeline could not sync. Cached messages are shown if available."
+    },
+    {
+      "name": "ohos_468242dd",
+      "value": "Tänker"
+    },
+    {
+      "name": "ohos_9ab2ca8b",
+      "value": "This clears the saved connection and offline cache from this device."
+    },
+    {
+      "name": "ohos_f589be5c",
+      "value": "This thread is no longer available."
+    },
+    {
+      "name": "ohos_ea904991",
+      "value": "Tråd"
+    },
+    {
+      "name": "ohos_f486f9eb",
+      "value": "Trådgrupper"
+    },
+    {
+      "name": "ohos_3d9442fe",
+      "value": "Thread is read-only or disconnected"
+    },
+    {
+      "name": "ohos_122d2eee",
+      "value": "Thread settings"
+    },
+    {
+      "name": "ohos_ddb98cd3",
+      "value": "Trådtitel"
+    },
+    {
+      "name": "ohos_dd476dba",
+      "value": "Konversationsverktyg"
+    },
+    {
+      "name": "ohos_c971536c",
+      "value": "Trådar i en grupp listas tillsammans, även över projekt och datorer."
+    },
+    {
+      "name": "ohos_24d471a9",
+      "value": "Titel"
+    },
+    {
+      "name": "ohos_111afd90",
+      "value": "Token: %1$s · Kostnad: $%2$s"
+    },
+    {
+      "name": "ohos_7841e629",
+      "value": "Verktygsanrop"
+    },
+    {
+      "name": "ohos_d36ca235",
+      "value": "Transkriberar…"
+    },
+    {
+      "name": "ohos_2298b4eb",
+      "value": "Ultrathink"
+    },
+    {
+      "name": "ohos_6a74474a",
+      "value": "Markera som ej klar"
+    },
+    {
+      "name": "ohos_48015320",
+      "value": "Avarkivera"
+    },
+    {
+      "name": "ohos_86207d8c",
+      "value": "Dela upp gruppen"
+    },
+    {
+      "name": "ohos_cc200e59",
+      "value": "Unknown"
+    },
+    {
+      "name": "ohos_68260637",
+      "value": "Unlock your device and retry opening saved connections."
+    },
+    {
+      "name": "ohos_9b11d6a4",
+      "value": "Unofficial HarmonyOS client based on T3 Code. Not affiliated with or endorsed by T3 Tools, Inc."
+    },
+    {
+      "name": "ohos_a48cbd20",
+      "value": "Git-tjänsten stöds inte på värden."
+    },
+    {
+      "name": "ohos_7f550b68",
+      "value": "Namnlös tråd"
+    },
+    {
+      "name": "ohos_7878b0ec",
+      "value": "Up to eight attachments, 24 MiB total. Images can be up to 10 MiB."
+    },
+    {
+      "name": "ohos_740f2048",
+      "value": "Användning"
+    },
+    {
+      "name": "ohos_d6272d0c",
+      "value": "Usage data is unavailable for this environment."
+    },
+    {
+      "name": "ohos_c6b4f548",
+      "value": "Användningsgränser"
+    },
+    {
+      "name": "ohos_9a1a896a",
+      "value": "Usage limits are unavailable."
+    },
+    {
+      "name": "ohos_5e28746d",
+      "value": "Använd en testklientorganisation för integrationen. Bekräfta varumärkesgodkännandet före produktionsanvändning."
+    },
+    {
+      "name": "ohos_815a99e3",
+      "value": "Use another address"
+    },
+    {
+      "name": "ohos_a92bc25d",
+      "value": "Använd miljö"
+    },
+    {
+      "name": "ohos_f3a3765e",
+      "value": "Verifying your account…"
+    },
+    {
+      "name": "ohos_c9450e48",
+      "value": "Väntar"
+    },
+    {
+      "name": "ohos_2a6018dc",
+      "value": "Väntar på underuppgift"
+    },
+    {
+      "name": "ohos_d026b6f7",
+      "value": "Waiting to connect"
+    },
+    {
+      "name": "ohos_9d51d8fb",
+      "value": "Webbsökning"
+    },
+    {
+      "name": "ohos_b4ba05fd",
+      "value": "WebSocket sessions"
+    },
+    {
+      "name": "ohos_2d671473",
+      "value": "What should the agent work on?"
+    },
+    {
+      "name": "ohos_8b0c182d",
+      "value": "Period: %1$s till %2$s"
+    },
+    {
+      "name": "ohos_c08b976a",
+      "value": "Arbetar…"
+    },
+    {
+      "name": "ohos_9c715eea",
+      "value": "Radbrytning"
+    },
+    {
+      "name": "ohos_6355b6e6",
+      "value": "Write a comment"
+    },
+    {
+      "name": "ohos_8b7d675c",
+      "value": "Write a review comment"
+    },
+    {
+      "name": "ohos_b5bdd13c",
+      "value": "Du"
+    },
+    {
+      "name": "ohos_212940e8",
+      "value": "Your answer"
+    },
+    {
+      "name": "ohos_9afb0a61",
+      "value": "authentication"
+    },
+    {
+      "name": "ohos_845df81c",
+      "value": "cancelled"
+    },
+    {
+      "name": "ohos_ebee50c5",
+      "value": "stängd"
+    },
+    {
+      "name": "ohos_f4748112",
+      "value": "completed"
+    },
+    {
+      "name": "ohos_b576858c",
+      "value": "utkast"
+    },
+    {
+      "name": "ohos_e0accfb4",
+      "value": "misslyckades"
+    },
+    {
+      "name": "ohos_f618f139",
+      "value": "hidden"
+    },
+    {
+      "name": "ohos_c301cf93",
+      "value": "idle"
+    },
+    {
+      "name": "ohos_56215751",
+      "value": "interrupted"
+    },
+    {
+      "name": "ohos_38309b79",
+      "value": "mergad"
+    },
+    {
+      "name": "ohos_521886c5",
+      "value": "network"
+    },
+    {
+      "name": "ohos_771aa43f",
+      "value": "not-found"
+    },
+    {
+      "name": "ohos_d35ec4c9",
+      "value": "öppen"
+    },
+    {
+      "name": "ohos_ce34e117",
+      "value": "opening"
+    },
+    {
+      "name": "ohos_99bf7f3c",
+      "value": "väntar"
+    },
+    {
+      "name": "ohos_909c7ecf",
+      "value": "preparing"
+    },
+    {
+      "name": "ohos_fb2805b5",
+      "value": "protocol"
+    },
+    {
+      "name": "ohos_58300254",
+      "value": "queued"
+    },
+    {
+      "name": "ohos_728f96d4",
+      "value": "remote-unavailable"
+    },
+    {
+      "name": "ohos_147eb74c",
+      "value": "körs"
+    },
+    {
+      "name": "ohos_3a5fbf10",
+      "value": "success"
+    },
+    {
+      "name": "ohos_d10b31f6",
+      "value": "synchronizing"
+    },
+    {
+      "name": "ohos_97f68388",
+      "value": "timeout"
+    },
+    {
+      "name": "ohos_3be54730",
+      "value": "unsupported"
+    },
+    {
+      "name": "ohos_eeda06a8",
+      "value": "väntar"
+    }
+  ]
+}

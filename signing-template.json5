@@ -1,0 +1,45 @@
+{
+  // Copy the selected entry into build-profile.json5 locally and bind signingConfig to that product.
+  // These tokens are placeholders, not shell-expanded credentials. Keep the filled file out of version control.
+  "signingConfigs": [
+    {
+      "name": "default",
+      "type": "HarmonyOS",
+      "material": {
+        "storeFile": "${OHOS_DEFAULT_STORE_FILE}",
+        "storePassword": "${OHOS_DEFAULT_STORE_PASSWORD}",
+        "keyAlias": "${OHOS_DEFAULT_KEY_ALIAS}",
+        "keyPassword": "${OHOS_DEFAULT_KEY_PASSWORD}",
+        "certpath": "${OHOS_DEFAULT_CERTIFICATE}",
+        "profile": "${OHOS_DEFAULT_PROFILE}",
+        "signAlg": "SHA256withECDSA"
+      }
+    },
+    {
+      "name": "preview",
+      "type": "HarmonyOS",
+      "material": {
+        "storeFile": "${OHOS_PREVIEW_STORE_FILE}",
+        "storePassword": "${OHOS_PREVIEW_STORE_PASSWORD}",
+        "keyAlias": "${OHOS_PREVIEW_KEY_ALIAS}",
+        "keyPassword": "${OHOS_PREVIEW_KEY_PASSWORD}",
+        "certpath": "${OHOS_PREVIEW_CERTIFICATE}",
+        "profile": "${OHOS_PREVIEW_PROFILE}",
+        "signAlg": "SHA256withECDSA"
+      }
+    },
+    {
+      "name": "release",
+      "type": "HarmonyOS",
+      "material": {
+        "storeFile": "${OHOS_RELEASE_STORE_FILE}",
+        "storePassword": "${OHOS_RELEASE_STORE_PASSWORD}",
+        "keyAlias": "${OHOS_RELEASE_KEY_ALIAS}",
+        "keyPassword": "${OHOS_RELEASE_KEY_PASSWORD}",
+        "certpath": "${OHOS_RELEASE_CERTIFICATE}",
+        "profile": "${OHOS_RELEASE_PROFILE}",
+        "signAlg": "SHA256withECDSA"
+      }
+    }
+  ]
+}
